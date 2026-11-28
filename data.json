@@ -60,7 +60,7 @@
     },
     "pre": null,
     "updated": "2026-10-12",
-    "stars": 611,
+    "stars": 612,
     "archived": false
   },
   {
@@ -135,7 +135,7 @@
     },
     "pre": null,
     "updated": "2026-11-28",
-    "stars": 855,
+    "stars": 856,
     "archived": false
   },
   {
@@ -195,7 +195,7 @@
       "date": "2026-11-26"
     },
     "updated": "2026-11-26",
-    "stars": 12908,
+    "stars": 12909,
     "archived": false
   },
   {
@@ -278,9 +278,13 @@
       "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.0.1",
       "date": "2026-11-28"
     },
-    "pre": null,
+    "pre": {
+      "tag": "v13.0.2",
+      "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.0.2",
+      "date": "2026-11-28"
+    },
     "updated": "2026-11-28",
-    "stars": 1476,
+    "stars": 1477,
     "archived": false
   },
   {
@@ -404,7 +408,7 @@
     },
     "pre": null,
     "updated": "2026-10-11",
-    "stars": 406,
+    "stars": 411,
     "archived": false
   },
   {
@@ -464,7 +468,7 @@
     },
     "pre": null,
     "updated": "2026-11-16",
-    "stars": 41,
+    "stars": 42,
     "archived": false
   },
   {
@@ -524,7 +528,7 @@
     },
     "pre": null,
     "updated": "2026-11-16",
-    "stars": 39,
+    "stars": 40,
     "archived": false
   },
   {
@@ -558,7 +562,7 @@
       "date": "2026-10-28"
     },
     "updated": "2026-11-19",
-    "stars": 1345,
+    "stars": 1346,
     "archived": false
   },
   {
