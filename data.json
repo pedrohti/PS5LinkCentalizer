@@ -29,8 +29,8 @@
       "url": "https://github.com/aydencharles/onionHEN/releases/tag/nightly",
       "date": "2026-11-12"
     },
-    "updated": "2026-11-28",
-    "stars": 599,
+    "updated": "2026-11-29",
+    "stars": 608,
     "archived": false
   },
   {
@@ -45,7 +45,7 @@
     },
     "pre": null,
     "updated": "2026-10-30",
-    "stars": 167,
+    "stars": 168,
     "archived": false
   },
   {
@@ -60,7 +60,7 @@
     },
     "pre": null,
     "updated": "2026-10-12",
-    "stars": 616,
+    "stars": 620,
     "archived": false
   },
   {
@@ -75,7 +75,7 @@
       "date": "2026-11-08"
     },
     "updated": "2026-11-14",
-    "stars": 1570,
+    "stars": 1575,
     "archived": false
   },
   {
@@ -90,7 +90,7 @@
     },
     "pre": null,
     "updated": "2026-10-20",
-    "stars": 1059,
+    "stars": 1061,
     "archived": false
   },
   {
@@ -135,7 +135,7 @@
     },
     "pre": null,
     "updated": "2026-11-28",
-    "stars": 860,
+    "stars": 866,
     "archived": false
   },
   {
@@ -150,7 +150,7 @@
     },
     "pre": null,
     "updated": "2026-10-10",
-    "stars": 286,
+    "stars": 289,
     "archived": false
   },
   {
@@ -165,7 +165,7 @@
     },
     "pre": null,
     "updated": "2026-11-23",
-    "stars": 1724,
+    "stars": 1730,
     "archived": false
   },
   {
@@ -195,7 +195,7 @@
       "date": "2026-11-26"
     },
     "updated": "2026-11-26",
-    "stars": 12927,
+    "stars": 12933,
     "archived": false
   },
   {
@@ -210,7 +210,7 @@
       "date": "2026-11-22"
     },
     "updated": "2026-11-22",
-    "stars": 454,
+    "stars": 455,
     "archived": false
   },
   {
@@ -235,7 +235,7 @@
     },
     "pre": null,
     "updated": "2026-11-15",
-    "stars": 396,
+    "stars": 395,
     "archived": false
   },
   {
@@ -250,7 +250,7 @@
     },
     "pre": null,
     "updated": "2026-10-19",
-    "stars": 295,
+    "stars": 298,
     "archived": false
   },
   {
@@ -265,7 +265,7 @@
     },
     "pre": null,
     "updated": "2026-11-26",
-    "stars": 499,
+    "stars": 500,
     "archived": false
   },
   {
@@ -280,7 +280,7 @@
     },
     "pre": null,
     "updated": "2026-11-29",
-    "stars": 1490,
+    "stars": 1508,
     "archived": false
   },
   {
@@ -334,13 +334,13 @@
     "description": "A port of PCSX2 for PS5",
     "category": "Emulator",
     "stable": {
-      "tag": "vk-285-345",
-      "url": "https://github.com/Swordpdf/PS5SX2/releases/tag/vk-285-345",
-      "date": "2026-11-24"
+      "tag": "vk-285-355",
+      "url": "https://github.com/Swordpdf/PS5SX2/releases/tag/vk-285-355",
+      "date": "2026-11-29"
     },
     "pre": null,
-    "updated": "2026-11-27",
-    "stars": 1712,
+    "updated": "2026-11-29",
+    "stars": 1714,
     "archived": false
   },
   {
@@ -374,7 +374,7 @@
       "date": "2026-11-12"
     },
     "updated": "2026-11-27",
-    "stars": 542,
+    "stars": 543,
     "archived": false
   },
   {
@@ -404,7 +404,7 @@
     },
     "pre": null,
     "updated": "2026-10-11",
-    "stars": 424,
+    "stars": 439,
     "archived": false
   },
   {
@@ -419,7 +419,7 @@
     },
     "pre": null,
     "updated": "2026-11-29",
-    "stars": 584,
+    "stars": 588,
     "archived": false
   },
   {
@@ -509,7 +509,7 @@
     },
     "pre": null,
     "updated": "2026-11-23",
-    "stars": 1496,
+    "stars": 1500,
     "archived": false
   },
   {
@@ -558,7 +558,7 @@
       "date": "2026-10-28"
     },
     "updated": "2026-11-19",
-    "stars": 1352,
+    "stars": 1356,
     "archived": false
   },
   {
@@ -573,7 +573,7 @@
     },
     "pre": null,
     "updated": "2026-11-08",
-    "stars": 247,
+    "stars": 248,
     "archived": false
   },
   {
@@ -603,7 +603,7 @@
     },
     "pre": null,
     "updated": "2026-11-28",
-    "stars": 890,
+    "stars": 892,
     "archived": false
   },
   {
@@ -673,7 +673,7 @@
     },
     "pre": null,
     "updated": "2026-11-29",
-    "stars": 1122,
+    "stars": 1124,
     "archived": false
   },
   {
@@ -703,7 +703,7 @@
     },
     "pre": null,
     "updated": "2026-10-27",
-    "stars": 223,
+    "stars": 224,
     "archived": false
   },
   {
@@ -733,7 +733,7 @@
     },
     "pre": null,
     "updated": "2026-11-26",
-    "stars": 381,
+    "stars": 390,
     "archived": false
   },
   {
@@ -742,13 +742,13 @@
     "description": " Disk Space Analyzer for PS5",
     "category": "Tool",
     "stable": {
-      "tag": "v1.0.1",
-      "url": "https://github.com/igorwojda/ps5-disk-space-analyzer/releases/tag/v1.0.1",
+      "tag": "v1.1.0",
+      "url": "https://github.com/igorwojda/ps5-disk-space-analyzer/releases/tag/v1.1.0",
       "date": "2026-11-29"
     },
     "pre": null,
     "updated": "2026-11-29",
-    "stars": 57,
+    "stars": 61,
     "archived": false
   },
   {
@@ -763,7 +763,7 @@
       "date": "2026-11-18"
     },
     "updated": "2026-11-18",
-    "stars": 50,
+    "stars": 51,
     "archived": false
   },
   {
@@ -793,7 +793,7 @@
     },
     "pre": null,
     "updated": "2026-11-29",
-    "stars": 729,
+    "stars": 825,
     "archived": false
   }
 ]
