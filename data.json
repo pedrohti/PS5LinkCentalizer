@@ -30,7 +30,7 @@
       "date": "2026-11-12"
     },
     "updated": "2026-11-28",
-    "stars": 595,
+    "stars": 598,
     "archived": false
   },
   {
@@ -60,7 +60,7 @@
     },
     "pre": null,
     "updated": "2026-10-12",
-    "stars": 614,
+    "stars": 615,
     "archived": false
   },
   {
@@ -75,7 +75,7 @@
       "date": "2026-11-08"
     },
     "updated": "2026-11-14",
-    "stars": 1564,
+    "stars": 1568,
     "archived": false
   },
   {
@@ -90,7 +90,7 @@
     },
     "pre": null,
     "updated": "2026-10-20",
-    "stars": 1057,
+    "stars": 1058,
     "archived": false
   },
   {
@@ -135,7 +135,7 @@
     },
     "pre": null,
     "updated": "2026-11-28",
-    "stars": 858,
+    "stars": 859,
     "archived": false
   },
   {
@@ -165,7 +165,7 @@
     },
     "pre": null,
     "updated": "2026-11-23",
-    "stars": 1720,
+    "stars": 1723,
     "archived": false
   },
   {
@@ -180,7 +180,7 @@
     },
     "pre": null,
     "updated": "2026-08-21",
-    "stars": 300,
+    "stars": 301,
     "archived": false
   },
   {
@@ -195,7 +195,7 @@
       "date": "2026-11-26"
     },
     "updated": "2026-11-26",
-    "stars": 12916,
+    "stars": 12925,
     "archived": false
   },
   {
@@ -235,7 +235,7 @@
     },
     "pre": null,
     "updated": "2026-11-15",
-    "stars": 395,
+    "stars": 396,
     "archived": false
   },
   {
@@ -250,7 +250,7 @@
     },
     "pre": null,
     "updated": "2026-10-19",
-    "stars": 291,
+    "stars": 295,
     "archived": false
   },
   {
@@ -274,13 +274,13 @@
     "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
     "category": "PC Tool",
     "stable": {
-      "tag": "v13.0.5",
-      "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.0.5",
+      "tag": "v13.0.6",
+      "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.0.6",
       "date": "2026-11-29"
     },
     "pre": null,
     "updated": "2026-11-29",
-    "stars": 1482,
+    "stars": 1488,
     "archived": false
   },
   {
@@ -340,7 +340,7 @@
     },
     "pre": null,
     "updated": "2026-11-27",
-    "stars": 1711,
+    "stars": 1712,
     "archived": false
   },
   {
@@ -355,7 +355,7 @@
     },
     "pre": null,
     "updated": "2026-11-19",
-    "stars": 81,
+    "stars": 82,
     "archived": false
   },
   {
@@ -374,7 +374,7 @@
       "date": "2026-11-12"
     },
     "updated": "2026-11-27",
-    "stars": 541,
+    "stars": 542,
     "archived": false
   },
   {
@@ -389,7 +389,7 @@
     },
     "pre": null,
     "updated": "2026-10-24",
-    "stars": 147,
+    "stars": 148,
     "archived": false
   },
   {
@@ -404,7 +404,7 @@
     },
     "pre": null,
     "updated": "2026-10-11",
-    "stars": 419,
+    "stars": 424,
     "archived": false
   },
   {
@@ -413,12 +413,12 @@
     "description": "Native PS5 app store for the homebrew catalog at ProsperoStore.net (title PPSA99000) https://discord.gg/Drx8tsqq3B",
     "category": "Homebrew",
     "stable": {
-      "tag": "v1.000.120",
-      "url": "https://github.com/darkxex/ProsperoStore/releases/tag/v1.000.120",
-      "date": "2026-11-17"
+      "tag": "v1.000.121",
+      "url": "https://github.com/darkxex/ProsperoStore/releases/tag/v1.000.121",
+      "date": "2026-11-29"
     },
     "pre": null,
-    "updated": "2026-11-17",
+    "updated": "2026-11-29",
     "stars": 584,
     "archived": false
   },
@@ -494,7 +494,7 @@
     },
     "pre": null,
     "updated": "2026-11-03",
-    "stars": 255,
+    "stars": 256,
     "archived": false
   },
   {
@@ -509,7 +509,7 @@
     },
     "pre": null,
     "updated": "2026-11-23",
-    "stars": 1495,
+    "stars": 1496,
     "archived": false
   },
   {
@@ -558,7 +558,7 @@
       "date": "2026-10-28"
     },
     "updated": "2026-11-19",
-    "stars": 1349,
+    "stars": 1352,
     "archived": false
   },
   {
@@ -573,7 +573,7 @@
     },
     "pre": null,
     "updated": "2026-11-08",
-    "stars": 246,
+    "stars": 247,
     "archived": false
   },
   {
@@ -672,8 +672,8 @@
       "date": "2026-11-27"
     },
     "pre": null,
-    "updated": "2026-11-28",
-    "stars": 1121,
+    "updated": "2026-11-29",
+    "stars": 1122,
     "archived": false
   },
   {
@@ -688,7 +688,7 @@
     },
     "pre": null,
     "updated": "2026-11-14",
-    "stars": 199,
+    "stars": 200,
     "archived": false
   },
   {
@@ -718,7 +718,7 @@
     },
     "pre": null,
     "updated": "2026-11-17",
-    "stars": 1,
+    "stars": 2,
     "archived": false
   },
   {
@@ -733,7 +733,7 @@
     },
     "pre": null,
     "updated": "2026-11-26",
-    "stars": 378,
+    "stars": 381,
     "archived": false
   },
   {
@@ -749,6 +749,36 @@
     "pre": null,
     "updated": "2026-11-29",
     "stars": 57,
+    "archived": false
+  },
+  {
+    "name": "BrowserPS5",
+    "url": "https://github.com/ramalhoboss/BrowserPS5",
+    "description": "A real, full web browser for the PS5: a port of current WebKit with the JavaScript JIT, drawn on the console's GPU and driven with the DualSense.",
+    "category": "Homebrew",
+    "stable": null,
+    "pre": {
+      "tag": "v1.0.0-rc17",
+      "url": "https://github.com/ramalhoboss/BrowserPS5/releases/tag/v1.0.0-rc17",
+      "date": "2026-11-18"
+    },
+    "updated": "2026-11-18",
+    "stars": 50,
+    "archived": false
+  },
+  {
+    "name": "poopicker",
+    "url": "https://github.com/soniciso1/poopicker",
+    "description": "Pick a pooP2JB build and your console type",
+    "category": "Exploit",
+    "stable": {
+      "tag": "host-2026.08.29",
+      "url": "https://github.com/soniciso1/poopicker/releases/tag/host-2026.08.29",
+      "date": "2026-08-29"
+    },
+    "pre": null,
+    "updated": "2026-10-01",
+    "stars": 1,
     "archived": false
   }
 ]
