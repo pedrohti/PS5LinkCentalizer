@@ -30,7 +30,7 @@
       "date": "2026-11-12"
     },
     "updated": "2026-11-30",
-    "stars": 615,
+    "stars": 621,
     "archived": false
   },
   {
@@ -45,7 +45,7 @@
     },
     "pre": null,
     "updated": "2026-10-30",
-    "stars": 169,
+    "stars": 170,
     "archived": false
   },
   {
@@ -60,7 +60,7 @@
     },
     "pre": null,
     "updated": "2026-10-12",
-    "stars": 622,
+    "stars": 630,
     "archived": false
   },
   {
@@ -75,7 +75,7 @@
       "date": "2026-11-08"
     },
     "updated": "2026-11-14",
-    "stars": 1584,
+    "stars": 1592,
     "archived": false
   },
   {
@@ -90,7 +90,7 @@
     },
     "pre": null,
     "updated": "2026-10-20",
-    "stars": 1062,
+    "stars": 1064,
     "archived": false
   },
   {
@@ -129,13 +129,13 @@
     "description": "A modern, web-based dashboard to easily manage, import, and automatically load payloads on your PS5.",
     "category": "Payload",
     "stable": {
-      "tag": "v0.6.4",
-      "url": "https://github.com/itsPLK/ps5-payload-manager/releases/tag/v0.6.4",
-      "date": "2026-11-28"
+      "tag": "v0.6.5",
+      "url": "https://github.com/itsPLK/ps5-payload-manager/releases/tag/v0.6.5",
+      "date": "2026-11-30"
     },
     "pre": null,
-    "updated": "2026-11-29",
-    "stars": 874,
+    "updated": "2026-11-30",
+    "stars": 885,
     "archived": false
   },
   {
@@ -150,7 +150,7 @@
     },
     "pre": null,
     "updated": "2026-10-10",
-    "stars": 289,
+    "stars": 292,
     "archived": false
   },
   {
@@ -165,7 +165,7 @@
     },
     "pre": null,
     "updated": "2026-11-23",
-    "stars": 1740,
+    "stars": 1753,
     "archived": false
   },
   {
@@ -180,7 +180,7 @@
     },
     "pre": null,
     "updated": "2026-08-21",
-    "stars": 301,
+    "stars": 300,
     "archived": false
   },
   {
@@ -195,7 +195,7 @@
       "date": "2026-11-26"
     },
     "updated": "2026-11-26",
-    "stars": 12955,
+    "stars": 12974,
     "archived": false
   },
   {
@@ -235,7 +235,7 @@
     },
     "pre": null,
     "updated": "2026-11-15",
-    "stars": 397,
+    "stars": 400,
     "archived": false
   },
   {
@@ -265,7 +265,7 @@
     },
     "pre": null,
     "updated": "2026-11-26",
-    "stars": 504,
+    "stars": 503,
     "archived": false
   },
   {
@@ -274,13 +274,13 @@
     "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
     "category": "PC Tool",
     "stable": {
-      "tag": "v13.0.9",
-      "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.0.9",
+      "tag": "v13.0.12",
+      "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.0.12",
       "date": "2026-11-30"
     },
     "pre": null,
     "updated": "2026-11-30",
-    "stars": 1519,
+    "stars": 1541,
     "archived": false
   },
   {
@@ -340,7 +340,7 @@
     },
     "pre": null,
     "updated": "2026-11-29",
-    "stars": 1716,
+    "stars": 1717,
     "archived": false
   },
   {
@@ -374,7 +374,7 @@
       "date": "2026-11-12"
     },
     "updated": "2026-11-27",
-    "stars": 543,
+    "stars": 545,
     "archived": false
   },
   {
@@ -389,7 +389,7 @@
     },
     "pre": null,
     "updated": "2026-10-24",
-    "stars": 148,
+    "stars": 149,
     "archived": false
   },
   {
@@ -404,7 +404,7 @@
     },
     "pre": null,
     "updated": "2026-10-11",
-    "stars": 454,
+    "stars": 460,
     "archived": false
   },
   {
@@ -419,7 +419,7 @@
     },
     "pre": null,
     "updated": "2026-11-29",
-    "stars": 589,
+    "stars": 592,
     "archived": false
   },
   {
@@ -458,12 +458,12 @@
     "description": "Flycast is a multiplatform Sega Dreamcast, Naomi, Naomi 2 and Atomiswave emulator",
     "category": "Emulator",
     "stable": {
-      "tag": "v1.4.1",
-      "url": "https://github.com/Press5elect/PSFlycast/releases/tag/v1.4.1",
-      "date": "2026-11-16"
+      "tag": "v1.4.3",
+      "url": "https://github.com/Press5elect/PSFlycast/releases/tag/v1.4.3",
+      "date": "2026-11-30"
     },
     "pre": null,
-    "updated": "2026-11-29",
+    "updated": "2026-11-30",
     "stars": 42,
     "archived": false
   },
@@ -479,7 +479,7 @@
     },
     "pre": null,
     "updated": "2026-10-11",
-    "stars": 71,
+    "stars": 70,
     "archived": false
   },
   {
@@ -488,12 +488,12 @@
     "description": "A native GameCube and Wii emulator for jailbroken PS5, powered by Dolphin. Cover-flow library, box art, memory cards, original music.",
     "category": "Emulator",
     "stable": {
-      "tag": "v4.5",
-      "url": "https://github.com/elripalda/Porpoise-Dolphin-Emulator-for-PS5/releases/tag/v4.5",
-      "date": "2026-11-03"
+      "tag": "v5.0",
+      "url": "https://github.com/elripalda/Porpoise-Dolphin-Emulator-for-PS5/releases/tag/v5.0",
+      "date": "2026-11-30"
     },
     "pre": null,
-    "updated": "2026-11-03",
+    "updated": "2026-11-30",
     "stars": 256,
     "archived": false
   },
@@ -509,7 +509,7 @@
     },
     "pre": null,
     "updated": "2026-11-23",
-    "stars": 1502,
+    "stars": 1506,
     "archived": false
   },
   {
@@ -558,7 +558,7 @@
       "date": "2026-10-28"
     },
     "updated": "2026-11-19",
-    "stars": 1357,
+    "stars": 1360,
     "archived": false
   },
   {
@@ -588,7 +588,7 @@
     },
     "pre": null,
     "updated": "2026-11-03",
-    "stars": 331,
+    "stars": 332,
     "archived": false
   },
   {
@@ -603,7 +603,7 @@
     },
     "pre": null,
     "updated": "2026-11-28",
-    "stars": 895,
+    "stars": 894,
     "archived": false
   },
   {
@@ -628,7 +628,7 @@
     },
     "pre": null,
     "updated": "2026-10-15",
-    "stars": 55,
+    "stars": 56,
     "archived": false
   },
   {
@@ -673,7 +673,7 @@
     },
     "pre": null,
     "updated": "2026-11-30",
-    "stars": 1123,
+    "stars": 1124,
     "archived": false
   },
   {
@@ -688,7 +688,7 @@
     },
     "pre": null,
     "updated": "2026-11-14",
-    "stars": 202,
+    "stars": 204,
     "archived": false
   },
   {
@@ -733,7 +733,7 @@
     },
     "pre": null,
     "updated": "2026-11-30",
-    "stars": 397,
+    "stars": 408,
     "archived": false
   },
   {
@@ -747,8 +747,8 @@
       "date": "2026-11-29"
     },
     "pre": null,
-    "updated": "2026-11-29",
-    "stars": 82,
+    "updated": "2026-11-30",
+    "stars": 88,
     "archived": false
   },
   {
@@ -787,13 +787,13 @@
     "description": "VI patches for PS5",
     "category": "Exploit",
     "stable": {
-      "tag": "v1.7",
-      "url": "https://github.com/ZiZc3/VI-Patch/releases/tag/v1.7",
-      "date": "2026-11-29"
+      "tag": "v1.7.5",
+      "url": "https://github.com/ZiZc3/VI-Patch/releases/tag/v1.7.5",
+      "date": "2026-11-30"
     },
     "pre": null,
     "updated": "2026-11-30",
-    "stars": 890,
+    "stars": 956,
     "archived": false
   }
 ]
