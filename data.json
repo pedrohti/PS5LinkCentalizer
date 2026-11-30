@@ -29,8 +29,8 @@
       "url": "https://github.com/aydencharles/onionHEN/releases/tag/nightly",
       "date": "2026-11-12"
     },
-    "updated": "2026-11-29",
-    "stars": 611,
+    "updated": "2026-11-30",
+    "stars": 615,
     "archived": false
   },
   {
@@ -45,7 +45,7 @@
     },
     "pre": null,
     "updated": "2026-10-30",
-    "stars": 168,
+    "stars": 169,
     "archived": false
   },
   {
@@ -60,7 +60,7 @@
     },
     "pre": null,
     "updated": "2026-10-12",
-    "stars": 620,
+    "stars": 622,
     "archived": false
   },
   {
@@ -75,7 +75,7 @@
       "date": "2026-11-08"
     },
     "updated": "2026-11-14",
-    "stars": 1577,
+    "stars": 1584,
     "archived": false
   },
   {
@@ -90,7 +90,7 @@
     },
     "pre": null,
     "updated": "2026-10-20",
-    "stars": 1060,
+    "stars": 1062,
     "archived": false
   },
   {
@@ -105,7 +105,7 @@
     },
     "pre": null,
     "updated": "2026-10-03",
-    "stars": 209,
+    "stars": 210,
     "archived": false
   },
   {
@@ -135,7 +135,7 @@
     },
     "pre": null,
     "updated": "2026-11-29",
-    "stars": 870,
+    "stars": 874,
     "archived": false
   },
   {
@@ -165,7 +165,7 @@
     },
     "pre": null,
     "updated": "2026-11-23",
-    "stars": 1737,
+    "stars": 1740,
     "archived": false
   },
   {
@@ -195,7 +195,7 @@
       "date": "2026-11-26"
     },
     "updated": "2026-11-26",
-    "stars": 12946,
+    "stars": 12955,
     "archived": false
   },
   {
@@ -235,7 +235,7 @@
     },
     "pre": null,
     "updated": "2026-11-15",
-    "stars": 395,
+    "stars": 397,
     "archived": false
   },
   {
@@ -250,7 +250,7 @@
     },
     "pre": null,
     "updated": "2026-10-19",
-    "stars": 298,
+    "stars": 300,
     "archived": false
   },
   {
@@ -265,7 +265,7 @@
     },
     "pre": null,
     "updated": "2026-11-26",
-    "stars": 502,
+    "stars": 504,
     "archived": false
   },
   {
@@ -274,13 +274,13 @@
     "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
     "category": "PC Tool",
     "stable": {
-      "tag": "v13.0.7",
-      "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.0.7",
-      "date": "2026-11-29"
+      "tag": "v13.0.9",
+      "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.0.9",
+      "date": "2026-11-30"
     },
     "pre": null,
-    "updated": "2026-11-29",
-    "stars": 1513,
+    "updated": "2026-11-30",
+    "stars": 1519,
     "archived": false
   },
   {
@@ -340,7 +340,7 @@
     },
     "pre": null,
     "updated": "2026-11-29",
-    "stars": 1715,
+    "stars": 1716,
     "archived": false
   },
   {
@@ -404,7 +404,7 @@
     },
     "pre": null,
     "updated": "2026-10-11",
-    "stars": 451,
+    "stars": 454,
     "archived": false
   },
   {
@@ -524,7 +524,7 @@
     },
     "pre": null,
     "updated": "2026-11-29",
-    "stars": 40,
+    "stars": 41,
     "archived": false
   },
   {
@@ -558,7 +558,7 @@
       "date": "2026-10-28"
     },
     "updated": "2026-11-19",
-    "stars": 1356,
+    "stars": 1357,
     "archived": false
   },
   {
@@ -603,7 +603,7 @@
     },
     "pre": null,
     "updated": "2026-11-28",
-    "stars": 894,
+    "stars": 895,
     "archived": false
   },
   {
@@ -672,8 +672,8 @@
       "date": "2026-11-27"
     },
     "pre": null,
-    "updated": "2026-11-29",
-    "stars": 1124,
+    "updated": "2026-11-30",
+    "stars": 1123,
     "archived": false
   },
   {
@@ -688,7 +688,7 @@
     },
     "pre": null,
     "updated": "2026-11-14",
-    "stars": 200,
+    "stars": 202,
     "archived": false
   },
   {
@@ -727,13 +727,13 @@
     "description": "",
     "category": "Homebrew",
     "stable": {
-      "tag": "v1.52",
-      "url": "https://github.com/B4ckd0orl/Padrino-Store/releases/tag/v1.52",
-      "date": "2026-11-26"
+      "tag": "v1.53",
+      "url": "https://github.com/B4ckd0orl/Padrino-Store/releases/tag/v1.53",
+      "date": "2026-11-30"
     },
     "pre": null,
-    "updated": "2026-11-26",
-    "stars": 393,
+    "updated": "2026-11-30",
+    "stars": 397,
     "archived": false
   },
   {
@@ -742,13 +742,13 @@
     "description": " Disk Space Analyzer for PS5",
     "category": "Tool",
     "stable": {
-      "tag": "v1.3.0",
-      "url": "https://github.com/igorwojda/ps5-disk-space-analyzer/releases/tag/v1.3.0",
+      "tag": "v1.3.1",
+      "url": "https://github.com/igorwojda/ps5-disk-space-analyzer/releases/tag/v1.3.1",
       "date": "2026-11-29"
     },
     "pre": null,
     "updated": "2026-11-29",
-    "stars": 76,
+    "stars": 82,
     "archived": false
   },
   {
@@ -792,8 +792,8 @@
       "date": "2026-11-29"
     },
     "pre": null,
-    "updated": "2026-11-29",
-    "stars": 858,
+    "updated": "2026-11-30",
+    "stars": 890,
     "archived": false
   }
 ]
