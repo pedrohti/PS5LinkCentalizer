@@ -30,17 +30,17 @@
       "date": "2026-11-12"
     },
     "updated": "2026-11-30",
-    "stars": 623,
+    "stars": 624,
     "archived": false
   },
   {
     "name": "ProsperoLight",
-    "url": "https://github.com/LedyBacer/ProsperoLight",
+    "url": "https://github.com/BlackBearRevived/ProsperoLight",
     "description": "An unofficial Moonlight port (game streaming) for PS5",
     "category": "Homebrew",
     "stable": {
       "tag": "01.000.110",
-      "url": "https://github.com/LedyBacer/ProsperoLight/releases/tag/01.000.110",
+      "url": "https://github.com/BlackBearRevived/ProsperoLight/releases/tag/01.000.110",
       "date": "2026-10-15"
     },
     "pre": null,
@@ -75,7 +75,7 @@
       "date": "2026-11-08"
     },
     "updated": "2026-11-14",
-    "stars": 1600,
+    "stars": 1601,
     "archived": false
   },
   {
@@ -135,7 +135,7 @@
     },
     "pre": null,
     "updated": "2026-11-30",
-    "stars": 899,
+    "stars": 905,
     "archived": false
   },
   {
@@ -165,7 +165,7 @@
     },
     "pre": null,
     "updated": "2026-11-23",
-    "stars": 1759,
+    "stars": 1761,
     "archived": false
   },
   {
@@ -195,7 +195,7 @@
       "date": "2026-11-30"
     },
     "updated": "2026-11-30",
-    "stars": 12992,
+    "stars": 12999,
     "archived": false
   },
   {
@@ -274,13 +274,13 @@
     "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
     "category": "PC Tool",
     "stable": {
-      "tag": "v13.0.15",
-      "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.0.15",
+      "tag": "v13.0.16",
+      "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.0.16",
       "date": "2026-12-01"
     },
     "pre": null,
     "updated": "2026-12-01",
-    "stars": 1554,
+    "stars": 1562,
     "archived": false
   },
   {
@@ -404,7 +404,7 @@
     },
     "pre": null,
     "updated": "2026-10-11",
-    "stars": 466,
+    "stars": 467,
     "archived": false
   },
   {
@@ -558,7 +558,7 @@
       "date": "2026-10-28"
     },
     "updated": "2026-11-19",
-    "stars": 1362,
+    "stars": 1364,
     "archived": false
   },
   {
@@ -688,7 +688,7 @@
     },
     "pre": null,
     "updated": "2026-11-14",
-    "stars": 204,
+    "stars": 205,
     "archived": false
   },
   {
@@ -733,7 +733,7 @@
     },
     "pre": null,
     "updated": "2026-12-01",
-    "stars": 413,
+    "stars": 414,
     "archived": false
   },
   {
@@ -748,7 +748,7 @@
     },
     "pre": null,
     "updated": "2026-11-30",
-    "stars": 91,
+    "stars": 92,
     "archived": false
   },
   {
@@ -787,13 +787,13 @@
     "description": "VI patches for PS5",
     "category": "Exploit",
     "stable": {
-      "tag": "v1.7.5",
-      "url": "https://github.com/ZiZc3/VI-Patch/releases/tag/v1.7.5",
-      "date": "2026-11-30"
+      "tag": "v1.8",
+      "url": "https://github.com/ZiZc3/VI-Patch/releases/tag/v1.8",
+      "date": "2026-12-01"
     },
     "pre": null,
-    "updated": "2026-11-30",
-    "stars": 978,
+    "updated": "2026-12-01",
+    "stars": 986,
     "archived": false
   },
   {
@@ -812,7 +812,7 @@
       "date": "2026-11-30"
     },
     "updated": "2026-11-30",
-    "stars": 706,
+    "stars": 745,
     "archived": false
   }
 ]
