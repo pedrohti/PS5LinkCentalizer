@@ -51,5 +51,6 @@
   { "repo": "igorwojda/ps5-disk-space-analyzer",           "category": "Tool" },
   { "repo": "ramalhoboss/BrowserPS5",                      "category": "Homebrew" },
   { "repo": "soniciso1/poopicker",                         "category": "Exploit" },
-  { "repo": "ZiZc3/VI-Patch",                               "category": "Exploit" }
+  { "repo": "ZiZc3/VI-Patch",                               "category": "Exploit" },
+  { "repo": "EchoStretch/kstuff-ng",                        "category": "Payload" }
 ]
