@@ -30,7 +30,7 @@
       "date": "2026-11-12"
     },
     "updated": "2026-11-30",
-    "stars": 621,
+    "stars": 623,
     "archived": false
   },
   {
@@ -60,7 +60,7 @@
     },
     "pre": null,
     "updated": "2026-10-12",
-    "stars": 630,
+    "stars": 633,
     "archived": false
   },
   {
@@ -75,7 +75,7 @@
       "date": "2026-11-08"
     },
     "updated": "2026-11-14",
-    "stars": 1592,
+    "stars": 1600,
     "archived": false
   },
   {
@@ -90,7 +90,7 @@
     },
     "pre": null,
     "updated": "2026-10-20",
-    "stars": 1064,
+    "stars": 1070,
     "archived": false
   },
   {
@@ -120,7 +120,7 @@
     },
     "pre": null,
     "updated": "2026-10-05",
-    "stars": 98,
+    "stars": 99,
     "archived": false
   },
   {
@@ -135,7 +135,7 @@
     },
     "pre": null,
     "updated": "2026-11-30",
-    "stars": 885,
+    "stars": 899,
     "archived": false
   },
   {
@@ -150,7 +150,7 @@
     },
     "pre": null,
     "updated": "2026-10-10",
-    "stars": 292,
+    "stars": 293,
     "archived": false
   },
   {
@@ -165,7 +165,7 @@
     },
     "pre": null,
     "updated": "2026-11-23",
-    "stars": 1753,
+    "stars": 1759,
     "archived": false
   },
   {
@@ -180,7 +180,7 @@
     },
     "pre": null,
     "updated": "2026-08-21",
-    "stars": 300,
+    "stars": 299,
     "archived": false
   },
   {
@@ -190,12 +190,12 @@
     "category": "Emulator",
     "stable": null,
     "pre": {
-      "tag": "KytyPS5-2026-11-26-61db2f8",
-      "url": "https://github.com/KytyPS5/KytyPS5/releases/tag/KytyPS5-2026-11-26-61db2f8",
-      "date": "2026-11-26"
+      "tag": "KytyPS5-2026-11-30-86a5da1",
+      "url": "https://github.com/KytyPS5/KytyPS5/releases/tag/KytyPS5-2026-11-30-86a5da1",
+      "date": "2026-11-30"
     },
-    "updated": "2026-11-26",
-    "stars": 12974,
+    "updated": "2026-11-30",
+    "stars": 12992,
     "archived": false
   },
   {
@@ -210,7 +210,7 @@
       "date": "2026-11-22"
     },
     "updated": "2026-11-22",
-    "stars": 455,
+    "stars": 456,
     "archived": false
   },
   {
@@ -235,7 +235,7 @@
     },
     "pre": null,
     "updated": "2026-11-15",
-    "stars": 400,
+    "stars": 402,
     "archived": false
   },
   {
@@ -250,7 +250,7 @@
     },
     "pre": null,
     "updated": "2026-10-19",
-    "stars": 300,
+    "stars": 301,
     "archived": false
   },
   {
@@ -265,7 +265,7 @@
     },
     "pre": null,
     "updated": "2026-11-26",
-    "stars": 503,
+    "stars": 504,
     "archived": false
   },
   {
@@ -274,13 +274,13 @@
     "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
     "category": "PC Tool",
     "stable": {
-      "tag": "v13.0.12",
-      "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.0.12",
-      "date": "2026-11-30"
+      "tag": "v13.0.15",
+      "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.0.15",
+      "date": "2026-12-01"
     },
     "pre": null,
-    "updated": "2026-11-30",
-    "stars": 1541,
+    "updated": "2026-12-01",
+    "stars": 1554,
     "archived": false
   },
   {
@@ -373,8 +373,8 @@
       "url": "https://github.com/premohq/PlayTendoh/releases/tag/es-de-1",
       "date": "2026-11-12"
     },
-    "updated": "2026-11-27",
-    "stars": 545,
+    "updated": "2026-12-01",
+    "stars": 546,
     "archived": false
   },
   {
@@ -404,7 +404,7 @@
     },
     "pre": null,
     "updated": "2026-10-11",
-    "stars": 460,
+    "stars": 466,
     "archived": false
   },
   {
@@ -449,7 +449,7 @@
     },
     "pre": null,
     "updated": "2026-09-19",
-    "stars": 143,
+    "stars": 144,
     "archived": false
   },
   {
@@ -464,7 +464,7 @@
     },
     "pre": null,
     "updated": "2026-11-30",
-    "stars": 42,
+    "stars": 43,
     "archived": false
   },
   {
@@ -494,7 +494,7 @@
     },
     "pre": null,
     "updated": "2026-11-30",
-    "stars": 256,
+    "stars": 263,
     "archived": false
   },
   {
@@ -509,7 +509,7 @@
     },
     "pre": null,
     "updated": "2026-11-23",
-    "stars": 1506,
+    "stars": 1504,
     "archived": false
   },
   {
@@ -558,7 +558,7 @@
       "date": "2026-10-28"
     },
     "updated": "2026-11-19",
-    "stars": 1360,
+    "stars": 1362,
     "archived": false
   },
   {
@@ -573,13 +573,13 @@
     },
     "pre": null,
     "updated": "2026-11-29",
-    "stars": 248,
+    "stars": 250,
     "archived": false
   },
   {
     "name": "CheatRunner",
     "url": "https://github.com/notmaj0r/CheatRunner",
-    "description": "Web-Based Cheat Trainer for PS5!",
+    "description": "A web-based Cheats & Patches for PS5!",
     "category": "Cheats",
     "stable": {
       "tag": "v0.18.1",
@@ -588,7 +588,7 @@
     },
     "pre": null,
     "updated": "2026-11-03",
-    "stars": 332,
+    "stars": 333,
     "archived": false
   },
   {
@@ -603,7 +603,7 @@
     },
     "pre": null,
     "updated": "2026-11-28",
-    "stars": 894,
+    "stars": 896,
     "archived": false
   },
   {
@@ -672,8 +672,8 @@
       "date": "2026-11-27"
     },
     "pre": null,
-    "updated": "2026-11-30",
-    "stars": 1124,
+    "updated": "2026-12-01",
+    "stars": 1123,
     "archived": false
   },
   {
@@ -727,13 +727,13 @@
     "description": "",
     "category": "Homebrew",
     "stable": {
-      "tag": "v1.53",
-      "url": "https://github.com/B4ckd0orl/Padrino-Store/releases/tag/v1.53",
-      "date": "2026-11-30"
+      "tag": "v1.55",
+      "url": "https://github.com/B4ckd0orl/Padrino-Store/releases/tag/v1.55",
+      "date": "2026-12-01"
     },
     "pre": null,
-    "updated": "2026-11-30",
-    "stars": 408,
+    "updated": "2026-12-01",
+    "stars": 413,
     "archived": false
   },
   {
@@ -742,13 +742,13 @@
     "description": " Disk Space Analyzer for PS5",
     "category": "Tool",
     "stable": {
-      "tag": "v1.3.1",
-      "url": "https://github.com/igorwojda/ps5-disk-space-analyzer/releases/tag/v1.3.1",
-      "date": "2026-11-29"
+      "tag": "v1.4.1",
+      "url": "https://github.com/igorwojda/ps5-disk-space-analyzer/releases/tag/v1.4.1",
+      "date": "2026-11-30"
     },
     "pre": null,
     "updated": "2026-11-30",
-    "stars": 88,
+    "stars": 91,
     "archived": false
   },
   {
@@ -793,7 +793,26 @@
     },
     "pre": null,
     "updated": "2026-11-30",
-    "stars": 956,
+    "stars": 978,
+    "archived": false
+  },
+  {
+    "name": "kstuff-ng",
+    "url": "https://github.com/EchoStretch/kstuff-ng",
+    "description": "",
+    "category": "Payload",
+    "stable": {
+      "tag": "v1.00",
+      "url": "https://github.com/EchoStretch/kstuff-ng/releases/tag/v1.00",
+      "date": "2026-11-30"
+    },
+    "pre": {
+      "tag": "v1.01",
+      "url": "https://github.com/EchoStretch/kstuff-ng/releases/tag/v1.01",
+      "date": "2026-11-30"
+    },
+    "updated": "2026-11-30",
+    "stars": 706,
     "archived": false
   }
 ]
