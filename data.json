@@ -29,8 +29,8 @@
       "url": "https://github.com/aydencharles/onionHEN/releases/tag/nightly",
       "date": "2026-11-12"
     },
-    "updated": "2026-11-30",
-    "stars": 624,
+    "updated": "2026-12-02",
+    "stars": 629,
     "archived": false
   },
   {
@@ -44,8 +44,8 @@
       "date": "2026-10-15"
     },
     "pre": null,
-    "updated": "2026-10-30",
-    "stars": 170,
+    "updated": "2026-12-02",
+    "stars": 171,
     "archived": false
   },
   {
@@ -60,7 +60,7 @@
     },
     "pre": null,
     "updated": "2026-10-12",
-    "stars": 633,
+    "stars": 644,
     "archived": false
   },
   {
@@ -74,8 +74,8 @@
       "url": "https://github.com/drakmor/ShadowMountPlus/releases/tag/1.7beta12",
       "date": "2026-11-08"
     },
-    "updated": "2026-11-14",
-    "stars": 1601,
+    "updated": "2026-12-01",
+    "stars": 1610,
     "archived": false
   },
   {
@@ -90,7 +90,7 @@
     },
     "pre": null,
     "updated": "2026-10-20",
-    "stars": 1070,
+    "stars": 1064,
     "archived": false
   },
   {
@@ -120,7 +120,7 @@
     },
     "pre": null,
     "updated": "2026-10-05",
-    "stars": 99,
+    "stars": 100,
     "archived": false
   },
   {
@@ -134,8 +134,8 @@
       "date": "2026-11-30"
     },
     "pre": null,
-    "updated": "2026-11-30",
-    "stars": 905,
+    "updated": "2026-12-01",
+    "stars": 915,
     "archived": false
   },
   {
@@ -150,7 +150,7 @@
     },
     "pre": null,
     "updated": "2026-10-10",
-    "stars": 293,
+    "stars": 294,
     "archived": false
   },
   {
@@ -165,7 +165,7 @@
     },
     "pre": null,
     "updated": "2026-11-23",
-    "stars": 1761,
+    "stars": 1773,
     "archived": false
   },
   {
@@ -195,7 +195,7 @@
       "date": "2026-11-30"
     },
     "updated": "2026-11-30",
-    "stars": 12999,
+    "stars": 13005,
     "archived": false
   },
   {
@@ -210,7 +210,7 @@
       "date": "2026-11-22"
     },
     "updated": "2026-11-22",
-    "stars": 456,
+    "stars": 458,
     "archived": false
   },
   {
@@ -235,7 +235,7 @@
     },
     "pre": null,
     "updated": "2026-11-15",
-    "stars": 402,
+    "stars": 404,
     "archived": false
   },
   {
@@ -250,7 +250,7 @@
     },
     "pre": null,
     "updated": "2026-10-19",
-    "stars": 301,
+    "stars": 303,
     "archived": false
   },
   {
@@ -265,7 +265,7 @@
     },
     "pre": null,
     "updated": "2026-11-26",
-    "stars": 504,
+    "stars": 506,
     "archived": false
   },
   {
@@ -274,13 +274,13 @@
     "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
     "category": "PC Tool",
     "stable": {
-      "tag": "v13.0.16",
-      "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.0.16",
-      "date": "2026-12-01"
+      "tag": "v13.0.17",
+      "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.0.17",
+      "date": "2026-12-02"
     },
     "pre": null,
-    "updated": "2026-12-01",
-    "stars": 1562,
+    "updated": "2026-12-02",
+    "stars": 1598,
     "archived": false
   },
   {
@@ -340,7 +340,7 @@
     },
     "pre": null,
     "updated": "2026-11-29",
-    "stars": 1717,
+    "stars": 1722,
     "archived": false
   },
   {
@@ -355,7 +355,7 @@
     },
     "pre": null,
     "updated": "2026-11-19",
-    "stars": 82,
+    "stars": 84,
     "archived": false
   },
   {
@@ -373,8 +373,8 @@
       "url": "https://github.com/premohq/PlayTendoh/releases/tag/es-de-1",
       "date": "2026-11-12"
     },
-    "updated": "2026-12-01",
-    "stars": 546,
+    "updated": "2026-12-02",
+    "stars": 549,
     "archived": false
   },
   {
@@ -389,7 +389,7 @@
     },
     "pre": null,
     "updated": "2026-10-24",
-    "stars": 149,
+    "stars": 151,
     "archived": false
   },
   {
@@ -404,7 +404,7 @@
     },
     "pre": null,
     "updated": "2026-10-11",
-    "stars": 467,
+    "stars": 471,
     "archived": false
   },
   {
@@ -419,7 +419,7 @@
     },
     "pre": null,
     "updated": "2026-11-29",
-    "stars": 592,
+    "stars": 593,
     "archived": false
   },
   {
@@ -449,7 +449,7 @@
     },
     "pre": null,
     "updated": "2026-09-19",
-    "stars": 144,
+    "stars": 146,
     "archived": false
   },
   {
@@ -494,7 +494,7 @@
     },
     "pre": null,
     "updated": "2026-11-30",
-    "stars": 263,
+    "stars": 264,
     "archived": false
   },
   {
@@ -508,8 +508,8 @@
       "date": "2026-11-23"
     },
     "pre": null,
-    "updated": "2026-11-23",
-    "stars": 1504,
+    "updated": "2026-12-01",
+    "stars": 1509,
     "archived": false
   },
   {
@@ -558,7 +558,7 @@
       "date": "2026-10-28"
     },
     "updated": "2026-11-19",
-    "stars": 1364,
+    "stars": 1370,
     "archived": false
   },
   {
@@ -588,7 +588,7 @@
     },
     "pre": null,
     "updated": "2026-11-03",
-    "stars": 333,
+    "stars": 334,
     "archived": false
   },
   {
@@ -603,7 +603,7 @@
     },
     "pre": null,
     "updated": "2026-11-28",
-    "stars": 896,
+    "stars": 899,
     "archived": false
   },
   {
@@ -671,9 +671,13 @@
       "url": "https://github.com/leolobato/playden-ps5/releases/tag/v0.12.0",
       "date": "2026-11-27"
     },
-    "pre": null,
-    "updated": "2026-12-01",
-    "stars": 1123,
+    "pre": {
+      "tag": "v0.13.0-beta.1",
+      "url": "https://github.com/leolobato/playden-ps5/releases/tag/v0.13.0-beta.1",
+      "date": "2026-12-01"
+    },
+    "updated": "2026-12-02",
+    "stars": 1124,
     "archived": false
   },
   {
@@ -688,7 +692,7 @@
     },
     "pre": null,
     "updated": "2026-11-14",
-    "stars": 205,
+    "stars": 209,
     "archived": false
   },
   {
@@ -733,7 +737,7 @@
     },
     "pre": null,
     "updated": "2026-12-01",
-    "stars": 414,
+    "stars": 429,
     "archived": false
   },
   {
@@ -742,13 +746,13 @@
     "description": " Disk Space Analyzer for PS5",
     "category": "Tool",
     "stable": {
-      "tag": "v1.4.1",
-      "url": "https://github.com/igorwojda/ps5-disk-space-analyzer/releases/tag/v1.4.1",
-      "date": "2026-11-30"
+      "tag": "v1.5.0",
+      "url": "https://github.com/igorwojda/ps5-disk-space-analyzer/releases/tag/v1.5.0",
+      "date": "2026-12-02"
     },
     "pre": null,
-    "updated": "2026-11-30",
-    "stars": 92,
+    "updated": "2026-12-02",
+    "stars": 95,
     "archived": false
   },
   {
@@ -763,7 +767,7 @@
       "date": "2026-11-18"
     },
     "updated": "2026-11-18",
-    "stars": 52,
+    "stars": 53,
     "archived": false
   },
   {
@@ -787,13 +791,13 @@
     "description": "VI patches for PS5",
     "category": "Exploit",
     "stable": {
-      "tag": "v1.8",
-      "url": "https://github.com/ZiZc3/VI-Patch/releases/tag/v1.8",
-      "date": "2026-12-01"
+      "tag": "v1.9.1",
+      "url": "https://github.com/ZiZc3/VI-Patch/releases/tag/v1.9.1",
+      "date": "2026-12-02"
     },
     "pre": null,
-    "updated": "2026-12-01",
-    "stars": 986,
+    "updated": "2026-12-02",
+    "stars": 1051,
     "archived": false
   },
   {
@@ -802,17 +806,13 @@
     "description": "",
     "category": "Payload",
     "stable": {
-      "tag": "v1.00",
-      "url": "https://github.com/EchoStretch/kstuff-ng/releases/tag/v1.00",
-      "date": "2026-11-30"
+      "tag": "v1.02",
+      "url": "https://github.com/EchoStretch/kstuff-ng/releases/tag/v1.02",
+      "date": "2026-12-02"
     },
-    "pre": {
-      "tag": "v1.01",
-      "url": "https://github.com/EchoStretch/kstuff-ng/releases/tag/v1.01",
-      "date": "2026-11-30"
-    },
-    "updated": "2026-11-30",
-    "stars": 745,
+    "pre": null,
+    "updated": "2026-12-02",
+    "stars": 883,
     "archived": false
   }
 ]
