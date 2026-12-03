@@ -25,12 +25,12 @@
       "date": "2026-10-15"
     },
     "pre": {
-      "tag": "nightly",
-      "url": "https://github.com/aydencharles/onionHEN/releases/tag/nightly",
-      "date": "2026-11-12"
+      "tag": "nightly-2026-12-02",
+      "url": "https://github.com/aydencharles/onionHEN/releases/tag/nightly-2026-12-02",
+      "date": "2026-12-02"
     },
     "updated": "2026-12-02",
-    "stars": 629,
+    "stars": 638,
     "archived": false
   },
   {
@@ -39,12 +39,12 @@
     "description": "An unofficial Moonlight port (game streaming) for PS5",
     "category": "Homebrew",
     "stable": {
-      "tag": "01.000.110",
-      "url": "https://github.com/BlackBearRevived/ProsperoLight/releases/tag/01.000.110",
-      "date": "2026-10-15"
+      "tag": "1.000.200",
+      "url": "https://github.com/BlackBearRevived/ProsperoLight/releases/tag/1.000.200",
+      "date": "2026-12-03"
     },
     "pre": null,
-    "updated": "2026-12-02",
+    "updated": "2026-12-03",
     "stars": 171,
     "archived": false
   },
@@ -60,7 +60,7 @@
     },
     "pre": null,
     "updated": "2026-10-12",
-    "stars": 644,
+    "stars": 651,
     "archived": false
   },
   {
@@ -75,7 +75,7 @@
       "date": "2026-11-08"
     },
     "updated": "2026-12-01",
-    "stars": 1610,
+    "stars": 1630,
     "archived": false
   },
   {
@@ -90,7 +90,7 @@
     },
     "pre": null,
     "updated": "2026-10-20",
-    "stars": 1064,
+    "stars": 1063,
     "archived": false
   },
   {
@@ -105,7 +105,7 @@
     },
     "pre": null,
     "updated": "2026-10-03",
-    "stars": 210,
+    "stars": 211,
     "archived": false
   },
   {
@@ -120,7 +120,7 @@
     },
     "pre": null,
     "updated": "2026-10-05",
-    "stars": 100,
+    "stars": 104,
     "archived": false
   },
   {
@@ -135,7 +135,7 @@
     },
     "pre": null,
     "updated": "2026-12-01",
-    "stars": 915,
+    "stars": 928,
     "archived": false
   },
   {
@@ -150,7 +150,7 @@
     },
     "pre": null,
     "updated": "2026-10-10",
-    "stars": 294,
+    "stars": 295,
     "archived": false
   },
   {
@@ -165,7 +165,7 @@
     },
     "pre": null,
     "updated": "2026-11-23",
-    "stars": 1773,
+    "stars": 1786,
     "archived": false
   },
   {
@@ -180,7 +180,7 @@
     },
     "pre": null,
     "updated": "2026-08-21",
-    "stars": 299,
+    "stars": 300,
     "archived": false
   },
   {
@@ -195,7 +195,7 @@
       "date": "2026-11-30"
     },
     "updated": "2026-11-30",
-    "stars": 13005,
+    "stars": 13025,
     "archived": false
   },
   {
@@ -210,7 +210,7 @@
       "date": "2026-11-22"
     },
     "updated": "2026-11-22",
-    "stars": 458,
+    "stars": 459,
     "archived": false
   },
   {
@@ -235,7 +235,7 @@
     },
     "pre": null,
     "updated": "2026-11-15",
-    "stars": 404,
+    "stars": 407,
     "archived": false
   },
   {
@@ -250,7 +250,7 @@
     },
     "pre": null,
     "updated": "2026-10-19",
-    "stars": 303,
+    "stars": 304,
     "archived": false
   },
   {
@@ -265,7 +265,7 @@
     },
     "pre": null,
     "updated": "2026-11-26",
-    "stars": 506,
+    "stars": 510,
     "archived": false
   },
   {
@@ -274,13 +274,13 @@
     "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
     "category": "PC Tool",
     "stable": {
-      "tag": "v13.0.17",
-      "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.0.17",
-      "date": "2026-12-02"
+      "tag": "v13.0.21",
+      "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.0.21",
+      "date": "2026-12-03"
     },
     "pre": null,
-    "updated": "2026-12-02",
-    "stars": 1598,
+    "updated": "2026-12-03",
+    "stars": 1621,
     "archived": false
   },
   {
@@ -340,7 +340,7 @@
     },
     "pre": null,
     "updated": "2026-11-29",
-    "stars": 1722,
+    "stars": 1727,
     "archived": false
   },
   {
@@ -349,13 +349,13 @@
     "description": "Tailscale for jailbroken PS5: reach the console over your tailnet for Remote Play and stream to it with Moonlight/Sunshine (unofficial)",
     "category": "Network",
     "stable": {
-      "tag": "v0.7.5",
-      "url": "https://github.com/holdmysocks/ps5-tailscale/releases/tag/v0.7.5",
-      "date": "2026-11-19"
+      "tag": "v0.7.6",
+      "url": "https://github.com/holdmysocks/ps5-tailscale/releases/tag/v0.7.6",
+      "date": "2026-12-02"
     },
     "pre": null,
-    "updated": "2026-11-19",
-    "stars": 84,
+    "updated": "2026-12-02",
+    "stars": 86,
     "archived": false
   },
   {
@@ -374,7 +374,7 @@
       "date": "2026-11-12"
     },
     "updated": "2026-12-02",
-    "stars": 549,
+    "stars": 551,
     "archived": false
   },
   {
@@ -389,7 +389,7 @@
     },
     "pre": null,
     "updated": "2026-10-24",
-    "stars": 151,
+    "stars": 152,
     "archived": false
   },
   {
@@ -404,7 +404,7 @@
     },
     "pre": null,
     "updated": "2026-10-11",
-    "stars": 471,
+    "stars": 477,
     "archived": false
   },
   {
@@ -419,7 +419,7 @@
     },
     "pre": null,
     "updated": "2026-11-29",
-    "stars": 593,
+    "stars": 598,
     "archived": false
   },
   {
@@ -449,7 +449,7 @@
     },
     "pre": null,
     "updated": "2026-09-19",
-    "stars": 146,
+    "stars": 148,
     "archived": false
   },
   {
@@ -494,7 +494,7 @@
     },
     "pre": null,
     "updated": "2026-11-30",
-    "stars": 264,
+    "stars": 265,
     "archived": false
   },
   {
@@ -509,8 +509,8 @@
     },
     "pre": null,
     "updated": "2026-12-01",
-    "stars": 1509,
-    "archived": false
+    "stars": 1513,
+    "archived": true
   },
   {
     "name": "PSSwanStation",
@@ -558,7 +558,7 @@
       "date": "2026-10-28"
     },
     "updated": "2026-11-19",
-    "stars": 1370,
+    "stars": 1371,
     "archived": false
   },
   {
@@ -588,7 +588,7 @@
     },
     "pre": null,
     "updated": "2026-11-03",
-    "stars": 334,
+    "stars": 337,
     "archived": false
   },
   {
@@ -597,13 +597,13 @@
     "description": "Package installer for PS5",
     "category": "Homebrew",
     "stable": {
-      "tag": "2.0.0",
-      "url": "https://github.com/D3ATHLY/blackbox/releases/tag/2.0.0",
-      "date": "2026-11-08"
+      "tag": "2.1.3",
+      "url": "https://github.com/D3ATHLY/blackbox/releases/tag/2.1.3",
+      "date": "2026-12-02"
     },
     "pre": null,
-    "updated": "2026-11-28",
-    "stars": 899,
+    "updated": "2026-12-02",
+    "stars": 904,
     "archived": false
   },
   {
@@ -672,12 +672,12 @@
       "date": "2026-11-27"
     },
     "pre": {
-      "tag": "v0.13.0-beta.1",
-      "url": "https://github.com/leolobato/playden-ps5/releases/tag/v0.13.0-beta.1",
-      "date": "2026-12-01"
+      "tag": "v0.13.0-beta.2",
+      "url": "https://github.com/leolobato/playden-ps5/releases/tag/v0.13.0-beta.2",
+      "date": "2026-12-02"
     },
-    "updated": "2026-12-02",
-    "stars": 1124,
+    "updated": "2026-12-03",
+    "stars": 1128,
     "archived": false
   },
   {
@@ -686,12 +686,12 @@
     "description": "Y2JB Installer for PS5",
     "category": "PC Tool",
     "stable": {
-      "tag": "v1.4.0",
-      "url": "https://github.com/jamesst20/ps5-y2jb-installer/releases/tag/v1.4.0",
-      "date": "2026-11-14"
+      "tag": "v1.4.1",
+      "url": "https://github.com/jamesst20/ps5-y2jb-installer/releases/tag/v1.4.1",
+      "date": "2026-12-02"
     },
     "pre": null,
-    "updated": "2026-11-14",
+    "updated": "2026-12-02",
     "stars": 209,
     "archived": false
   },
@@ -707,7 +707,7 @@
     },
     "pre": null,
     "updated": "2026-10-27",
-    "stars": 224,
+    "stars": 225,
     "archived": false
   },
   {
@@ -731,13 +731,13 @@
     "description": "",
     "category": "Homebrew",
     "stable": {
-      "tag": "v1.55",
-      "url": "https://github.com/B4ckd0orl/Padrino-Store/releases/tag/v1.55",
-      "date": "2026-12-01"
+      "tag": "v1.56",
+      "url": "https://github.com/B4ckd0orl/Padrino-Store/releases/tag/v1.56",
+      "date": "2026-12-03"
     },
     "pre": null,
-    "updated": "2026-12-01",
-    "stars": 429,
+    "updated": "2026-12-03",
+    "stars": 434,
     "archived": false
   },
   {
@@ -746,8 +746,8 @@
     "description": " Disk Space Analyzer for PS5",
     "category": "Tool",
     "stable": {
-      "tag": "v1.5.0",
-      "url": "https://github.com/igorwojda/ps5-disk-space-analyzer/releases/tag/v1.5.0",
+      "tag": "v1.5.1",
+      "url": "https://github.com/igorwojda/ps5-disk-space-analyzer/releases/tag/v1.5.1",
       "date": "2026-12-02"
     },
     "pre": null,
@@ -797,7 +797,7 @@
     },
     "pre": null,
     "updated": "2026-12-02",
-    "stars": 1051,
+    "stars": 1117,
     "archived": false
   },
   {
@@ -811,8 +811,8 @@
       "date": "2026-12-02"
     },
     "pre": null,
-    "updated": "2026-12-02",
-    "stars": 883,
+    "updated": "2026-12-03",
+    "stars": 991,
     "archived": false
   }
 ]
