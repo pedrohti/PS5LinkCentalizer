@@ -25,12 +25,12 @@
       "date": "2026-10-15"
     },
     "pre": {
-      "tag": "nightly-2026-12-02",
-      "url": "https://github.com/aydencharles/onionHEN/releases/tag/nightly-2026-12-02",
-      "date": "2026-12-02"
+      "tag": "nightly-2026-12-04",
+      "url": "https://github.com/aydencharles/onionHEN/releases/tag/nightly-2026-12-04",
+      "date": "2026-12-03"
     },
-    "updated": "2026-12-02",
-    "stars": 638,
+    "updated": "2026-12-03",
+    "stars": 663,
     "archived": false
   },
   {
@@ -45,7 +45,7 @@
     },
     "pre": null,
     "updated": "2026-12-03",
-    "stars": 171,
+    "stars": 172,
     "archived": false
   },
   {
@@ -60,7 +60,7 @@
     },
     "pre": null,
     "updated": "2026-10-12",
-    "stars": 651,
+    "stars": 659,
     "archived": false
   },
   {
@@ -75,7 +75,7 @@
       "date": "2026-11-08"
     },
     "updated": "2026-12-01",
-    "stars": 1630,
+    "stars": 1648,
     "archived": false
   },
   {
@@ -90,7 +90,7 @@
     },
     "pre": null,
     "updated": "2026-10-20",
-    "stars": 1063,
+    "stars": 1066,
     "archived": false
   },
   {
@@ -105,7 +105,7 @@
     },
     "pre": null,
     "updated": "2026-10-03",
-    "stars": 211,
+    "stars": 214,
     "archived": false
   },
   {
@@ -120,7 +120,7 @@
     },
     "pre": null,
     "updated": "2026-10-05",
-    "stars": 104,
+    "stars": 106,
     "archived": false
   },
   {
@@ -135,7 +135,7 @@
     },
     "pre": null,
     "updated": "2026-12-01",
-    "stars": 928,
+    "stars": 943,
     "archived": false
   },
   {
@@ -150,7 +150,7 @@
     },
     "pre": null,
     "updated": "2026-10-10",
-    "stars": 295,
+    "stars": 298,
     "archived": false
   },
   {
@@ -165,7 +165,7 @@
     },
     "pre": null,
     "updated": "2026-11-23",
-    "stars": 1786,
+    "stars": 1804,
     "archived": false
   },
   {
@@ -180,7 +180,7 @@
     },
     "pre": null,
     "updated": "2026-08-21",
-    "stars": 300,
+    "stars": 299,
     "archived": false
   },
   {
@@ -190,12 +190,12 @@
     "category": "Emulator",
     "stable": null,
     "pre": {
-      "tag": "KytyPS5-2026-11-30-86a5da1",
-      "url": "https://github.com/KytyPS5/KytyPS5/releases/tag/KytyPS5-2026-11-30-86a5da1",
-      "date": "2026-11-30"
+      "tag": "KytyPS5-2026-12-04-d3e3251",
+      "url": "https://github.com/KytyPS5/KytyPS5/releases/tag/KytyPS5-2026-12-04-d3e3251",
+      "date": "2026-12-04"
     },
-    "updated": "2026-11-30",
-    "stars": 13025,
+    "updated": "2026-12-04",
+    "stars": 13044,
     "archived": false
   },
   {
@@ -210,7 +210,7 @@
       "date": "2026-11-22"
     },
     "updated": "2026-11-22",
-    "stars": 459,
+    "stars": 461,
     "archived": false
   },
   {
@@ -235,7 +235,7 @@
     },
     "pre": null,
     "updated": "2026-11-15",
-    "stars": 407,
+    "stars": 409,
     "archived": false
   },
   {
@@ -250,7 +250,7 @@
     },
     "pre": null,
     "updated": "2026-10-19",
-    "stars": 304,
+    "stars": 306,
     "archived": false
   },
   {
@@ -265,7 +265,7 @@
     },
     "pre": null,
     "updated": "2026-11-26",
-    "stars": 510,
+    "stars": 512,
     "archived": false
   },
   {
@@ -274,13 +274,13 @@
     "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
     "category": "PC Tool",
     "stable": {
-      "tag": "v13.0.21",
-      "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.0.21",
-      "date": "2026-12-03"
+      "tag": "v13.1.0",
+      "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.1.0",
+      "date": "2026-12-04"
     },
     "pre": null,
-    "updated": "2026-12-03",
-    "stars": 1621,
+    "updated": "2026-12-04",
+    "stars": 1644,
     "archived": false
   },
   {
@@ -339,8 +339,8 @@
       "date": "2026-11-29"
     },
     "pre": null,
-    "updated": "2026-11-29",
-    "stars": 1727,
+    "updated": "2026-12-04",
+    "stars": 1729,
     "archived": false
   },
   {
@@ -374,7 +374,7 @@
       "date": "2026-11-12"
     },
     "updated": "2026-12-02",
-    "stars": 551,
+    "stars": 554,
     "archived": false
   },
   {
@@ -389,7 +389,7 @@
     },
     "pre": null,
     "updated": "2026-10-24",
-    "stars": 152,
+    "stars": 153,
     "archived": false
   },
   {
@@ -404,7 +404,7 @@
     },
     "pre": null,
     "updated": "2026-10-11",
-    "stars": 477,
+    "stars": 480,
     "archived": false
   },
   {
@@ -419,7 +419,7 @@
     },
     "pre": null,
     "updated": "2026-11-29",
-    "stars": 598,
+    "stars": 602,
     "archived": false
   },
   {
@@ -494,7 +494,7 @@
     },
     "pre": null,
     "updated": "2026-11-30",
-    "stars": 265,
+    "stars": 266,
     "archived": false
   },
   {
@@ -509,7 +509,7 @@
     },
     "pre": null,
     "updated": "2026-12-01",
-    "stars": 1513,
+    "stars": 1514,
     "archived": true
   },
   {
@@ -539,7 +539,7 @@
     },
     "pre": null,
     "updated": "2026-11-26",
-    "stars": 31,
+    "stars": 32,
     "archived": false
   },
   {
@@ -558,7 +558,7 @@
       "date": "2026-10-28"
     },
     "updated": "2026-11-19",
-    "stars": 1371,
+    "stars": 1378,
     "archived": false
   },
   {
@@ -573,7 +573,7 @@
     },
     "pre": null,
     "updated": "2026-11-29",
-    "stars": 250,
+    "stars": 251,
     "archived": false
   },
   {
@@ -588,7 +588,7 @@
     },
     "pre": null,
     "updated": "2026-11-03",
-    "stars": 337,
+    "stars": 340,
     "archived": false
   },
   {
@@ -602,8 +602,8 @@
       "date": "2026-12-02"
     },
     "pre": null,
-    "updated": "2026-12-02",
-    "stars": 904,
+    "updated": "2026-12-04",
+    "stars": 913,
     "archived": false
   },
   {
@@ -628,7 +628,7 @@
     },
     "pre": null,
     "updated": "2026-10-15",
-    "stars": 56,
+    "stars": 57,
     "archived": false
   },
   {
@@ -676,8 +676,8 @@
       "url": "https://github.com/leolobato/playden-ps5/releases/tag/v0.13.0-beta.2",
       "date": "2026-12-02"
     },
-    "updated": "2026-12-03",
-    "stars": 1128,
+    "updated": "2026-12-04",
+    "stars": 1133,
     "archived": false
   },
   {
@@ -692,7 +692,7 @@
     },
     "pre": null,
     "updated": "2026-12-02",
-    "stars": 209,
+    "stars": 218,
     "archived": false
   },
   {
@@ -707,7 +707,7 @@
     },
     "pre": null,
     "updated": "2026-10-27",
-    "stars": 225,
+    "stars": 227,
     "archived": false
   },
   {
@@ -737,7 +737,7 @@
     },
     "pre": null,
     "updated": "2026-12-03",
-    "stars": 434,
+    "stars": 438,
     "archived": false
   },
   {
@@ -746,13 +746,13 @@
     "description": " Disk Space Analyzer for PS5",
     "category": "Tool",
     "stable": {
-      "tag": "v1.5.1",
-      "url": "https://github.com/igorwojda/ps5-disk-space-analyzer/releases/tag/v1.5.1",
-      "date": "2026-12-02"
+      "tag": "v1.6.2",
+      "url": "https://github.com/igorwojda/ps5-disk-space-analyzer/releases/tag/v1.6.2",
+      "date": "2026-12-04"
     },
     "pre": null,
-    "updated": "2026-12-02",
-    "stars": 95,
+    "updated": "2026-12-04",
+    "stars": 100,
     "archived": false
   },
   {
@@ -767,7 +767,7 @@
       "date": "2026-11-18"
     },
     "updated": "2026-11-18",
-    "stars": 53,
+    "stars": 55,
     "archived": false
   },
   {
@@ -791,13 +791,13 @@
     "description": "VI patches for PS5",
     "category": "Exploit",
     "stable": {
-      "tag": "v1.9.1",
-      "url": "https://github.com/ZiZc3/VI-Patch/releases/tag/v1.9.1",
-      "date": "2026-12-02"
+      "tag": "v1.9.2",
+      "url": "https://github.com/ZiZc3/VI-Patch/releases/tag/v1.9.2",
+      "date": "2026-12-03"
     },
     "pre": null,
-    "updated": "2026-12-02",
-    "stars": 1117,
+    "updated": "2026-12-03",
+    "stars": 1157,
     "archived": false
   },
   {
@@ -806,13 +806,13 @@
     "description": "",
     "category": "Payload",
     "stable": {
-      "tag": "v1.02",
-      "url": "https://github.com/EchoStretch/kstuff-ng/releases/tag/v1.02",
-      "date": "2026-12-02"
+      "tag": "v1.03",
+      "url": "https://github.com/EchoStretch/kstuff-ng/releases/tag/v1.03",
+      "date": "2026-12-03"
     },
     "pre": null,
-    "updated": "2026-12-03",
-    "stars": 991,
+    "updated": "2026-12-04",
+    "stars": 1062,
     "archived": false
   }
 ]
