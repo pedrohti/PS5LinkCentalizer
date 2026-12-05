@@ -30,7 +30,7 @@
       "date": "2026-12-04"
     },
     "updated": "2026-12-04",
-    "stars": 680,
+    "stars": 684,
     "archived": false
   },
   {
@@ -60,7 +60,7 @@
     },
     "pre": null,
     "updated": "2026-10-12",
-    "stars": 665,
+    "stars": 666,
     "archived": false
   },
   {
@@ -75,7 +75,7 @@
       "date": "2026-11-08"
     },
     "updated": "2026-12-01",
-    "stars": 1660,
+    "stars": 1661,
     "archived": false
   },
   {
@@ -90,7 +90,7 @@
     },
     "pre": null,
     "updated": "2026-10-20",
-    "stars": 1066,
+    "stars": 1065,
     "archived": false
   },
   {
@@ -120,7 +120,7 @@
     },
     "pre": null,
     "updated": "2026-10-05",
-    "stars": 106,
+    "stars": 107,
     "archived": false
   },
   {
@@ -135,7 +135,7 @@
     },
     "pre": null,
     "updated": "2026-12-05",
-    "stars": 950,
+    "stars": 955,
     "archived": false
   },
   {
@@ -165,7 +165,7 @@
     },
     "pre": null,
     "updated": "2026-11-23",
-    "stars": 1812,
+    "stars": 1819,
     "archived": false
   },
   {
@@ -195,7 +195,7 @@
       "date": "2026-12-04"
     },
     "updated": "2026-12-04",
-    "stars": 13060,
+    "stars": 13061,
     "archived": false
   },
   {
@@ -274,13 +274,13 @@
     "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
     "category": "PC Tool",
     "stable": {
-      "tag": "v13.1.4",
-      "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.1.4",
+      "tag": "v13.1.5",
+      "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.1.5",
       "date": "2026-12-05"
     },
     "pre": null,
     "updated": "2026-12-05",
-    "stars": 1658,
+    "stars": 1668,
     "archived": false
   },
   {
@@ -389,7 +389,7 @@
     },
     "pre": null,
     "updated": "2026-10-24",
-    "stars": 156,
+    "stars": 157,
     "archived": false
   },
   {
@@ -404,7 +404,7 @@
     },
     "pre": null,
     "updated": "2026-10-11",
-    "stars": 484,
+    "stars": 487,
     "archived": false
   },
   {
@@ -509,7 +509,7 @@
     },
     "pre": null,
     "updated": "2026-12-01",
-    "stars": 1515,
+    "stars": 1514,
     "archived": true
   },
   {
@@ -558,7 +558,7 @@
       "date": "2026-10-28"
     },
     "updated": "2026-11-19",
-    "stars": 1384,
+    "stars": 1385,
     "archived": false
   },
   {
@@ -588,7 +588,7 @@
     },
     "pre": null,
     "updated": "2026-11-03",
-    "stars": 340,
+    "stars": 341,
     "archived": false
   },
   {
@@ -602,8 +602,8 @@
       "date": "2026-12-02"
     },
     "pre": null,
-    "updated": "2026-12-04",
-    "stars": 922,
+    "updated": "2026-12-05",
+    "stars": 923,
     "archived": false
   },
   {
@@ -658,7 +658,7 @@
     },
     "pre": null,
     "updated": "2026-12-05",
-    "stars": 8,
+    "stars": 9,
     "archived": false
   },
   {
@@ -677,7 +677,7 @@
       "date": "2026-12-04"
     },
     "updated": "2026-12-05",
-    "stars": 1134,
+    "stars": 1135,
     "archived": false
   },
   {
@@ -692,7 +692,7 @@
     },
     "pre": null,
     "updated": "2026-12-02",
-    "stars": 222,
+    "stars": 223,
     "archived": false
   },
   {
@@ -737,7 +737,7 @@
     },
     "pre": null,
     "updated": "2026-12-04",
-    "stars": 440,
+    "stars": 443,
     "archived": false
   },
   {
@@ -797,7 +797,7 @@
     },
     "pre": null,
     "updated": "2026-12-05",
-    "stars": 1193,
+    "stars": 1200,
     "archived": false
   },
   {
@@ -812,7 +812,7 @@
     },
     "pre": null,
     "updated": "2026-12-04",
-    "stars": 1116,
+    "stars": 1143,
     "archived": false
   }
 ]
