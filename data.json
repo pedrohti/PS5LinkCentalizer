@@ -30,7 +30,7 @@
       "date": "2026-12-04"
     },
     "updated": "2026-12-06",
-    "stars": 692,
+    "stars": 698,
     "archived": false
   },
   {
@@ -45,7 +45,7 @@
     },
     "pre": null,
     "updated": "2026-12-06",
-    "stars": 173,
+    "stars": 174,
     "archived": false
   },
   {
@@ -60,7 +60,7 @@
     },
     "pre": null,
     "updated": "2026-10-12",
-    "stars": 679,
+    "stars": 688,
     "archived": false
   },
   {
@@ -75,7 +75,7 @@
       "date": "2026-11-08"
     },
     "updated": "2026-12-01",
-    "stars": 1671,
+    "stars": 1677,
     "archived": false
   },
   {
@@ -90,7 +90,7 @@
     },
     "pre": null,
     "updated": "2026-10-20",
-    "stars": 1064,
+    "stars": 1065,
     "archived": false
   },
   {
@@ -120,7 +120,7 @@
     },
     "pre": null,
     "updated": "2026-10-05",
-    "stars": 107,
+    "stars": 108,
     "archived": false
   },
   {
@@ -135,7 +135,7 @@
     },
     "pre": null,
     "updated": "2026-12-05",
-    "stars": 969,
+    "stars": 971,
     "archived": false
   },
   {
@@ -150,7 +150,7 @@
     },
     "pre": null,
     "updated": "2026-10-10",
-    "stars": 304,
+    "stars": 305,
     "archived": false
   },
   {
@@ -165,7 +165,7 @@
     },
     "pre": null,
     "updated": "2026-11-23",
-    "stars": 1829,
+    "stars": 1832,
     "archived": false
   },
   {
@@ -195,7 +195,7 @@
       "date": "2026-12-04"
     },
     "updated": "2026-12-04",
-    "stars": 13073,
+    "stars": 13082,
     "archived": false
   },
   {
@@ -235,7 +235,7 @@
     },
     "pre": null,
     "updated": "2026-11-15",
-    "stars": 411,
+    "stars": 412,
     "archived": false
   },
   {
@@ -265,7 +265,7 @@
     },
     "pre": null,
     "updated": "2026-11-26",
-    "stars": 519,
+    "stars": 520,
     "archived": false
   },
   {
@@ -274,13 +274,13 @@
     "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
     "category": "PC Tool",
     "stable": {
-      "tag": "v13.1.9",
-      "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.1.9",
+      "tag": "v13.1.10",
+      "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.1.10",
       "date": "2026-12-06"
     },
     "pre": null,
     "updated": "2026-12-06",
-    "stars": 1681,
+    "stars": 1687,
     "archived": false
   },
   {
@@ -340,7 +340,7 @@
     },
     "pre": null,
     "updated": "2026-12-04",
-    "stars": 1731,
+    "stars": 1732,
     "archived": false
   },
   {
@@ -355,7 +355,7 @@
     },
     "pre": null,
     "updated": "2026-12-02",
-    "stars": 86,
+    "stars": 87,
     "archived": false
   },
   {
@@ -404,7 +404,7 @@
     },
     "pre": null,
     "updated": "2026-10-11",
-    "stars": 493,
+    "stars": 494,
     "archived": false
   },
   {
@@ -419,7 +419,7 @@
     },
     "pre": null,
     "updated": "2026-12-06",
-    "stars": 603,
+    "stars": 605,
     "archived": false
   },
   {
@@ -509,7 +509,7 @@
     },
     "pre": null,
     "updated": "2026-12-01",
-    "stars": 1515,
+    "stars": 1516,
     "archived": true
   },
   {
@@ -524,7 +524,7 @@
     },
     "pre": null,
     "updated": "2026-11-29",
-    "stars": 41,
+    "stars": 42,
     "archived": false
   },
   {
@@ -558,7 +558,7 @@
       "date": "2026-10-28"
     },
     "updated": "2026-11-19",
-    "stars": 1391,
+    "stars": 1394,
     "archived": false
   },
   {
@@ -573,7 +573,7 @@
     },
     "pre": null,
     "updated": "2026-11-29",
-    "stars": 253,
+    "stars": 254,
     "archived": false
   },
   {
@@ -603,7 +603,7 @@
     },
     "pre": null,
     "updated": "2026-12-06",
-    "stars": 927,
+    "stars": 928,
     "archived": false
   },
   {
@@ -667,17 +667,13 @@
     "description": "Play your Steam library's Windows games on a jailbroken PS5.",
     "category": "Hmebrew",
     "stable": {
-      "tag": "v0.12.0",
-      "url": "https://github.com/leolobato/playden-ps5/releases/tag/v0.12.0",
-      "date": "2026-11-27"
-    },
-    "pre": {
-      "tag": "v0.13.0-beta.5",
-      "url": "https://github.com/leolobato/playden-ps5/releases/tag/v0.13.0-beta.5",
+      "tag": "v0.13.0",
+      "url": "https://github.com/leolobato/playden-ps5/releases/tag/v0.13.0",
       "date": "2026-12-06"
     },
+    "pre": null,
     "updated": "2026-12-06",
-    "stars": 1138,
+    "stars": 1139,
     "archived": false
   },
   {
@@ -692,7 +688,7 @@
     },
     "pre": null,
     "updated": "2026-12-02",
-    "stars": 223,
+    "stars": 224,
     "archived": false
   },
   {
@@ -737,7 +733,7 @@
     },
     "pre": null,
     "updated": "2026-12-04",
-    "stars": 447,
+    "stars": 452,
     "archived": false
   },
   {
@@ -751,8 +747,8 @@
       "date": "2026-12-04"
     },
     "pre": null,
-    "updated": "2026-12-05",
-    "stars": 107,
+    "updated": "2026-12-06",
+    "stars": 110,
     "archived": false
   },
   {
@@ -767,7 +763,7 @@
       "date": "2026-11-18"
     },
     "updated": "2026-11-18",
-    "stars": 56,
+    "stars": 57,
     "archived": false
   },
   {
@@ -791,13 +787,13 @@
     "description": "VI patches for PS5",
     "category": "Exploit",
     "stable": {
-      "tag": "v1.9.4",
-      "url": "https://github.com/ZiZc3/VI-Patch/releases/tag/v1.9.4",
-      "date": "2026-12-04"
+      "tag": "v1.9.5",
+      "url": "https://github.com/ZiZc3/VI-Patch/releases/tag/v1.9.5",
+      "date": "2026-12-06"
     },
     "pre": null,
-    "updated": "2026-12-05",
-    "stars": 1234,
+    "updated": "2026-12-06",
+    "stars": 1241,
     "archived": false
   },
   {
@@ -812,7 +808,7 @@
     },
     "pre": null,
     "updated": "2026-12-04",
-    "stars": 1196,
+    "stars": 1209,
     "archived": false
   }
 ]
