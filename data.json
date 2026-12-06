@@ -30,7 +30,7 @@
       "date": "2026-12-04"
     },
     "updated": "2026-12-04",
-    "stars": 686,
+    "stars": 689,
     "archived": false
   },
   {
@@ -44,7 +44,7 @@
       "date": "2026-12-03"
     },
     "pre": null,
-    "updated": "2026-12-04",
+    "updated": "2026-12-06",
     "stars": 172,
     "archived": false
   },
@@ -60,7 +60,7 @@
     },
     "pre": null,
     "updated": "2026-10-12",
-    "stars": 670,
+    "stars": 674,
     "archived": false
   },
   {
@@ -75,7 +75,7 @@
       "date": "2026-11-08"
     },
     "updated": "2026-12-01",
-    "stars": 1664,
+    "stars": 1665,
     "archived": false
   },
   {
@@ -90,7 +90,7 @@
     },
     "pre": null,
     "updated": "2026-10-20",
-    "stars": 1065,
+    "stars": 1064,
     "archived": false
   },
   {
@@ -135,7 +135,7 @@
     },
     "pre": null,
     "updated": "2026-12-05",
-    "stars": 959,
+    "stars": 962,
     "archived": false
   },
   {
@@ -165,7 +165,7 @@
     },
     "pre": null,
     "updated": "2026-11-23",
-    "stars": 1823,
+    "stars": 1822,
     "archived": false
   },
   {
@@ -195,7 +195,7 @@
       "date": "2026-12-04"
     },
     "updated": "2026-12-04",
-    "stars": 13067,
+    "stars": 13069,
     "archived": false
   },
   {
@@ -210,7 +210,7 @@
       "date": "2026-11-22"
     },
     "updated": "2026-11-22",
-    "stars": 463,
+    "stars": 464,
     "archived": false
   },
   {
@@ -265,7 +265,7 @@
     },
     "pre": null,
     "updated": "2026-11-26",
-    "stars": 516,
+    "stars": 517,
     "archived": false
   },
   {
@@ -274,13 +274,13 @@
     "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
     "category": "PC Tool",
     "stable": {
-      "tag": "v13.1.7",
-      "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.1.7",
-      "date": "2026-12-05"
+      "tag": "v13.1.8",
+      "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.1.8",
+      "date": "2026-12-06"
     },
     "pre": null,
-    "updated": "2026-12-05",
-    "stars": 1674,
+    "updated": "2026-12-06",
+    "stars": 1675,
     "archived": false
   },
   {
@@ -404,7 +404,7 @@
     },
     "pre": null,
     "updated": "2026-10-11",
-    "stars": 490,
+    "stars": 492,
     "archived": false
   },
   {
@@ -413,12 +413,12 @@
     "description": "Native PS5 app store for the homebrew catalog at ProsperoStore.net (title PPSA99000) https://discord.gg/Drx8tsqq3B",
     "category": "Homebrew",
     "stable": {
-      "tag": "v1.000.121",
-      "url": "https://github.com/darkxex/ProsperoStore/releases/tag/v1.000.121",
-      "date": "2026-11-29"
+      "tag": "v1.000.122",
+      "url": "https://github.com/darkxex/ProsperoStore/releases/tag/v1.000.122",
+      "date": "2026-12-06"
     },
     "pre": null,
-    "updated": "2026-12-05",
+    "updated": "2026-12-06",
     "stars": 603,
     "archived": false
   },
@@ -509,7 +509,7 @@
     },
     "pre": null,
     "updated": "2026-12-01",
-    "stars": 1514,
+    "stars": 1515,
     "archived": true
   },
   {
@@ -588,7 +588,7 @@
     },
     "pre": null,
     "updated": "2026-11-03",
-    "stars": 341,
+    "stars": 340,
     "archived": false
   },
   {
@@ -672,11 +672,11 @@
       "date": "2026-11-27"
     },
     "pre": {
-      "tag": "v0.13.0-beta.4",
-      "url": "https://github.com/leolobato/playden-ps5/releases/tag/v0.13.0-beta.4",
-      "date": "2026-12-05"
+      "tag": "v0.13.0-beta.5",
+      "url": "https://github.com/leolobato/playden-ps5/releases/tag/v0.13.0-beta.5",
+      "date": "2026-12-06"
     },
-    "updated": "2026-12-05",
+    "updated": "2026-12-06",
     "stars": 1136,
     "archived": false
   },
@@ -737,7 +737,7 @@
     },
     "pre": null,
     "updated": "2026-12-04",
-    "stars": 443,
+    "stars": 445,
     "archived": false
   },
   {
@@ -797,7 +797,7 @@
     },
     "pre": null,
     "updated": "2026-12-05",
-    "stars": 1213,
+    "stars": 1226,
     "archived": false
   },
   {
@@ -812,7 +812,7 @@
     },
     "pre": null,
     "updated": "2026-12-04",
-    "stars": 1160,
+    "stars": 1170,
     "archived": false
   }
 ]
