@@ -19,18 +19,14 @@
     "url": "https://github.com/aydencharles/onionHEN",
     "description": "Yet another HEN enabler for jailbroken PS5",
     "category": "HEN",
-    "stable": {
-      "tag": "v0.9.0",
-      "url": "https://github.com/aydencharles/onionHEN/releases/tag/v0.9.0",
-      "date": "2026-10-15"
-    },
+    "stable": null,
     "pre": {
-      "tag": "nightly-2026-12-07",
-      "url": "https://github.com/aydencharles/onionHEN/releases/tag/nightly-2026-12-07",
-      "date": "2026-12-06"
+      "tag": "v1.0.0-beta3",
+      "url": "https://github.com/aydencharles/onionHEN/releases/tag/v1.0.0-beta3",
+      "date": "2026-12-07"
     },
-    "updated": "2026-12-06",
-    "stars": 699,
+    "updated": "2026-12-07",
+    "stars": 705,
     "archived": false
   },
   {
@@ -44,8 +40,8 @@
       "date": "2026-12-06"
     },
     "pre": null,
-    "updated": "2026-12-06",
-    "stars": 174,
+    "updated": "2026-12-07",
+    "stars": 175,
     "archived": false
   },
   {
@@ -60,7 +56,7 @@
     },
     "pre": null,
     "updated": "2026-10-12",
-    "stars": 693,
+    "stars": 697,
     "archived": false
   },
   {
@@ -75,7 +71,7 @@
       "date": "2026-11-08"
     },
     "updated": "2026-12-01",
-    "stars": 1678,
+    "stars": 1681,
     "archived": false
   },
   {
@@ -90,7 +86,7 @@
     },
     "pre": null,
     "updated": "2026-10-20",
-    "stars": 1065,
+    "stars": 1067,
     "archived": false
   },
   {
@@ -135,7 +131,7 @@
     },
     "pre": null,
     "updated": "2026-12-05",
-    "stars": 972,
+    "stars": 971,
     "archived": false
   },
   {
@@ -150,7 +146,7 @@
     },
     "pre": null,
     "updated": "2026-10-10",
-    "stars": 305,
+    "stars": 306,
     "archived": false
   },
   {
@@ -165,7 +161,7 @@
     },
     "pre": null,
     "updated": "2026-11-23",
-    "stars": 1833,
+    "stars": 1836,
     "archived": false
   },
   {
@@ -195,7 +191,7 @@
       "date": "2026-12-04"
     },
     "updated": "2026-12-04",
-    "stars": 13082,
+    "stars": 13084,
     "archived": false
   },
   {
@@ -235,7 +231,7 @@
     },
     "pre": null,
     "updated": "2026-11-15",
-    "stars": 413,
+    "stars": 411,
     "archived": false
   },
   {
@@ -265,7 +261,7 @@
     },
     "pre": null,
     "updated": "2026-11-26",
-    "stars": 520,
+    "stars": 521,
     "archived": false
   },
   {
@@ -274,13 +270,13 @@
     "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
     "category": "PC Tool",
     "stable": {
-      "tag": "v13.1.11",
-      "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.1.11",
+      "tag": "v13.1.12",
+      "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.1.12",
       "date": "2026-12-07"
     },
     "pre": null,
     "updated": "2026-12-07",
-    "stars": 1691,
+    "stars": 1701,
     "archived": false
   },
   {
@@ -340,7 +336,7 @@
     },
     "pre": null,
     "updated": "2026-12-04",
-    "stars": 1733,
+    "stars": 1732,
     "archived": false
   },
   {
@@ -355,7 +351,7 @@
     },
     "pre": null,
     "updated": "2026-12-02",
-    "stars": 87,
+    "stars": 88,
     "archived": false
   },
   {
@@ -404,7 +400,7 @@
     },
     "pre": null,
     "updated": "2026-10-11",
-    "stars": 496,
+    "stars": 497,
     "archived": false
   },
   {
@@ -419,7 +415,7 @@
     },
     "pre": null,
     "updated": "2026-12-06",
-    "stars": 607,
+    "stars": 611,
     "archived": false
   },
   {
@@ -449,7 +445,7 @@
     },
     "pre": null,
     "updated": "2026-09-19",
-    "stars": 153,
+    "stars": 154,
     "archived": false
   },
   {
@@ -479,7 +475,7 @@
     },
     "pre": null,
     "updated": "2026-10-11",
-    "stars": 70,
+    "stars": 71,
     "archived": false
   },
   {
@@ -494,7 +490,7 @@
     },
     "pre": null,
     "updated": "2026-11-30",
-    "stars": 266,
+    "stars": 265,
     "archived": false
   },
   {
@@ -509,7 +505,7 @@
     },
     "pre": null,
     "updated": "2026-12-01",
-    "stars": 1516,
+    "stars": 1515,
     "archived": true
   },
   {
@@ -558,7 +554,7 @@
       "date": "2026-10-28"
     },
     "updated": "2026-11-19",
-    "stars": 1395,
+    "stars": 1394,
     "archived": false
   },
   {
@@ -602,8 +598,8 @@
       "date": "2026-12-02"
     },
     "pre": null,
-    "updated": "2026-12-06",
-    "stars": 928,
+    "updated": "2026-12-07",
+    "stars": 929,
     "archived": false
   },
   {
@@ -658,7 +654,7 @@
     },
     "pre": null,
     "updated": "2026-12-05",
-    "stars": 9,
+    "stars": 10,
     "archived": false
   },
   {
@@ -672,7 +668,7 @@
       "date": "2026-12-06"
     },
     "pre": null,
-    "updated": "2026-12-06",
+    "updated": "2026-12-07",
     "stars": 1139,
     "archived": false
   },
@@ -703,7 +699,7 @@
     },
     "pre": null,
     "updated": "2026-10-27",
-    "stars": 231,
+    "stars": 230,
     "archived": false
   },
   {
@@ -747,7 +743,7 @@
       "date": "2026-12-04"
     },
     "pre": null,
-    "updated": "2026-12-06",
+    "updated": "2026-12-07",
     "stars": 110,
     "archived": false
   },
@@ -763,7 +759,7 @@
       "date": "2026-11-18"
     },
     "updated": "2026-11-18",
-    "stars": 57,
+    "stars": 58,
     "archived": false
   },
   {
@@ -793,7 +789,7 @@
     },
     "pre": null,
     "updated": "2026-12-06",
-    "stars": 1248,
+    "stars": 1261,
     "archived": false
   },
   {
@@ -808,7 +804,7 @@
     },
     "pre": null,
     "updated": "2026-12-04",
-    "stars": 1214,
+    "stars": 1234,
     "archived": false
   }
 ]
