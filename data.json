@@ -25,12 +25,12 @@
       "date": "2026-10-15"
     },
     "pre": {
-      "tag": "nightly-2026-12-05",
-      "url": "https://github.com/aydencharles/onionHEN/releases/tag/nightly-2026-12-05",
-      "date": "2026-12-04"
+      "tag": "nightly-2026-12-07",
+      "url": "https://github.com/aydencharles/onionHEN/releases/tag/nightly-2026-12-07",
+      "date": "2026-12-06"
     },
     "updated": "2026-12-06",
-    "stars": 698,
+    "stars": 699,
     "archived": false
   },
   {
@@ -39,9 +39,9 @@
     "description": "An unofficial Moonlight port (game streaming) for PS5",
     "category": "Homebrew",
     "stable": {
-      "tag": "1.000.200",
-      "url": "https://github.com/BlackBearRevived/ProsperoLight/releases/tag/1.000.200",
-      "date": "2026-12-03"
+      "tag": "1.000.250",
+      "url": "https://github.com/BlackBearRevived/ProsperoLight/releases/tag/1.000.250",
+      "date": "2026-12-06"
     },
     "pre": null,
     "updated": "2026-12-06",
@@ -60,7 +60,7 @@
     },
     "pre": null,
     "updated": "2026-10-12",
-    "stars": 688,
+    "stars": 693,
     "archived": false
   },
   {
@@ -75,7 +75,7 @@
       "date": "2026-11-08"
     },
     "updated": "2026-12-01",
-    "stars": 1677,
+    "stars": 1678,
     "archived": false
   },
   {
@@ -135,7 +135,7 @@
     },
     "pre": null,
     "updated": "2026-12-05",
-    "stars": 971,
+    "stars": 972,
     "archived": false
   },
   {
@@ -165,7 +165,7 @@
     },
     "pre": null,
     "updated": "2026-11-23",
-    "stars": 1832,
+    "stars": 1833,
     "archived": false
   },
   {
@@ -235,7 +235,7 @@
     },
     "pre": null,
     "updated": "2026-11-15",
-    "stars": 412,
+    "stars": 413,
     "archived": false
   },
   {
@@ -274,13 +274,13 @@
     "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
     "category": "PC Tool",
     "stable": {
-      "tag": "v13.1.10",
-      "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.1.10",
-      "date": "2026-12-06"
+      "tag": "v13.1.11",
+      "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.1.11",
+      "date": "2026-12-07"
     },
     "pre": null,
-    "updated": "2026-12-06",
-    "stars": 1687,
+    "updated": "2026-12-07",
+    "stars": 1691,
     "archived": false
   },
   {
@@ -340,7 +340,7 @@
     },
     "pre": null,
     "updated": "2026-12-04",
-    "stars": 1732,
+    "stars": 1733,
     "archived": false
   },
   {
@@ -404,7 +404,7 @@
     },
     "pre": null,
     "updated": "2026-10-11",
-    "stars": 494,
+    "stars": 496,
     "archived": false
   },
   {
@@ -419,7 +419,7 @@
     },
     "pre": null,
     "updated": "2026-12-06",
-    "stars": 605,
+    "stars": 607,
     "archived": false
   },
   {
@@ -558,7 +558,7 @@
       "date": "2026-10-28"
     },
     "updated": "2026-11-19",
-    "stars": 1394,
+    "stars": 1395,
     "archived": false
   },
   {
@@ -573,7 +573,7 @@
     },
     "pre": null,
     "updated": "2026-11-29",
-    "stars": 254,
+    "stars": 255,
     "archived": false
   },
   {
@@ -588,7 +588,7 @@
     },
     "pre": null,
     "updated": "2026-11-03",
-    "stars": 340,
+    "stars": 341,
     "archived": false
   },
   {
@@ -703,7 +703,7 @@
     },
     "pre": null,
     "updated": "2026-10-27",
-    "stars": 230,
+    "stars": 231,
     "archived": false
   },
   {
@@ -733,7 +733,7 @@
     },
     "pre": null,
     "updated": "2026-12-04",
-    "stars": 452,
+    "stars": 453,
     "archived": false
   },
   {
@@ -793,7 +793,7 @@
     },
     "pre": null,
     "updated": "2026-12-06",
-    "stars": 1241,
+    "stars": 1248,
     "archived": false
   },
   {
@@ -808,7 +808,7 @@
     },
     "pre": null,
     "updated": "2026-12-04",
-    "stars": 1209,
+    "stars": 1214,
     "archived": false
   }
 ]
