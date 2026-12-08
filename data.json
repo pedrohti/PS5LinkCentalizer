@@ -26,7 +26,7 @@
       "date": "2026-12-07"
     },
     "updated": "2026-12-07",
-    "stars": 713,
+    "stars": 715,
     "archived": false
   },
   {
@@ -35,12 +35,12 @@
     "description": "An unofficial Moonlight port (game streaming) for PS5",
     "category": "Homebrew",
     "stable": {
-      "tag": "1.000.250",
-      "url": "https://github.com/BlackBearRevived/ProsperoLight/releases/tag/1.000.250",
-      "date": "2026-12-06"
+      "tag": "1.000.280",
+      "url": "https://github.com/BlackBearRevived/ProsperoLight/releases/tag/1.000.280",
+      "date": "2026-12-08"
     },
     "pre": null,
-    "updated": "2026-12-07",
+    "updated": "2026-12-08",
     "stars": 177,
     "archived": false
   },
@@ -56,7 +56,7 @@
     },
     "pre": null,
     "updated": "2026-10-12",
-    "stars": 706,
+    "stars": 713,
     "archived": false
   },
   {
@@ -71,7 +71,7 @@
       "date": "2026-11-08"
     },
     "updated": "2026-12-01",
-    "stars": 1686,
+    "stars": 1698,
     "archived": false
   },
   {
@@ -101,7 +101,7 @@
     },
     "pre": null,
     "updated": "2026-10-03",
-    "stars": 216,
+    "stars": 217,
     "archived": false
   },
   {
@@ -131,7 +131,7 @@
     },
     "pre": null,
     "updated": "2026-12-05",
-    "stars": 986,
+    "stars": 989,
     "archived": false
   },
   {
@@ -161,7 +161,7 @@
     },
     "pre": null,
     "updated": "2026-12-07",
-    "stars": 1864,
+    "stars": 1917,
     "archived": false
   },
   {
@@ -191,7 +191,7 @@
       "date": "2026-12-04"
     },
     "updated": "2026-12-04",
-    "stars": 13085,
+    "stars": 13088,
     "archived": false
   },
   {
@@ -206,7 +206,7 @@
       "date": "2026-11-22"
     },
     "updated": "2026-11-22",
-    "stars": 466,
+    "stars": 469,
     "archived": false
   },
   {
@@ -270,13 +270,13 @@
     "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
     "category": "PC Tool",
     "stable": {
-      "tag": "v13.1.14",
-      "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.1.14",
-      "date": "2026-12-07"
+      "tag": "v13.1.17",
+      "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.1.17",
+      "date": "2026-12-08"
     },
     "pre": null,
-    "updated": "2026-12-07",
-    "stars": 1708,
+    "updated": "2026-12-08",
+    "stars": 1715,
     "archived": false
   },
   {
@@ -336,7 +336,7 @@
     },
     "pre": null,
     "updated": "2026-12-04",
-    "stars": 1737,
+    "stars": 1739,
     "archived": false
   },
   {
@@ -369,7 +369,7 @@
       "url": "https://github.com/premohq/PlayTendoh/releases/tag/es-de-1",
       "date": "2026-11-12"
     },
-    "updated": "2026-12-02",
+    "updated": "2026-12-08",
     "stars": 558,
     "archived": false
   },
@@ -385,7 +385,7 @@
     },
     "pre": null,
     "updated": "2026-10-24",
-    "stars": 159,
+    "stars": 160,
     "archived": false
   },
   {
@@ -394,13 +394,13 @@
     "description": "App patching system for PS4/PS5",
     "category": "Homebrew",
     "stable": {
-      "tag": "38108724867",
-      "url": "https://github.com/illusionyy/ps-patch-system/releases/tag/38108724867",
-      "date": "2026-10-11"
+      "tag": "48007192576",
+      "url": "https://github.com/illusionyy/ps-patch-system/releases/tag/48007192576",
+      "date": "2026-12-08"
     },
     "pre": null,
-    "updated": "2026-10-11",
-    "stars": 501,
+    "updated": "2026-12-08",
+    "stars": 504,
     "archived": false
   },
   {
@@ -415,7 +415,7 @@
     },
     "pre": null,
     "updated": "2026-12-06",
-    "stars": 614,
+    "stars": 615,
     "archived": false
   },
   {
@@ -505,7 +505,7 @@
     },
     "pre": null,
     "updated": "2026-12-01",
-    "stars": 1516,
+    "stars": 1517,
     "archived": true
   },
   {
@@ -549,12 +549,12 @@
       "date": "2026-05-01"
     },
     "pre": {
-      "tag": "v1.2.0-dev-b8ac3b3",
-      "url": "https://github.com/itsPLK/ps5-y2jb-autoloader/releases/tag/v1.2.0-dev-b8ac3b3",
-      "date": "2026-12-07"
+      "tag": "v1.2.0-b8ac3b3",
+      "url": "https://github.com/itsPLK/ps5-y2jb-autoloader/releases/tag/v1.2.0-b8ac3b3",
+      "date": "2026-12-08"
     },
-    "updated": "2026-12-07",
-    "stars": 1403,
+    "updated": "2026-12-08",
+    "stars": 1428,
     "archived": false
   },
   {
@@ -569,7 +569,7 @@
     },
     "pre": null,
     "updated": "2026-11-29",
-    "stars": 255,
+    "stars": 257,
     "archived": false
   },
   {
@@ -598,7 +598,7 @@
       "date": "2026-12-02"
     },
     "pre": null,
-    "updated": "2026-12-07",
+    "updated": "2026-12-08",
     "stars": 932,
     "archived": false
   },
@@ -672,8 +672,8 @@
       "url": "https://github.com/leolobato/playden-ps5/releases/tag/v0.14.0-beta.1",
       "date": "2026-12-07"
     },
-    "updated": "2026-12-07",
-    "stars": 1140,
+    "updated": "2026-12-08",
+    "stars": 1142,
     "archived": false
   },
   {
@@ -688,7 +688,7 @@
     },
     "pre": null,
     "updated": "2026-12-02",
-    "stars": 225,
+    "stars": 227,
     "archived": false
   },
   {
@@ -703,7 +703,7 @@
     },
     "pre": null,
     "updated": "2026-10-27",
-    "stars": 231,
+    "stars": 233,
     "archived": false
   },
   {
@@ -733,7 +733,7 @@
     },
     "pre": null,
     "updated": "2026-12-07",
-    "stars": 454,
+    "stars": 455,
     "archived": false
   },
   {
@@ -747,8 +747,8 @@
       "date": "2026-12-04"
     },
     "pre": null,
-    "updated": "2026-12-07",
-    "stars": 109,
+    "updated": "2026-12-08",
+    "stars": 110,
     "archived": false
   },
   {
@@ -793,7 +793,7 @@
     },
     "pre": null,
     "updated": "2026-12-06",
-    "stars": 1275,
+    "stars": 1280,
     "archived": false
   },
   {
@@ -808,7 +808,7 @@
     },
     "pre": null,
     "updated": "2026-12-04",
-    "stars": 1247,
+    "stars": 1268,
     "archived": false
   }
 ]
