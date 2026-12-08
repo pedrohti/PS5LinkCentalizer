@@ -26,7 +26,7 @@
       "date": "2026-12-07"
     },
     "updated": "2026-12-07",
-    "stars": 705,
+    "stars": 713,
     "archived": false
   },
   {
@@ -41,7 +41,7 @@
     },
     "pre": null,
     "updated": "2026-12-07",
-    "stars": 175,
+    "stars": 177,
     "archived": false
   },
   {
@@ -56,7 +56,7 @@
     },
     "pre": null,
     "updated": "2026-10-12",
-    "stars": 697,
+    "stars": 706,
     "archived": false
   },
   {
@@ -71,7 +71,7 @@
       "date": "2026-11-08"
     },
     "updated": "2026-12-01",
-    "stars": 1681,
+    "stars": 1686,
     "archived": false
   },
   {
@@ -86,7 +86,7 @@
     },
     "pre": null,
     "updated": "2026-10-20",
-    "stars": 1067,
+    "stars": 1068,
     "archived": false
   },
   {
@@ -101,7 +101,7 @@
     },
     "pre": null,
     "updated": "2026-10-03",
-    "stars": 215,
+    "stars": 216,
     "archived": false
   },
   {
@@ -131,7 +131,7 @@
     },
     "pre": null,
     "updated": "2026-12-05",
-    "stars": 971,
+    "stars": 986,
     "archived": false
   },
   {
@@ -146,7 +146,7 @@
     },
     "pre": null,
     "updated": "2026-10-10",
-    "stars": 306,
+    "stars": 307,
     "archived": false
   },
   {
@@ -155,13 +155,13 @@
     "description": "An automated payload loader for exploited PS5 consoles",
     "category": "Exploit",
     "stable": {
-      "tag": "v0.8.4",
-      "url": "https://github.com/itsPLK/ps5-webkit-autoloader/releases/tag/v0.8.4",
-      "date": "2026-11-23"
+      "tag": "v0.9.0",
+      "url": "https://github.com/itsPLK/ps5-webkit-autoloader/releases/tag/v0.9.0",
+      "date": "2026-12-07"
     },
     "pre": null,
-    "updated": "2026-11-23",
-    "stars": 1836,
+    "updated": "2026-12-07",
+    "stars": 1864,
     "archived": false
   },
   {
@@ -191,7 +191,7 @@
       "date": "2026-12-04"
     },
     "updated": "2026-12-04",
-    "stars": 13084,
+    "stars": 13085,
     "archived": false
   },
   {
@@ -231,7 +231,7 @@
     },
     "pre": null,
     "updated": "2026-11-15",
-    "stars": 411,
+    "stars": 413,
     "archived": false
   },
   {
@@ -246,7 +246,7 @@
     },
     "pre": null,
     "updated": "2026-10-19",
-    "stars": 312,
+    "stars": 313,
     "archived": false
   },
   {
@@ -261,7 +261,7 @@
     },
     "pre": null,
     "updated": "2026-11-26",
-    "stars": 521,
+    "stars": 526,
     "archived": false
   },
   {
@@ -270,13 +270,13 @@
     "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
     "category": "PC Tool",
     "stable": {
-      "tag": "v13.1.12",
-      "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.1.12",
+      "tag": "v13.1.14",
+      "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.1.14",
       "date": "2026-12-07"
     },
     "pre": null,
     "updated": "2026-12-07",
-    "stars": 1701,
+    "stars": 1708,
     "archived": false
   },
   {
@@ -336,7 +336,7 @@
     },
     "pre": null,
     "updated": "2026-12-04",
-    "stars": 1732,
+    "stars": 1737,
     "archived": false
   },
   {
@@ -351,7 +351,7 @@
     },
     "pre": null,
     "updated": "2026-12-02",
-    "stars": 88,
+    "stars": 89,
     "archived": false
   },
   {
@@ -370,7 +370,7 @@
       "date": "2026-11-12"
     },
     "updated": "2026-12-02",
-    "stars": 557,
+    "stars": 558,
     "archived": false
   },
   {
@@ -385,7 +385,7 @@
     },
     "pre": null,
     "updated": "2026-10-24",
-    "stars": 157,
+    "stars": 159,
     "archived": false
   },
   {
@@ -400,7 +400,7 @@
     },
     "pre": null,
     "updated": "2026-10-11",
-    "stars": 497,
+    "stars": 501,
     "archived": false
   },
   {
@@ -415,7 +415,7 @@
     },
     "pre": null,
     "updated": "2026-12-06",
-    "stars": 611,
+    "stars": 614,
     "archived": false
   },
   {
@@ -490,7 +490,7 @@
     },
     "pre": null,
     "updated": "2026-11-30",
-    "stars": 265,
+    "stars": 266,
     "archived": false
   },
   {
@@ -505,7 +505,7 @@
     },
     "pre": null,
     "updated": "2026-12-01",
-    "stars": 1515,
+    "stars": 1516,
     "archived": true
   },
   {
@@ -535,7 +535,7 @@
     },
     "pre": null,
     "updated": "2026-11-26",
-    "stars": 32,
+    "stars": 33,
     "archived": false
   },
   {
@@ -549,12 +549,12 @@
       "date": "2026-05-01"
     },
     "pre": {
-      "tag": "v1.1.0-ba879c8",
-      "url": "https://github.com/itsPLK/ps5-y2jb-autoloader/releases/tag/v1.1.0-ba879c8",
-      "date": "2026-10-28"
+      "tag": "v1.2.0-dev-b8ac3b3",
+      "url": "https://github.com/itsPLK/ps5-y2jb-autoloader/releases/tag/v1.2.0-dev-b8ac3b3",
+      "date": "2026-12-07"
     },
-    "updated": "2026-11-19",
-    "stars": 1394,
+    "updated": "2026-12-07",
+    "stars": 1403,
     "archived": false
   },
   {
@@ -584,7 +584,7 @@
     },
     "pre": null,
     "updated": "2026-11-03",
-    "stars": 341,
+    "stars": 343,
     "archived": false
   },
   {
@@ -599,7 +599,7 @@
     },
     "pre": null,
     "updated": "2026-12-07",
-    "stars": 929,
+    "stars": 932,
     "archived": false
   },
   {
@@ -667,9 +667,13 @@
       "url": "https://github.com/leolobato/playden-ps5/releases/tag/v0.13.0",
       "date": "2026-12-06"
     },
-    "pre": null,
+    "pre": {
+      "tag": "v0.14.0-beta.1",
+      "url": "https://github.com/leolobato/playden-ps5/releases/tag/v0.14.0-beta.1",
+      "date": "2026-12-07"
+    },
     "updated": "2026-12-07",
-    "stars": 1139,
+    "stars": 1140,
     "archived": false
   },
   {
@@ -684,7 +688,7 @@
     },
     "pre": null,
     "updated": "2026-12-02",
-    "stars": 224,
+    "stars": 225,
     "archived": false
   },
   {
@@ -699,7 +703,7 @@
     },
     "pre": null,
     "updated": "2026-10-27",
-    "stars": 230,
+    "stars": 231,
     "archived": false
   },
   {
@@ -728,8 +732,8 @@
       "date": "2026-12-04"
     },
     "pre": null,
-    "updated": "2026-12-04",
-    "stars": 453,
+    "updated": "2026-12-07",
+    "stars": 454,
     "archived": false
   },
   {
@@ -744,7 +748,7 @@
     },
     "pre": null,
     "updated": "2026-12-07",
-    "stars": 110,
+    "stars": 109,
     "archived": false
   },
   {
@@ -789,7 +793,7 @@
     },
     "pre": null,
     "updated": "2026-12-06",
-    "stars": 1261,
+    "stars": 1275,
     "archived": false
   },
   {
@@ -804,7 +808,7 @@
     },
     "pre": null,
     "updated": "2026-12-04",
-    "stars": 1234,
+    "stars": 1247,
     "archived": false
   }
 ]
