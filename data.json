@@ -26,7 +26,7 @@
       "date": "2026-12-07"
     },
     "updated": "2026-12-07",
-    "stars": 716,
+    "stars": 718,
     "archived": false
   },
   {
@@ -40,7 +40,7 @@
       "date": "2026-12-08"
     },
     "pre": null,
-    "updated": "2026-12-08",
+    "updated": "2026-12-09",
     "stars": 177,
     "archived": false
   },
@@ -56,7 +56,7 @@
     },
     "pre": null,
     "updated": "2026-10-12",
-    "stars": 714,
+    "stars": 717,
     "archived": false
   },
   {
@@ -71,7 +71,7 @@
       "date": "2026-11-08"
     },
     "updated": "2026-12-01",
-    "stars": 1703,
+    "stars": 1710,
     "archived": false
   },
   {
@@ -131,7 +131,7 @@
     },
     "pre": null,
     "updated": "2026-12-05",
-    "stars": 993,
+    "stars": 997,
     "archived": false
   },
   {
@@ -161,7 +161,7 @@
     },
     "pre": null,
     "updated": "2026-12-07",
-    "stars": 1937,
+    "stars": 1950,
     "archived": false
   },
   {
@@ -191,7 +191,7 @@
       "date": "2026-12-04"
     },
     "updated": "2026-12-04",
-    "stars": 13093,
+    "stars": 13098,
     "archived": false
   },
   {
@@ -206,7 +206,7 @@
       "date": "2026-11-22"
     },
     "updated": "2026-11-22",
-    "stars": 469,
+    "stars": 470,
     "archived": false
   },
   {
@@ -270,13 +270,13 @@
     "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
     "category": "PC Tool",
     "stable": {
-      "tag": "v13.1.19",
-      "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.1.19",
+      "tag": "v13.1.20",
+      "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.1.20",
       "date": "2026-12-08"
     },
     "pre": null,
     "updated": "2026-12-08",
-    "stars": 1720,
+    "stars": 1725,
     "archived": false
   },
   {
@@ -369,8 +369,8 @@
       "url": "https://github.com/premohq/PlayTendoh/releases/tag/es-de-1",
       "date": "2026-11-12"
     },
-    "updated": "2026-12-08",
-    "stars": 558,
+    "updated": "2026-12-09",
+    "stars": 561,
     "archived": false
   },
   {
@@ -385,7 +385,7 @@
     },
     "pre": null,
     "updated": "2026-10-24",
-    "stars": 160,
+    "stars": 161,
     "archived": false
   },
   {
@@ -400,7 +400,7 @@
     },
     "pre": null,
     "updated": "2026-12-08",
-    "stars": 504,
+    "stars": 505,
     "archived": false
   },
   {
@@ -415,7 +415,7 @@
     },
     "pre": null,
     "updated": "2026-12-06",
-    "stars": 615,
+    "stars": 616,
     "archived": false
   },
   {
@@ -445,7 +445,7 @@
     },
     "pre": null,
     "updated": "2026-09-19",
-    "stars": 156,
+    "stars": 157,
     "archived": false
   },
   {
@@ -519,7 +519,7 @@
       "date": "2026-11-29"
     },
     "pre": null,
-    "updated": "2026-11-29",
+    "updated": "2026-12-09",
     "stars": 42,
     "archived": false
   },
@@ -554,7 +554,7 @@
       "date": "2026-12-08"
     },
     "updated": "2026-12-08",
-    "stars": 1459,
+    "stars": 1468,
     "archived": false
   },
   {
@@ -599,7 +599,7 @@
     },
     "pre": null,
     "updated": "2026-12-08",
-    "stars": 934,
+    "stars": 935,
     "archived": false
   },
   {
@@ -672,8 +672,8 @@
       "url": "https://github.com/leolobato/playden-ps5/releases/tag/v0.14.0-beta.1",
       "date": "2026-12-07"
     },
-    "updated": "2026-12-08",
-    "stars": 1142,
+    "updated": "2026-12-09",
+    "stars": 1143,
     "archived": false
   },
   {
@@ -688,7 +688,7 @@
     },
     "pre": null,
     "updated": "2026-12-02",
-    "stars": 228,
+    "stars": 231,
     "archived": false
   },
   {
@@ -733,7 +733,7 @@
     },
     "pre": null,
     "updated": "2026-12-07",
-    "stars": 455,
+    "stars": 456,
     "archived": false
   },
   {
@@ -793,7 +793,7 @@
     },
     "pre": null,
     "updated": "2026-12-06",
-    "stars": 1286,
+    "stars": 1292,
     "archived": false
   },
   {
@@ -808,7 +808,7 @@
     },
     "pre": null,
     "updated": "2026-12-04",
-    "stars": 1281,
+    "stars": 1295,
     "archived": false
   }
 ]
