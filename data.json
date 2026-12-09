@@ -21,12 +21,12 @@
     "category": "HEN",
     "stable": null,
     "pre": {
-      "tag": "v1.0.0-beta3",
-      "url": "https://github.com/aydencharles/onionHEN/releases/tag/v1.0.0-beta3",
-      "date": "2026-12-07"
+      "tag": "v1.0.0-beta4",
+      "url": "https://github.com/aydencharles/onionHEN/releases/tag/v1.0.0-beta4",
+      "date": "2026-12-09"
     },
-    "updated": "2026-12-07",
-    "stars": 718,
+    "updated": "2026-12-09",
+    "stars": 724,
     "archived": false
   },
   {
@@ -41,7 +41,7 @@
     },
     "pre": null,
     "updated": "2026-12-09",
-    "stars": 177,
+    "stars": 178,
     "archived": false
   },
   {
@@ -56,7 +56,7 @@
     },
     "pre": null,
     "updated": "2026-10-12",
-    "stars": 717,
+    "stars": 721,
     "archived": false
   },
   {
@@ -71,7 +71,7 @@
       "date": "2026-11-08"
     },
     "updated": "2026-12-01",
-    "stars": 1710,
+    "stars": 1715,
     "archived": false
   },
   {
@@ -131,7 +131,7 @@
     },
     "pre": null,
     "updated": "2026-12-05",
-    "stars": 997,
+    "stars": 1001,
     "archived": false
   },
   {
@@ -161,7 +161,7 @@
     },
     "pre": null,
     "updated": "2026-12-07",
-    "stars": 1950,
+    "stars": 1961,
     "archived": false
   },
   {
@@ -176,7 +176,7 @@
     },
     "pre": null,
     "updated": "2026-08-21",
-    "stars": 299,
+    "stars": 298,
     "archived": false
   },
   {
@@ -191,7 +191,7 @@
       "date": "2026-12-04"
     },
     "updated": "2026-12-04",
-    "stars": 13098,
+    "stars": 13106,
     "archived": false
   },
   {
@@ -206,7 +206,7 @@
       "date": "2026-11-22"
     },
     "updated": "2026-11-22",
-    "stars": 470,
+    "stars": 471,
     "archived": false
   },
   {
@@ -231,7 +231,7 @@
     },
     "pre": null,
     "updated": "2026-11-15",
-    "stars": 414,
+    "stars": 415,
     "archived": false
   },
   {
@@ -261,7 +261,7 @@
     },
     "pre": null,
     "updated": "2026-11-26",
-    "stars": 526,
+    "stars": 527,
     "archived": false
   },
   {
@@ -270,13 +270,13 @@
     "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
     "category": "PC Tool",
     "stable": {
-      "tag": "v13.1.20",
-      "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.1.20",
-      "date": "2026-12-08"
+      "tag": "v13.1.21",
+      "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.1.21",
+      "date": "2026-12-09"
     },
     "pre": null,
-    "updated": "2026-12-08",
-    "stars": 1725,
+    "updated": "2026-12-09",
+    "stars": 1733,
     "archived": false
   },
   {
@@ -336,7 +336,7 @@
     },
     "pre": null,
     "updated": "2026-12-04",
-    "stars": 1740,
+    "stars": 1739,
     "archived": false
   },
   {
@@ -370,7 +370,7 @@
       "date": "2026-11-12"
     },
     "updated": "2026-12-09",
-    "stars": 561,
+    "stars": 562,
     "archived": false
   },
   {
@@ -400,7 +400,7 @@
     },
     "pre": null,
     "updated": "2026-12-08",
-    "stars": 505,
+    "stars": 510,
     "archived": false
   },
   {
@@ -415,7 +415,7 @@
     },
     "pre": null,
     "updated": "2026-12-06",
-    "stars": 616,
+    "stars": 620,
     "archived": false
   },
   {
@@ -475,7 +475,7 @@
     },
     "pre": null,
     "updated": "2026-10-11",
-    "stars": 71,
+    "stars": 73,
     "archived": false
   },
   {
@@ -554,7 +554,7 @@
       "date": "2026-12-08"
     },
     "updated": "2026-12-08",
-    "stars": 1468,
+    "stars": 1487,
     "archived": false
   },
   {
@@ -598,8 +598,8 @@
       "date": "2026-12-02"
     },
     "pre": null,
-    "updated": "2026-12-08",
-    "stars": 935,
+    "updated": "2026-12-09",
+    "stars": 943,
     "archived": false
   },
   {
@@ -668,12 +668,12 @@
       "date": "2026-12-06"
     },
     "pre": {
-      "tag": "v0.14.0-beta.1",
-      "url": "https://github.com/leolobato/playden-ps5/releases/tag/v0.14.0-beta.1",
-      "date": "2026-12-07"
+      "tag": "v0.14.0-beta.2",
+      "url": "https://github.com/leolobato/playden-ps5/releases/tag/v0.14.0-beta.2",
+      "date": "2026-12-09"
     },
     "updated": "2026-12-09",
-    "stars": 1143,
+    "stars": 1146,
     "archived": false
   },
   {
@@ -688,7 +688,7 @@
     },
     "pre": null,
     "updated": "2026-12-02",
-    "stars": 231,
+    "stars": 233,
     "archived": false
   },
   {
@@ -733,7 +733,7 @@
     },
     "pre": null,
     "updated": "2026-12-07",
-    "stars": 456,
+    "stars": 458,
     "archived": false
   },
   {
@@ -747,8 +747,8 @@
       "date": "2026-12-04"
     },
     "pre": null,
-    "updated": "2026-12-08",
-    "stars": 110,
+    "updated": "2026-12-09",
+    "stars": 112,
     "archived": false
   },
   {
@@ -793,7 +793,7 @@
     },
     "pre": null,
     "updated": "2026-12-06",
-    "stars": 1292,
+    "stars": 1300,
     "archived": false
   },
   {
@@ -808,7 +808,7 @@
     },
     "pre": null,
     "updated": "2026-12-04",
-    "stars": 1295,
+    "stars": 1314,
     "archived": false
   }
 ]
