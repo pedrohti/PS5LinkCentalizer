@@ -25,8 +25,8 @@
       "url": "https://github.com/aydencharles/onionHEN/releases/tag/v1.0.0-beta4",
       "date": "2026-12-09"
     },
-    "updated": "2026-12-09",
-    "stars": 724,
+    "updated": "2026-12-10",
+    "stars": 728,
     "archived": false
   },
   {
@@ -71,7 +71,7 @@
       "date": "2026-11-08"
     },
     "updated": "2026-12-01",
-    "stars": 1715,
+    "stars": 1720,
     "archived": false
   },
   {
@@ -86,7 +86,7 @@
     },
     "pre": null,
     "updated": "2026-10-20",
-    "stars": 1066,
+    "stars": 1067,
     "archived": false
   },
   {
@@ -131,7 +131,7 @@
     },
     "pre": null,
     "updated": "2026-12-05",
-    "stars": 1003,
+    "stars": 1008,
     "archived": false
   },
   {
@@ -146,7 +146,7 @@
     },
     "pre": null,
     "updated": "2026-10-10",
-    "stars": 308,
+    "stars": 309,
     "archived": false
   },
   {
@@ -161,7 +161,7 @@
     },
     "pre": null,
     "updated": "2026-12-07",
-    "stars": 1964,
+    "stars": 1968,
     "archived": false
   },
   {
@@ -270,13 +270,13 @@
     "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
     "category": "PC Tool",
     "stable": {
-      "tag": "v13.1.22",
-      "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.1.22",
+      "tag": "v13.1.24",
+      "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.1.24",
       "date": "2026-12-10"
     },
     "pre": null,
     "updated": "2026-12-10",
-    "stars": 1735,
+    "stars": 1738,
     "archived": false
   },
   {
@@ -336,7 +336,7 @@
     },
     "pre": null,
     "updated": "2026-12-04",
-    "stars": 1739,
+    "stars": 1740,
     "archived": false
   },
   {
@@ -369,7 +369,7 @@
       "url": "https://github.com/premohq/PlayTendoh/releases/tag/es-de-1",
       "date": "2026-11-12"
     },
-    "updated": "2026-12-09",
+    "updated": "2026-12-10",
     "stars": 562,
     "archived": false
   },
@@ -400,7 +400,7 @@
     },
     "pre": null,
     "updated": "2026-12-08",
-    "stars": 511,
+    "stars": 515,
     "archived": false
   },
   {
@@ -535,7 +535,7 @@
     },
     "pre": null,
     "updated": "2026-11-26",
-    "stars": 33,
+    "stars": 34,
     "archived": false
   },
   {
@@ -554,7 +554,7 @@
       "date": "2026-12-08"
     },
     "updated": "2026-12-08",
-    "stars": 1488,
+    "stars": 1489,
     "archived": false
   },
   {
@@ -569,7 +569,7 @@
     },
     "pre": null,
     "updated": "2026-11-29",
-    "stars": 257,
+    "stars": 258,
     "archived": false
   },
   {
@@ -584,7 +584,7 @@
     },
     "pre": null,
     "updated": "2026-11-03",
-    "stars": 344,
+    "stars": 345,
     "archived": false
   },
   {
@@ -599,7 +599,7 @@
     },
     "pre": null,
     "updated": "2026-12-09",
-    "stars": 942,
+    "stars": 943,
     "archived": false
   },
   {
@@ -688,7 +688,7 @@
     },
     "pre": null,
     "updated": "2026-12-02",
-    "stars": 233,
+    "stars": 235,
     "archived": false
   },
   {
@@ -763,7 +763,7 @@
       "date": "2026-11-18"
     },
     "updated": "2026-11-18",
-    "stars": 58,
+    "stars": 59,
     "archived": false
   },
   {
@@ -778,7 +778,7 @@
     },
     "pre": null,
     "updated": "2026-10-01",
-    "stars": 1,
+    "stars": 2,
     "archived": false
   },
   {
@@ -793,7 +793,7 @@
     },
     "pre": null,
     "updated": "2026-12-06",
-    "stars": 1302,
+    "stars": 1311,
     "archived": false
   },
   {
@@ -808,7 +808,7 @@
     },
     "pre": null,
     "updated": "2026-12-04",
-    "stars": 1317,
+    "stars": 1323,
     "archived": false
   },
   {
@@ -817,13 +817,13 @@
     "description": "See every game on every drive of your jailbroken PS5 and move them safely between internal storage, M.2 and USB. Upgraded file management system.",
     "category": "Tool",
     "stable": {
-      "tag": "v0.6.5",
-      "url": "https://github.com/Dang3rZone/Haul/releases/tag/v0.6.5",
-      "date": "2026-12-09"
+      "tag": "v0.6.6",
+      "url": "https://github.com/Dang3rZone/Haul/releases/tag/v0.6.6",
+      "date": "2026-12-10"
     },
     "pre": null,
-    "updated": "2026-12-09",
-    "stars": 24,
+    "updated": "2026-12-10",
+    "stars": 25,
     "archived": false
   }
 ]
