@@ -52,5 +52,6 @@
   { "repo": "ramalhoboss/BrowserPS5",                      "category": "Homebrew" },
   { "repo": "soniciso1/poopicker",                         "category": "Exploit" },
   { "repo": "ZiZc3/VI-Patch",                               "category": "Exploit" },
-  { "repo": "EchoStretch/kstuff-ng",                        "category": "Payload" }
+  { "repo": "EchoStretch/kstuff-ng",                        "category": "Payload" },
+  { "repo": "Dang3rZone/Haul",                              "category": "Tool" }
 ]
