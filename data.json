@@ -21,12 +21,12 @@
     "category": "HEN",
     "stable": null,
     "pre": {
-      "tag": "v1.0.0-beta4",
-      "url": "https://github.com/aydencharles/onionHEN/releases/tag/v1.0.0-beta4",
-      "date": "2026-12-09"
+      "tag": "v1.0.0-beta5",
+      "url": "https://github.com/aydencharles/onionHEN/releases/tag/v1.0.0-beta5",
+      "date": "2026-12-10"
     },
     "updated": "2026-12-10",
-    "stars": 728,
+    "stars": 731,
     "archived": false
   },
   {
@@ -41,7 +41,7 @@
     },
     "pre": null,
     "updated": "2026-12-10",
-    "stars": 178,
+    "stars": 179,
     "archived": false
   },
   {
@@ -56,7 +56,7 @@
     },
     "pre": null,
     "updated": "2026-10-12",
-    "stars": 722,
+    "stars": 724,
     "archived": false
   },
   {
@@ -71,7 +71,7 @@
       "date": "2026-11-08"
     },
     "updated": "2026-12-01",
-    "stars": 1720,
+    "stars": 1725,
     "archived": false
   },
   {
@@ -86,7 +86,7 @@
     },
     "pre": null,
     "updated": "2026-10-20",
-    "stars": 1067,
+    "stars": 1070,
     "archived": false
   },
   {
@@ -101,7 +101,7 @@
     },
     "pre": null,
     "updated": "2026-10-03",
-    "stars": 218,
+    "stars": 221,
     "archived": false
   },
   {
@@ -131,7 +131,7 @@
     },
     "pre": null,
     "updated": "2026-12-05",
-    "stars": 1008,
+    "stars": 1012,
     "archived": false
   },
   {
@@ -146,7 +146,7 @@
     },
     "pre": null,
     "updated": "2026-10-10",
-    "stars": 309,
+    "stars": 310,
     "archived": false
   },
   {
@@ -159,9 +159,13 @@
       "url": "https://github.com/itsPLK/ps5-webkit-autoloader/releases/tag/v0.9.0",
       "date": "2026-12-07"
     },
-    "pre": null,
-    "updated": "2026-12-07",
-    "stars": 1968,
+    "pre": {
+      "tag": "v0.9.1-pre-8736bec",
+      "url": "https://github.com/itsPLK/ps5-webkit-autoloader/releases/tag/v0.9.1-pre-8736bec",
+      "date": "2026-12-10"
+    },
+    "updated": "2026-12-10",
+    "stars": 1984,
     "archived": false
   },
   {
@@ -191,7 +195,7 @@
       "date": "2026-12-04"
     },
     "updated": "2026-12-04",
-    "stars": 13108,
+    "stars": 13110,
     "archived": false
   },
   {
@@ -206,7 +210,7 @@
       "date": "2026-11-22"
     },
     "updated": "2026-11-22",
-    "stars": 471,
+    "stars": 473,
     "archived": false
   },
   {
@@ -231,7 +235,7 @@
     },
     "pre": null,
     "updated": "2026-11-15",
-    "stars": 416,
+    "stars": 417,
     "archived": false
   },
   {
@@ -261,7 +265,7 @@
     },
     "pre": null,
     "updated": "2026-11-26",
-    "stars": 527,
+    "stars": 529,
     "archived": false
   },
   {
@@ -270,13 +274,13 @@
     "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
     "category": "PC Tool",
     "stable": {
-      "tag": "v13.1.24",
-      "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.1.24",
+      "tag": "v13.1.26",
+      "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.1.26",
       "date": "2026-12-10"
     },
     "pre": null,
-    "updated": "2026-12-10",
-    "stars": 1738,
+    "updated": "2026-12-11",
+    "stars": 1743,
     "archived": false
   },
   {
@@ -351,7 +355,7 @@
     },
     "pre": null,
     "updated": "2026-12-02",
-    "stars": 92,
+    "stars": 93,
     "archived": false
   },
   {
@@ -415,7 +419,7 @@
     },
     "pre": null,
     "updated": "2026-12-06",
-    "stars": 619,
+    "stars": 621,
     "archived": false
   },
   {
@@ -445,7 +449,7 @@
     },
     "pre": null,
     "updated": "2026-09-19",
-    "stars": 157,
+    "stars": 158,
     "archived": false
   },
   {
@@ -554,7 +558,7 @@
       "date": "2026-12-08"
     },
     "updated": "2026-12-08",
-    "stars": 1489,
+    "stars": 1493,
     "archived": false
   },
   {
@@ -598,8 +602,8 @@
       "date": "2026-12-02"
     },
     "pre": null,
-    "updated": "2026-12-09",
-    "stars": 943,
+    "updated": "2026-12-10",
+    "stars": 945,
     "archived": false
   },
   {
@@ -672,8 +676,8 @@
       "url": "https://github.com/leolobato/playden-ps5/releases/tag/v0.14.0-beta.2",
       "date": "2026-12-09"
     },
-    "updated": "2026-12-10",
-    "stars": 1146,
+    "updated": "2026-12-11",
+    "stars": 1147,
     "archived": false
   },
   {
@@ -688,7 +692,7 @@
     },
     "pre": null,
     "updated": "2026-12-02",
-    "stars": 235,
+    "stars": 236,
     "archived": false
   },
   {
@@ -733,7 +737,7 @@
     },
     "pre": null,
     "updated": "2026-12-07",
-    "stars": 457,
+    "stars": 459,
     "archived": false
   },
   {
@@ -748,7 +752,7 @@
     },
     "pre": null,
     "updated": "2026-12-10",
-    "stars": 112,
+    "stars": 113,
     "archived": false
   },
   {
@@ -793,7 +797,7 @@
     },
     "pre": null,
     "updated": "2026-12-06",
-    "stars": 1311,
+    "stars": 1317,
     "archived": false
   },
   {
@@ -808,7 +812,7 @@
     },
     "pre": null,
     "updated": "2026-12-04",
-    "stars": 1323,
+    "stars": 1338,
     "archived": false
   },
   {
