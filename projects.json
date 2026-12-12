@@ -19,8 +19,6 @@
   { "repo": "pegasus-ps5/pegasus-dl",                      "category": "Homebrew" },
   { "repo": "phantomptr/ps5upload",                        "category": "PC Tool" },
   { "repo": "StonedModder/PS-DiscordPresence",             "category": "Payload" },
-  { "repo": "SvenGDK/Prospero-Explorer",                   "category": "Homebrew" },
-  { "repo": "SvenGDK/Prospero-Multi-Tools",                "category": "PC Tool" },
   { "repo": "Swordpdf/PS5SX2",                             "category": "Emulator" },
   { "repo": "holdmysocks/ps5-tailscale",                   "category": "Network" },
   { "repo": "premohq/PS5CEMU-HAR",                         "category": "Emulator" },
@@ -51,7 +49,7 @@
   { "repo": "igorwojda/ps5-disk-space-analyzer",           "category": "Tool" },
   { "repo": "ramalhoboss/BrowserPS5",                      "category": "Homebrew" },
   { "repo": "soniciso1/poopicker",                         "category": "Exploit" },
-  { "repo": "ZiZc3/VI-Patch",                               "category": "Exploit" },
-  { "repo": "EchoStretch/kstuff-ng",                        "category": "Payload" },
-  { "repo": "Dang3rZone/Haul",                              "category": "Tool" }
+  { "repo": "ZiZc3/VI-Patch",                              "category": "Exploit" },
+  { "repo": "EchoStretch/kstuff-ng",                       "category": "Payload" },
+  { "repo": "Dang3rZone/Haul",                             "category": "Tool" }
 ]

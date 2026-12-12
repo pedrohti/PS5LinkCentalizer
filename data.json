@@ -26,7 +26,7 @@
       "date": "2026-12-11"
     },
     "updated": "2026-12-11",
-    "stars": 738,
+    "stars": 739,
     "archived": false
   },
   {
@@ -56,7 +56,7 @@
     },
     "pre": null,
     "updated": "2026-10-12",
-    "stars": 727,
+    "stars": 728,
     "archived": false
   },
   {
@@ -71,7 +71,7 @@
       "date": "2026-11-08"
     },
     "updated": "2026-12-01",
-    "stars": 1731,
+    "stars": 1734,
     "archived": false
   },
   {
@@ -131,7 +131,7 @@
     },
     "pre": null,
     "updated": "2026-12-05",
-    "stars": 1017,
+    "stars": 1019,
     "archived": false
   },
   {
@@ -146,7 +146,7 @@
     },
     "pre": null,
     "updated": "2026-10-10",
-    "stars": 310,
+    "stars": 311,
     "archived": false
   },
   {
@@ -165,7 +165,7 @@
       "date": "2026-12-10"
     },
     "updated": "2026-12-10",
-    "stars": 2004,
+    "stars": 2007,
     "archived": false
   },
   {
@@ -210,7 +210,7 @@
       "date": "2026-11-22"
     },
     "updated": "2026-11-22",
-    "stars": 474,
+    "stars": 475,
     "archived": false
   },
   {
@@ -250,7 +250,7 @@
     },
     "pre": null,
     "updated": "2026-12-08",
-    "stars": 315,
+    "stars": 314,
     "archived": false
   },
   {
@@ -265,7 +265,7 @@
     },
     "pre": null,
     "updated": "2026-11-26",
-    "stars": 532,
+    "stars": 531,
     "archived": false
   },
   {
@@ -274,13 +274,13 @@
     "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
     "category": "PC Tool",
     "stable": {
-      "tag": "v13.1.30",
-      "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.1.30",
-      "date": "2026-12-11"
+      "tag": "v13.1.32",
+      "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.1.32",
+      "date": "2026-12-12"
     },
     "pre": null,
-    "updated": "2026-12-11",
-    "stars": 1752,
+    "updated": "2026-12-12",
+    "stars": 1759,
     "archived": false
   },
   {
@@ -299,36 +299,6 @@
     "archived": false
   },
   {
-    "name": "Prospero-Explorer",
-    "url": "https://github.com/SvenGDK/Prospero-Explorer",
-    "description": "A file explorer homebrew application for the PS5 console, written in C# on top of the SharpProspero SDK.",
-    "category": "Homebrew",
-    "stable": {
-      "tag": "v1.0",
-      "url": "https://github.com/SvenGDK/Prospero-Explorer/releases/tag/v1.0",
-      "date": "2026-09-12"
-    },
-    "pre": null,
-    "updated": "2026-09-12",
-    "stars": 26,
-    "archived": true
-  },
-  {
-    "name": "Prospero-Multi-Tools",
-    "url": "https://github.com/SvenGDK/Prospero-Multi-Tools",
-    "description": "PS5 Homebrew Backup Manager & Toolkit for PS1, PS2, PS3, PS4, PS5, PSP and PS Vita backups.",
-    "category": "PC Tool",
-    "stable": {
-      "tag": "v1",
-      "url": "https://github.com/SvenGDK/Prospero-Multi-Tools/releases/tag/v1",
-      "date": "2026-09-25"
-    },
-    "pre": null,
-    "updated": "2026-09-25",
-    "stars": 20,
-    "archived": true
-  },
-  {
     "name": "PS5SX2",
     "url": "https://github.com/Swordpdf/PS5SX2",
     "description": "A port of PCSX2 for PS5",
@@ -340,7 +310,7 @@
     },
     "pre": null,
     "updated": "2026-12-04",
-    "stars": 1740,
+    "stars": 1741,
     "archived": false
   },
   {
@@ -355,7 +325,7 @@
     },
     "pre": null,
     "updated": "2026-12-02",
-    "stars": 94,
+    "stars": 95,
     "archived": false
   },
   {
@@ -389,7 +359,7 @@
     },
     "pre": null,
     "updated": "2026-10-24",
-    "stars": 161,
+    "stars": 162,
     "archived": false
   },
   {
@@ -404,7 +374,7 @@
     },
     "pre": null,
     "updated": "2026-12-08",
-    "stars": 516,
+    "stars": 517,
     "archived": false
   },
   {
@@ -419,7 +389,7 @@
     },
     "pre": null,
     "updated": "2026-12-06",
-    "stars": 625,
+    "stars": 627,
     "archived": false
   },
   {
@@ -539,7 +509,7 @@
     },
     "pre": null,
     "updated": "2026-11-26",
-    "stars": 34,
+    "stars": 35,
     "archived": false
   },
   {
@@ -558,7 +528,7 @@
       "date": "2026-12-08"
     },
     "updated": "2026-12-08",
-    "stars": 1496,
+    "stars": 1499,
     "archived": false
   },
   {
@@ -573,7 +543,7 @@
     },
     "pre": null,
     "updated": "2026-11-29",
-    "stars": 259,
+    "stars": 261,
     "archived": false
   },
   {
@@ -588,7 +558,7 @@
     },
     "pre": null,
     "updated": "2026-11-03",
-    "stars": 345,
+    "stars": 344,
     "archived": false
   },
   {
@@ -603,7 +573,7 @@
     },
     "pre": null,
     "updated": "2026-12-11",
-    "stars": 945,
+    "stars": 947,
     "archived": false
   },
   {
@@ -676,8 +646,8 @@
       "url": "https://github.com/leolobato/playden-ps5/releases/tag/v0.14.0-beta.2",
       "date": "2026-12-09"
     },
-    "updated": "2026-12-11",
-    "stars": 1148,
+    "updated": "2026-12-12",
+    "stars": 1149,
     "archived": false
   },
   {
@@ -707,7 +677,7 @@
     },
     "pre": null,
     "updated": "2026-10-27",
-    "stars": 231,
+    "stars": 229,
     "archived": false
   },
   {
@@ -737,7 +707,7 @@
     },
     "pre": null,
     "updated": "2026-12-07",
-    "stars": 462,
+    "stars": 463,
     "archived": false
   },
   {
@@ -782,7 +752,7 @@
     },
     "pre": null,
     "updated": "2026-10-01",
-    "stars": 2,
+    "stars": 3,
     "archived": false
   },
   {
@@ -797,7 +767,7 @@
     },
     "pre": null,
     "updated": "2026-12-06",
-    "stars": 1324,
+    "stars": 1328,
     "archived": false
   },
   {
@@ -812,7 +782,7 @@
     },
     "pre": null,
     "updated": "2026-12-04",
-    "stars": 1351,
+    "stars": 1364,
     "archived": false
   },
   {
@@ -821,13 +791,13 @@
     "description": "PS5 game storage and file manager for jailbroken consoles. See every game on every drive, move them safely between internal storage, M.2 and USB, back them up to your PC, clean up leftovers and remove languages you don't use.",
     "category": "Tool",
     "stable": {
-      "tag": "v0.7.0",
-      "url": "https://github.com/Dang3rZone/Haul/releases/tag/v0.7.0",
-      "date": "2026-12-11"
+      "tag": "v0.7.1",
+      "url": "https://github.com/Dang3rZone/Haul/releases/tag/v0.7.1",
+      "date": "2026-12-12"
     },
     "pre": null,
-    "updated": "2026-12-11",
-    "stars": 33,
+    "updated": "2026-12-12",
+    "stars": 53,
     "archived": false
   }
 ]

@@ -38,5 +38,21 @@
     "category": "Emulator",
     "lastVersion": "",
     "offlineSince": "2026-11-12"
+  },
+  {
+    "repo": "SvenGDK/Prospero-Explorer",
+    "name": "Prospero-Explorer",
+    "description": "A file explorer homebrew application for the PS5 console, written in C# on top of the SharpProspero SDK.",
+    "category": "Homebrew",
+    "lastVersion": "v1.0",
+    "offlineSince": "2026-12-12"
+  },
+  {
+    "repo": "SvenGDK/Prospero-Multi-Tools",
+    "name": "Prospero-Multi-Tools",
+    "description": "PS5 Homebrew Backup Manager & Toolkit for PS1, PS2, PS3, PS4, PS5, PSP and PS Vita backups.",
+    "category": "PC Tool",
+    "lastVersion": "v1",
+    "offlineSince": "2026-12-12"
   }
 ]
