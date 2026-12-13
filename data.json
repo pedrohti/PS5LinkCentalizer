@@ -21,12 +21,12 @@
     "category": "HEN",
     "stable": null,
     "pre": {
-      "tag": "v1.0.0-beta6",
-      "url": "https://github.com/aydencharles/onionHEN/releases/tag/v1.0.0-beta6",
-      "date": "2026-12-11"
+      "tag": "v1.0.0-beta7",
+      "url": "https://github.com/aydencharles/onionHEN/releases/tag/v1.0.0-beta7",
+      "date": "2026-12-13"
     },
-    "updated": "2026-12-11",
-    "stars": 742,
+    "updated": "2026-12-13",
+    "stars": 741,
     "archived": false
   },
   {
@@ -56,7 +56,7 @@
     },
     "pre": null,
     "updated": "2026-10-12",
-    "stars": 729,
+    "stars": 733,
     "archived": false
   },
   {
@@ -71,7 +71,7 @@
       "date": "2026-11-08"
     },
     "updated": "2026-12-01",
-    "stars": 1737,
+    "stars": 1741,
     "archived": false
   },
   {
@@ -101,7 +101,7 @@
     },
     "pre": null,
     "updated": "2026-10-03",
-    "stars": 221,
+    "stars": 222,
     "archived": false
   },
   {
@@ -131,7 +131,7 @@
     },
     "pre": null,
     "updated": "2026-12-05",
-    "stars": 1023,
+    "stars": 1025,
     "archived": false
   },
   {
@@ -146,7 +146,7 @@
     },
     "pre": null,
     "updated": "2026-10-10",
-    "stars": 312,
+    "stars": 313,
     "archived": false
   },
   {
@@ -165,7 +165,7 @@
       "date": "2026-12-10"
     },
     "updated": "2026-12-10",
-    "stars": 2018,
+    "stars": 2029,
     "archived": false
   },
   {
@@ -195,7 +195,7 @@
       "date": "2026-12-04"
     },
     "updated": "2026-12-04",
-    "stars": 13118,
+    "stars": 13121,
     "archived": false
   },
   {
@@ -210,7 +210,7 @@
       "date": "2026-11-22"
     },
     "updated": "2026-11-22",
-    "stars": 476,
+    "stars": 475,
     "archived": false
   },
   {
@@ -250,7 +250,7 @@
     },
     "pre": null,
     "updated": "2026-12-08",
-    "stars": 315,
+    "stars": 316,
     "archived": false
   },
   {
@@ -265,7 +265,7 @@
     },
     "pre": null,
     "updated": "2026-11-26",
-    "stars": 533,
+    "stars": 535,
     "archived": false
   },
   {
@@ -274,13 +274,13 @@
     "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
     "category": "PC Tool",
     "stable": {
-      "tag": "v13.1.34",
-      "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.1.34",
+      "tag": "v13.1.35",
+      "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.1.35",
       "date": "2026-12-13"
     },
     "pre": null,
     "updated": "2026-12-13",
-    "stars": 1765,
+    "stars": 1772,
     "archived": false
   },
   {
@@ -344,7 +344,7 @@
       "date": "2026-11-12"
     },
     "updated": "2026-12-10",
-    "stars": 564,
+    "stars": 566,
     "archived": false
   },
   {
@@ -374,7 +374,7 @@
     },
     "pre": null,
     "updated": "2026-12-08",
-    "stars": 517,
+    "stars": 520,
     "archived": false
   },
   {
@@ -419,7 +419,7 @@
     },
     "pre": null,
     "updated": "2026-09-19",
-    "stars": 159,
+    "stars": 160,
     "archived": false
   },
   {
@@ -433,7 +433,7 @@
       "date": "2026-11-30"
     },
     "pre": null,
-    "updated": "2026-11-30",
+    "updated": "2026-12-13",
     "stars": 42,
     "archived": false
   },
@@ -449,7 +449,7 @@
     },
     "pre": null,
     "updated": "2026-10-11",
-    "stars": 73,
+    "stars": 74,
     "archived": false
   },
   {
@@ -464,7 +464,7 @@
     },
     "pre": null,
     "updated": "2026-11-30",
-    "stars": 266,
+    "stars": 265,
     "archived": false
   },
   {
@@ -488,12 +488,12 @@
     "description": "Port of Swanstation for PS5",
     "category": "Emulator",
     "stable": {
-      "tag": "build29",
-      "url": "https://github.com/Press5elect/PSSwanStation/releases/tag/build29",
-      "date": "2026-11-29"
+      "tag": "build30",
+      "url": "https://github.com/Press5elect/PSSwanStation/releases/tag/build30",
+      "date": "2026-12-13"
     },
     "pre": null,
-    "updated": "2026-12-09",
+    "updated": "2026-12-13",
     "stars": 42,
     "archived": false
   },
@@ -528,7 +528,7 @@
       "date": "2026-12-08"
     },
     "updated": "2026-12-08",
-    "stars": 1503,
+    "stars": 1511,
     "archived": false
   },
   {
@@ -558,7 +558,7 @@
     },
     "pre": null,
     "updated": "2026-11-03",
-    "stars": 345,
+    "stars": 346,
     "archived": false
   },
   {
@@ -572,8 +572,8 @@
       "date": "2026-12-02"
     },
     "pre": null,
-    "updated": "2026-12-12",
-    "stars": 949,
+    "updated": "2026-12-13",
+    "stars": 950,
     "archived": false
   },
   {
@@ -662,7 +662,7 @@
     },
     "pre": null,
     "updated": "2026-12-02",
-    "stars": 237,
+    "stars": 239,
     "archived": false
   },
   {
@@ -677,7 +677,7 @@
     },
     "pre": null,
     "updated": "2026-10-27",
-    "stars": 229,
+    "stars": 230,
     "archived": false
   },
   {
@@ -707,7 +707,7 @@
     },
     "pre": null,
     "updated": "2026-12-07",
-    "stars": 462,
+    "stars": 464,
     "archived": false
   },
   {
@@ -737,7 +737,7 @@
       "date": "2026-11-18"
     },
     "updated": "2026-11-18",
-    "stars": 59,
+    "stars": 60,
     "archived": false
   },
   {
@@ -752,7 +752,7 @@
     },
     "pre": null,
     "updated": "2026-10-01",
-    "stars": 3,
+    "stars": 4,
     "archived": false
   },
   {
@@ -767,7 +767,7 @@
     },
     "pre": null,
     "updated": "2026-12-06",
-    "stars": 1340,
+    "stars": 1353,
     "archived": false
   },
   {
@@ -782,7 +782,7 @@
     },
     "pre": null,
     "updated": "2026-12-12",
-    "stars": 1373,
+    "stars": 1384,
     "archived": false
   },
   {
@@ -791,13 +791,13 @@
     "description": "PS5 game storage and file manager for jailbroken consoles. See every game on every drive, move them safely between internal storage, M.2 and USB, back them up to your PC, clean up leftovers and remove languages you don't use.",
     "category": "Tool",
     "stable": {
-      "tag": "v0.8.0",
-      "url": "https://github.com/Dang3rZone/Haul/releases/tag/v0.8.0",
-      "date": "2026-12-12"
+      "tag": "v0.8.2",
+      "url": "https://github.com/Dang3rZone/Haul/releases/tag/v0.8.2",
+      "date": "2026-12-13"
     },
     "pre": null,
-    "updated": "2026-12-12",
-    "stars": 80,
+    "updated": "2026-12-13",
+    "stars": 85,
     "archived": false
   }
 ]
