@@ -26,7 +26,7 @@
       "date": "2026-12-11"
     },
     "updated": "2026-12-11",
-    "stars": 739,
+    "stars": 742,
     "archived": false
   },
   {
@@ -40,8 +40,8 @@
       "date": "2026-12-10"
     },
     "pre": null,
-    "updated": "2026-12-11",
-    "stars": 179,
+    "updated": "2026-12-13",
+    "stars": 180,
     "archived": false
   },
   {
@@ -56,7 +56,7 @@
     },
     "pre": null,
     "updated": "2026-10-12",
-    "stars": 728,
+    "stars": 729,
     "archived": false
   },
   {
@@ -71,7 +71,7 @@
       "date": "2026-11-08"
     },
     "updated": "2026-12-01",
-    "stars": 1734,
+    "stars": 1737,
     "archived": false
   },
   {
@@ -86,7 +86,7 @@
     },
     "pre": null,
     "updated": "2026-10-20",
-    "stars": 1071,
+    "stars": 1073,
     "archived": false
   },
   {
@@ -131,7 +131,7 @@
     },
     "pre": null,
     "updated": "2026-12-05",
-    "stars": 1019,
+    "stars": 1023,
     "archived": false
   },
   {
@@ -146,7 +146,7 @@
     },
     "pre": null,
     "updated": "2026-10-10",
-    "stars": 311,
+    "stars": 312,
     "archived": false
   },
   {
@@ -165,7 +165,7 @@
       "date": "2026-12-10"
     },
     "updated": "2026-12-10",
-    "stars": 2007,
+    "stars": 2018,
     "archived": false
   },
   {
@@ -195,7 +195,7 @@
       "date": "2026-12-04"
     },
     "updated": "2026-12-04",
-    "stars": 13113,
+    "stars": 13118,
     "archived": false
   },
   {
@@ -210,7 +210,7 @@
       "date": "2026-11-22"
     },
     "updated": "2026-11-22",
-    "stars": 475,
+    "stars": 476,
     "archived": false
   },
   {
@@ -235,7 +235,7 @@
     },
     "pre": null,
     "updated": "2026-11-15",
-    "stars": 418,
+    "stars": 419,
     "archived": false
   },
   {
@@ -250,7 +250,7 @@
     },
     "pre": null,
     "updated": "2026-12-08",
-    "stars": 314,
+    "stars": 315,
     "archived": false
   },
   {
@@ -265,7 +265,7 @@
     },
     "pre": null,
     "updated": "2026-11-26",
-    "stars": 531,
+    "stars": 533,
     "archived": false
   },
   {
@@ -274,13 +274,13 @@
     "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
     "category": "PC Tool",
     "stable": {
-      "tag": "v13.1.32",
-      "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.1.32",
-      "date": "2026-12-12"
+      "tag": "v13.1.34",
+      "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.1.34",
+      "date": "2026-12-13"
     },
     "pre": null,
-    "updated": "2026-12-12",
-    "stars": 1759,
+    "updated": "2026-12-13",
+    "stars": 1765,
     "archived": false
   },
   {
@@ -310,7 +310,7 @@
     },
     "pre": null,
     "updated": "2026-12-04",
-    "stars": 1741,
+    "stars": 1742,
     "archived": false
   },
   {
@@ -344,7 +344,7 @@
       "date": "2026-11-12"
     },
     "updated": "2026-12-10",
-    "stars": 563,
+    "stars": 564,
     "archived": false
   },
   {
@@ -359,7 +359,7 @@
     },
     "pre": null,
     "updated": "2026-10-24",
-    "stars": 162,
+    "stars": 164,
     "archived": false
   },
   {
@@ -389,7 +389,7 @@
     },
     "pre": null,
     "updated": "2026-12-06",
-    "stars": 627,
+    "stars": 629,
     "archived": false
   },
   {
@@ -404,7 +404,7 @@
     },
     "pre": null,
     "updated": "2026-08-05",
-    "stars": 26,
+    "stars": 27,
     "archived": false
   },
   {
@@ -479,7 +479,7 @@
     },
     "pre": null,
     "updated": "2026-12-01",
-    "stars": 1514,
+    "stars": 1515,
     "archived": true
   },
   {
@@ -509,7 +509,7 @@
     },
     "pre": null,
     "updated": "2026-11-26",
-    "stars": 35,
+    "stars": 36,
     "archived": false
   },
   {
@@ -528,7 +528,7 @@
       "date": "2026-12-08"
     },
     "updated": "2026-12-08",
-    "stars": 1499,
+    "stars": 1503,
     "archived": false
   },
   {
@@ -558,7 +558,7 @@
     },
     "pre": null,
     "updated": "2026-11-03",
-    "stars": 344,
+    "stars": 345,
     "archived": false
   },
   {
@@ -572,8 +572,8 @@
       "date": "2026-12-02"
     },
     "pre": null,
-    "updated": "2026-12-11",
-    "stars": 947,
+    "updated": "2026-12-12",
+    "stars": 949,
     "archived": false
   },
   {
@@ -646,8 +646,8 @@
       "url": "https://github.com/leolobato/playden-ps5/releases/tag/v0.14.0-beta.2",
       "date": "2026-12-09"
     },
-    "updated": "2026-12-12",
-    "stars": 1149,
+    "updated": "2026-12-13",
+    "stars": 1150,
     "archived": false
   },
   {
@@ -662,7 +662,7 @@
     },
     "pre": null,
     "updated": "2026-12-02",
-    "stars": 236,
+    "stars": 237,
     "archived": false
   },
   {
@@ -707,7 +707,7 @@
     },
     "pre": null,
     "updated": "2026-12-07",
-    "stars": 463,
+    "stars": 462,
     "archived": false
   },
   {
@@ -767,7 +767,7 @@
     },
     "pre": null,
     "updated": "2026-12-06",
-    "stars": 1328,
+    "stars": 1340,
     "archived": false
   },
   {
@@ -781,8 +781,8 @@
       "date": "2026-12-04"
     },
     "pre": null,
-    "updated": "2026-12-04",
-    "stars": 1364,
+    "updated": "2026-12-12",
+    "stars": 1373,
     "archived": false
   },
   {
@@ -791,13 +791,13 @@
     "description": "PS5 game storage and file manager for jailbroken consoles. See every game on every drive, move them safely between internal storage, M.2 and USB, back them up to your PC, clean up leftovers and remove languages you don't use.",
     "category": "Tool",
     "stable": {
-      "tag": "v0.7.1",
-      "url": "https://github.com/Dang3rZone/Haul/releases/tag/v0.7.1",
+      "tag": "v0.8.0",
+      "url": "https://github.com/Dang3rZone/Haul/releases/tag/v0.8.0",
       "date": "2026-12-12"
     },
     "pre": null,
     "updated": "2026-12-12",
-    "stars": 53,
+    "stars": 80,
     "archived": false
   }
 ]
