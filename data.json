@@ -26,7 +26,7 @@
       "date": "2026-12-13"
     },
     "updated": "2026-12-13",
-    "stars": 741,
+    "stars": 744,
     "archived": false
   },
   {
@@ -41,7 +41,7 @@
     },
     "pre": null,
     "updated": "2026-12-13",
-    "stars": 180,
+    "stars": 181,
     "archived": false
   },
   {
@@ -56,7 +56,7 @@
     },
     "pre": null,
     "updated": "2026-10-12",
-    "stars": 733,
+    "stars": 735,
     "archived": false
   },
   {
@@ -71,7 +71,7 @@
       "date": "2026-11-08"
     },
     "updated": "2026-12-01",
-    "stars": 1741,
+    "stars": 1744,
     "archived": false
   },
   {
@@ -86,7 +86,7 @@
     },
     "pre": null,
     "updated": "2026-10-20",
-    "stars": 1073,
+    "stars": 1074,
     "archived": false
   },
   {
@@ -131,7 +131,7 @@
     },
     "pre": null,
     "updated": "2026-12-05",
-    "stars": 1025,
+    "stars": 1027,
     "archived": false
   },
   {
@@ -165,7 +165,7 @@
       "date": "2026-12-10"
     },
     "updated": "2026-12-10",
-    "stars": 2029,
+    "stars": 2034,
     "archived": false
   },
   {
@@ -195,7 +195,7 @@
       "date": "2026-12-04"
     },
     "updated": "2026-12-04",
-    "stars": 13121,
+    "stars": 13126,
     "archived": false
   },
   {
@@ -274,13 +274,13 @@
     "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
     "category": "PC Tool",
     "stable": {
-      "tag": "v13.1.35",
-      "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.1.35",
-      "date": "2026-12-13"
+      "tag": "v13.1.37",
+      "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.1.37",
+      "date": "2026-12-14"
     },
     "pre": null,
-    "updated": "2026-12-13",
-    "stars": 1772,
+    "updated": "2026-12-14",
+    "stars": 1777,
     "archived": false
   },
   {
@@ -310,7 +310,7 @@
     },
     "pre": null,
     "updated": "2026-12-04",
-    "stars": 1742,
+    "stars": 1743,
     "archived": false
   },
   {
@@ -359,7 +359,7 @@
     },
     "pre": null,
     "updated": "2026-10-24",
-    "stars": 164,
+    "stars": 166,
     "archived": false
   },
   {
@@ -374,7 +374,7 @@
     },
     "pre": null,
     "updated": "2026-12-08",
-    "stars": 520,
+    "stars": 523,
     "archived": false
   },
   {
@@ -419,7 +419,7 @@
     },
     "pre": null,
     "updated": "2026-09-19",
-    "stars": 160,
+    "stars": 161,
     "archived": false
   },
   {
@@ -428,12 +428,12 @@
     "description": "Flycast is a multiplatform Sega Dreamcast, Naomi, Naomi 2 and Atomiswave emulator",
     "category": "Emulator",
     "stable": {
-      "tag": "v1.4.3",
-      "url": "https://github.com/Press5elect/PSFlycast/releases/tag/v1.4.3",
-      "date": "2026-11-30"
+      "tag": "v1.4.4",
+      "url": "https://github.com/Press5elect/PSFlycast/releases/tag/v1.4.4",
+      "date": "2026-12-14"
     },
     "pre": null,
-    "updated": "2026-12-13",
+    "updated": "2026-12-14",
     "stars": 42,
     "archived": false
   },
@@ -528,7 +528,7 @@
       "date": "2026-12-08"
     },
     "updated": "2026-12-08",
-    "stars": 1511,
+    "stars": 1514,
     "archived": false
   },
   {
@@ -567,13 +567,13 @@
     "description": "Package installer for PS5",
     "category": "Homebrew",
     "stable": {
-      "tag": "2.1.3",
-      "url": "https://github.com/D3ATHLY/blackbox/releases/tag/2.1.3",
-      "date": "2026-12-02"
+      "tag": "2.1.5",
+      "url": "https://github.com/D3ATHLY/blackbox/releases/tag/2.1.5",
+      "date": "2026-12-14"
     },
     "pre": null,
-    "updated": "2026-12-13",
-    "stars": 950,
+    "updated": "2026-12-14",
+    "stars": 951,
     "archived": false
   },
   {
@@ -642,12 +642,12 @@
       "date": "2026-12-06"
     },
     "pre": {
-      "tag": "v0.14.0-beta.2",
-      "url": "https://github.com/leolobato/playden-ps5/releases/tag/v0.14.0-beta.2",
-      "date": "2026-12-09"
+      "tag": "v0.14.0-beta.3",
+      "url": "https://github.com/leolobato/playden-ps5/releases/tag/v0.14.0-beta.3",
+      "date": "2026-12-13"
     },
-    "updated": "2026-12-13",
-    "stars": 1150,
+    "updated": "2026-12-14",
+    "stars": 1153,
     "archived": false
   },
   {
@@ -662,7 +662,7 @@
     },
     "pre": null,
     "updated": "2026-12-02",
-    "stars": 239,
+    "stars": 240,
     "archived": false
   },
   {
@@ -701,13 +701,13 @@
     "description": "",
     "category": "Homebrew",
     "stable": {
-      "tag": "v1.57",
-      "url": "https://github.com/B4ckd0orl/Padrino-Store/releases/tag/v1.57",
-      "date": "2026-12-04"
+      "tag": "v1.60",
+      "url": "https://github.com/B4ckd0orl/Padrino-Store/releases/tag/v1.60",
+      "date": "2026-12-14"
     },
     "pre": null,
-    "updated": "2026-12-07",
-    "stars": 464,
+    "updated": "2026-12-14",
+    "stars": 466,
     "archived": false
   },
   {
@@ -722,7 +722,7 @@
     },
     "pre": null,
     "updated": "2026-12-10",
-    "stars": 113,
+    "stars": 112,
     "archived": false
   },
   {
@@ -767,7 +767,7 @@
     },
     "pre": null,
     "updated": "2026-12-06",
-    "stars": 1353,
+    "stars": 1355,
     "archived": false
   },
   {
@@ -782,7 +782,7 @@
     },
     "pre": null,
     "updated": "2026-12-12",
-    "stars": 1384,
+    "stars": 1395,
     "archived": false
   },
   {
@@ -791,13 +791,13 @@
     "description": "PS5 game storage and file manager for jailbroken consoles. See every game on every drive, move them safely between internal storage, M.2 and USB, back them up to your PC, clean up leftovers and remove languages you don't use.",
     "category": "Tool",
     "stable": {
-      "tag": "v0.8.2",
-      "url": "https://github.com/Dang3rZone/Haul/releases/tag/v0.8.2",
+      "tag": "v1.0.0",
+      "url": "https://github.com/Dang3rZone/Haul/releases/tag/v1.0.0",
       "date": "2026-12-13"
     },
     "pre": null,
     "updated": "2026-12-13",
-    "stars": 85,
+    "stars": 91,
     "archived": false
   }
 ]
