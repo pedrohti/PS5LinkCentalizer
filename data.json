@@ -21,11 +21,11 @@
     "category": "HEN",
     "stable": null,
     "pre": {
-      "tag": "v1.0.0-beta7",
-      "url": "https://github.com/aydencharles/onionHEN/releases/tag/v1.0.0-beta7",
-      "date": "2026-12-13"
+      "tag": "v1.0.0-beta8",
+      "url": "https://github.com/aydencharles/onionHEN/releases/tag/v1.0.0-beta8",
+      "date": "2026-12-14"
     },
-    "updated": "2026-12-13",
+    "updated": "2026-12-14",
     "stars": 744,
     "archived": false
   },
@@ -40,8 +40,8 @@
       "date": "2026-12-10"
     },
     "pre": null,
-    "updated": "2026-12-13",
-    "stars": 181,
+    "updated": "2026-12-15",
+    "stars": 182,
     "archived": false
   },
   {
@@ -56,7 +56,7 @@
     },
     "pre": null,
     "updated": "2026-10-12",
-    "stars": 735,
+    "stars": 739,
     "archived": false
   },
   {
@@ -71,7 +71,7 @@
       "date": "2026-11-08"
     },
     "updated": "2026-12-01",
-    "stars": 1744,
+    "stars": 1747,
     "archived": false
   },
   {
@@ -86,7 +86,7 @@
     },
     "pre": null,
     "updated": "2026-10-20",
-    "stars": 1074,
+    "stars": 1072,
     "archived": false
   },
   {
@@ -131,7 +131,7 @@
     },
     "pre": null,
     "updated": "2026-12-05",
-    "stars": 1027,
+    "stars": 1031,
     "archived": false
   },
   {
@@ -165,7 +165,7 @@
       "date": "2026-12-10"
     },
     "updated": "2026-12-10",
-    "stars": 2034,
+    "stars": 2042,
     "archived": false
   },
   {
@@ -195,7 +195,7 @@
       "date": "2026-12-04"
     },
     "updated": "2026-12-04",
-    "stars": 13126,
+    "stars": 13133,
     "archived": false
   },
   {
@@ -210,7 +210,7 @@
       "date": "2026-11-22"
     },
     "updated": "2026-11-22",
-    "stars": 475,
+    "stars": 476,
     "archived": false
   },
   {
@@ -235,7 +235,7 @@
     },
     "pre": null,
     "updated": "2026-11-15",
-    "stars": 419,
+    "stars": 420,
     "archived": false
   },
   {
@@ -265,7 +265,7 @@
     },
     "pre": null,
     "updated": "2026-11-26",
-    "stars": 535,
+    "stars": 536,
     "archived": false
   },
   {
@@ -274,8 +274,8 @@
     "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
     "category": "PC Tool",
     "stable": {
-      "tag": "v13.1.37",
-      "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.1.37",
+      "tag": "v13.1.38",
+      "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.1.38",
       "date": "2026-12-14"
     },
     "pre": null,
@@ -310,7 +310,7 @@
     },
     "pre": null,
     "updated": "2026-12-04",
-    "stars": 1743,
+    "stars": 1745,
     "archived": false
   },
   {
@@ -344,7 +344,7 @@
       "date": "2026-11-12"
     },
     "updated": "2026-12-10",
-    "stars": 566,
+    "stars": 567,
     "archived": false
   },
   {
@@ -359,7 +359,7 @@
     },
     "pre": null,
     "updated": "2026-10-24",
-    "stars": 166,
+    "stars": 167,
     "archived": false
   },
   {
@@ -374,7 +374,7 @@
     },
     "pre": null,
     "updated": "2026-12-08",
-    "stars": 523,
+    "stars": 524,
     "archived": false
   },
   {
@@ -389,7 +389,7 @@
     },
     "pre": null,
     "updated": "2026-12-06",
-    "stars": 629,
+    "stars": 632,
     "archived": false
   },
   {
@@ -419,7 +419,7 @@
     },
     "pre": null,
     "updated": "2026-09-19",
-    "stars": 161,
+    "stars": 162,
     "archived": false
   },
   {
@@ -434,7 +434,7 @@
     },
     "pre": null,
     "updated": "2026-12-14",
-    "stars": 42,
+    "stars": 43,
     "archived": false
   },
   {
@@ -464,7 +464,7 @@
     },
     "pre": null,
     "updated": "2026-11-30",
-    "stars": 265,
+    "stars": 266,
     "archived": false
   },
   {
@@ -479,7 +479,7 @@
     },
     "pre": null,
     "updated": "2026-12-01",
-    "stars": 1515,
+    "stars": 1516,
     "archived": true
   },
   {
@@ -493,7 +493,7 @@
       "date": "2026-12-13"
     },
     "pre": null,
-    "updated": "2026-12-13",
+    "updated": "2026-12-14",
     "stars": 42,
     "archived": false
   },
@@ -528,7 +528,7 @@
       "date": "2026-12-08"
     },
     "updated": "2026-12-08",
-    "stars": 1514,
+    "stars": 1519,
     "archived": false
   },
   {
@@ -543,7 +543,7 @@
     },
     "pre": null,
     "updated": "2026-11-29",
-    "stars": 261,
+    "stars": 263,
     "archived": false
   },
   {
@@ -567,13 +567,13 @@
     "description": "Package installer for PS5",
     "category": "Homebrew",
     "stable": {
-      "tag": "2.1.5",
-      "url": "https://github.com/D3ATHLY/blackbox/releases/tag/2.1.5",
-      "date": "2026-12-14"
+      "tag": "2.1.7",
+      "url": "https://github.com/D3ATHLY/blackbox/releases/tag/2.1.7",
+      "date": "2026-12-15"
     },
     "pre": null,
-    "updated": "2026-12-14",
-    "stars": 951,
+    "updated": "2026-12-15",
+    "stars": 956,
     "archived": false
   },
   {
@@ -613,7 +613,7 @@
     },
     "pre": null,
     "updated": "2026-10-08",
-    "stars": 4,
+    "stars": 3,
     "archived": false
   },
   {
@@ -646,8 +646,8 @@
       "url": "https://github.com/leolobato/playden-ps5/releases/tag/v0.14.0-beta.3",
       "date": "2026-12-13"
     },
-    "updated": "2026-12-14",
-    "stars": 1153,
+    "updated": "2026-12-15",
+    "stars": 1155,
     "archived": false
   },
   {
@@ -707,7 +707,7 @@
     },
     "pre": null,
     "updated": "2026-12-14",
-    "stars": 466,
+    "stars": 467,
     "archived": false
   },
   {
@@ -722,7 +722,7 @@
     },
     "pre": null,
     "updated": "2026-12-10",
-    "stars": 112,
+    "stars": 113,
     "archived": false
   },
   {
@@ -737,7 +737,7 @@
       "date": "2026-11-18"
     },
     "updated": "2026-11-18",
-    "stars": 60,
+    "stars": 59,
     "archived": false
   },
   {
@@ -767,7 +767,7 @@
     },
     "pre": null,
     "updated": "2026-12-06",
-    "stars": 1355,
+    "stars": 1361,
     "archived": false
   },
   {
@@ -782,7 +782,7 @@
     },
     "pre": null,
     "updated": "2026-12-12",
-    "stars": 1395,
+    "stars": 1409,
     "archived": false
   },
   {
@@ -791,13 +791,13 @@
     "description": "PS5 game storage and file manager for jailbroken consoles. See every game on every drive, move them safely between internal storage, M.2 and USB, back them up to your PC, clean up leftovers and remove languages you don't use.",
     "category": "Tool",
     "stable": {
-      "tag": "v1.0.0",
-      "url": "https://github.com/Dang3rZone/Haul/releases/tag/v1.0.0",
-      "date": "2026-12-13"
+      "tag": "v1.1.0",
+      "url": "https://github.com/Dang3rZone/Haul/releases/tag/v1.1.0",
+      "date": "2026-12-14"
     },
     "pre": null,
-    "updated": "2026-12-13",
-    "stars": 91,
+    "updated": "2026-12-14",
+    "stars": 96,
     "archived": false
   }
 ]
