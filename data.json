@@ -26,7 +26,7 @@
       "date": "2026-12-14"
     },
     "updated": "2026-12-14",
-    "stars": 753,
+    "stars": 755,
     "archived": false
   },
   {
@@ -40,7 +40,7 @@
       "date": "2026-12-15"
     },
     "pre": null,
-    "updated": "2026-12-15",
+    "updated": "2026-12-16",
     "stars": 182,
     "archived": false
   },
@@ -71,7 +71,7 @@
       "date": "2026-11-08"
     },
     "updated": "2026-12-01",
-    "stars": 1749,
+    "stars": 1751,
     "archived": false
   },
   {
@@ -131,7 +131,7 @@
     },
     "pre": null,
     "updated": "2026-12-05",
-    "stars": 1039,
+    "stars": 1041,
     "archived": false
   },
   {
@@ -165,7 +165,7 @@
       "date": "2026-12-10"
     },
     "updated": "2026-12-10",
-    "stars": 2052,
+    "stars": 2055,
     "archived": false
   },
   {
@@ -195,7 +195,7 @@
       "date": "2026-12-04"
     },
     "updated": "2026-12-04",
-    "stars": 13134,
+    "stars": 13133,
     "archived": false
   },
   {
@@ -250,7 +250,7 @@
     },
     "pre": null,
     "updated": "2026-12-08",
-    "stars": 318,
+    "stars": 319,
     "archived": false
   },
   {
@@ -280,7 +280,7 @@
     },
     "pre": null,
     "updated": "2026-12-16",
-    "stars": 1788,
+    "stars": 1791,
     "archived": false
   },
   {
@@ -310,7 +310,7 @@
     },
     "pre": null,
     "updated": "2026-12-04",
-    "stars": 1746,
+    "stars": 1747,
     "archived": false
   },
   {
@@ -359,7 +359,7 @@
     },
     "pre": null,
     "updated": "2026-10-24",
-    "stars": 170,
+    "stars": 171,
     "archived": false
   },
   {
@@ -389,7 +389,7 @@
     },
     "pre": null,
     "updated": "2026-12-06",
-    "stars": 636,
+    "stars": 637,
     "archived": false
   },
   {
@@ -419,13 +419,13 @@
     },
     "pre": null,
     "updated": "2026-09-19",
-    "stars": 163,
+    "stars": 164,
     "archived": false
   },
   {
     "name": "PSFlycast",
     "url": "https://github.com/Press5elect/PSFlycast",
-    "description": "Flycast is a multiplatform Sega Dreamcast, Naomi, Naomi 2 and Atomiswave emulator",
+    "description": "Native Sega Dreamcast, NAOMI, NAOMI 2 and Atomiswave emulator port for jailbroken PlayStation 5.",
     "category": "Emulator",
     "stable": {
       "tag": "v1.4.5",
@@ -434,7 +434,7 @@
     },
     "pre": null,
     "updated": "2026-12-16",
-    "stars": 43,
+    "stars": 44,
     "archived": false
   },
   {
@@ -479,7 +479,7 @@
     },
     "pre": null,
     "updated": "2026-12-01",
-    "stars": 1517,
+    "stars": 1516,
     "archived": true
   },
   {
@@ -528,7 +528,7 @@
       "date": "2026-12-08"
     },
     "updated": "2026-12-08",
-    "stars": 1526,
+    "stars": 1527,
     "archived": false
   },
   {
@@ -537,12 +537,12 @@
     "description": "An FTP server for jailbroken PS4s and PS5s",
     "category": "Network",
     "stable": {
-      "tag": "v0.22",
-      "url": "https://github.com/ps5-payload-dev/ftpsrv/releases/tag/v0.22",
-      "date": "2026-11-08"
+      "tag": "v0.23",
+      "url": "https://github.com/ps5-payload-dev/ftpsrv/releases/tag/v0.23",
+      "date": "2026-12-16"
     },
     "pre": null,
-    "updated": "2026-11-29",
+    "updated": "2026-12-16",
     "stars": 264,
     "archived": false
   },
@@ -558,7 +558,7 @@
     },
     "pre": null,
     "updated": "2026-11-03",
-    "stars": 347,
+    "stars": 348,
     "archived": false
   },
   {
@@ -573,7 +573,7 @@
     },
     "pre": null,
     "updated": "2026-12-16",
-    "stars": 962,
+    "stars": 964,
     "archived": false
   },
   {
@@ -642,12 +642,12 @@
       "date": "2026-12-06"
     },
     "pre": {
-      "tag": "v0.14.0-beta.3",
-      "url": "https://github.com/leolobato/playden-ps5/releases/tag/v0.14.0-beta.3",
-      "date": "2026-12-13"
+      "tag": "v0.14.0-beta.4",
+      "url": "https://github.com/leolobato/playden-ps5/releases/tag/v0.14.0-beta.4",
+      "date": "2026-12-16"
     },
     "updated": "2026-12-16",
-    "stars": 1159,
+    "stars": 1160,
     "archived": false
   },
   {
@@ -662,7 +662,7 @@
     },
     "pre": null,
     "updated": "2026-12-02",
-    "stars": 240,
+    "stars": 241,
     "archived": false
   },
   {
@@ -707,7 +707,7 @@
     },
     "pre": null,
     "updated": "2026-12-14",
-    "stars": 474,
+    "stars": 475,
     "archived": false
   },
   {
@@ -767,7 +767,7 @@
     },
     "pre": null,
     "updated": "2026-12-06",
-    "stars": 1370,
+    "stars": 1375,
     "archived": false
   },
   {
@@ -782,7 +782,7 @@
     },
     "pre": null,
     "updated": "2026-12-16",
-    "stars": 1444,
+    "stars": 1469,
     "archived": false
   },
   {
@@ -791,13 +791,13 @@
     "description": "PS5 game storage and file manager for jailbroken consoles. See every game on every drive, move them safely between internal storage, M.2 and USB, back them up to your PC, clean up leftovers and remove languages you don't use.",
     "category": "Tool",
     "stable": {
-      "tag": "v1.2.0",
-      "url": "https://github.com/Dang3rZone/Haul/releases/tag/v1.2.0",
-      "date": "2026-12-15"
+      "tag": "v2.0.0",
+      "url": "https://github.com/Dang3rZone/Haul/releases/tag/v2.0.0",
+      "date": "2026-12-16"
     },
     "pre": null,
     "updated": "2026-12-16",
-    "stars": 101,
+    "stars": 109,
     "archived": false
   }
 ]
