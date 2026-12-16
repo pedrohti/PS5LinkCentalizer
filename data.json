@@ -26,7 +26,7 @@
       "date": "2026-12-14"
     },
     "updated": "2026-12-14",
-    "stars": 744,
+    "stars": 750,
     "archived": false
   },
   {
@@ -35,9 +35,9 @@
     "description": "An unofficial Moonlight port (game streaming) for PS5",
     "category": "Homebrew",
     "stable": {
-      "tag": "1.000.300",
-      "url": "https://github.com/BlackBearRevived/ProsperoLight/releases/tag/1.000.300",
-      "date": "2026-12-10"
+      "tag": "1.000.320",
+      "url": "https://github.com/BlackBearRevived/ProsperoLight/releases/tag/1.000.320",
+      "date": "2026-12-15"
     },
     "pre": null,
     "updated": "2026-12-15",
@@ -56,7 +56,7 @@
     },
     "pre": null,
     "updated": "2026-10-12",
-    "stars": 739,
+    "stars": 740,
     "archived": false
   },
   {
@@ -86,7 +86,7 @@
     },
     "pre": null,
     "updated": "2026-10-20",
-    "stars": 1072,
+    "stars": 1071,
     "archived": false
   },
   {
@@ -131,7 +131,7 @@
     },
     "pre": null,
     "updated": "2026-12-05",
-    "stars": 1031,
+    "stars": 1034,
     "archived": false
   },
   {
@@ -146,7 +146,7 @@
     },
     "pre": null,
     "updated": "2026-10-10",
-    "stars": 313,
+    "stars": 314,
     "archived": false
   },
   {
@@ -165,7 +165,7 @@
       "date": "2026-12-10"
     },
     "updated": "2026-12-10",
-    "stars": 2042,
+    "stars": 2044,
     "archived": false
   },
   {
@@ -195,7 +195,7 @@
       "date": "2026-12-04"
     },
     "updated": "2026-12-04",
-    "stars": 13133,
+    "stars": 13132,
     "archived": false
   },
   {
@@ -210,7 +210,7 @@
       "date": "2026-11-22"
     },
     "updated": "2026-11-22",
-    "stars": 476,
+    "stars": 477,
     "archived": false
   },
   {
@@ -235,7 +235,7 @@
     },
     "pre": null,
     "updated": "2026-11-15",
-    "stars": 420,
+    "stars": 421,
     "archived": false
   },
   {
@@ -250,7 +250,7 @@
     },
     "pre": null,
     "updated": "2026-12-08",
-    "stars": 316,
+    "stars": 318,
     "archived": false
   },
   {
@@ -265,7 +265,7 @@
     },
     "pre": null,
     "updated": "2026-11-26",
-    "stars": 536,
+    "stars": 537,
     "archived": false
   },
   {
@@ -279,8 +279,8 @@
       "date": "2026-12-14"
     },
     "pre": null,
-    "updated": "2026-12-14",
-    "stars": 1777,
+    "updated": "2026-12-15",
+    "stars": 1785,
     "archived": false
   },
   {
@@ -310,7 +310,7 @@
     },
     "pre": null,
     "updated": "2026-12-04",
-    "stars": 1745,
+    "stars": 1746,
     "archived": false
   },
   {
@@ -325,7 +325,7 @@
     },
     "pre": null,
     "updated": "2026-12-02",
-    "stars": 95,
+    "stars": 97,
     "archived": false
   },
   {
@@ -344,7 +344,7 @@
       "date": "2026-11-12"
     },
     "updated": "2026-12-10",
-    "stars": 567,
+    "stars": 570,
     "archived": false
   },
   {
@@ -359,7 +359,7 @@
     },
     "pre": null,
     "updated": "2026-10-24",
-    "stars": 167,
+    "stars": 169,
     "archived": false
   },
   {
@@ -374,7 +374,7 @@
     },
     "pre": null,
     "updated": "2026-12-08",
-    "stars": 524,
+    "stars": 525,
     "archived": false
   },
   {
@@ -389,7 +389,7 @@
     },
     "pre": null,
     "updated": "2026-12-06",
-    "stars": 632,
+    "stars": 636,
     "archived": false
   },
   {
@@ -419,7 +419,7 @@
     },
     "pre": null,
     "updated": "2026-09-19",
-    "stars": 162,
+    "stars": 163,
     "archived": false
   },
   {
@@ -433,7 +433,7 @@
       "date": "2026-12-14"
     },
     "pre": null,
-    "updated": "2026-12-14",
+    "updated": "2026-12-15",
     "stars": 43,
     "archived": false
   },
@@ -479,7 +479,7 @@
     },
     "pre": null,
     "updated": "2026-12-01",
-    "stars": 1516,
+    "stars": 1517,
     "archived": true
   },
   {
@@ -488,12 +488,12 @@
     "description": "Port of Swanstation for PS5",
     "category": "Emulator",
     "stable": {
-      "tag": "build30",
-      "url": "https://github.com/Press5elect/PSSwanStation/releases/tag/build30",
-      "date": "2026-12-13"
+      "tag": "build31",
+      "url": "https://github.com/Press5elect/PSSwanStation/releases/tag/build31",
+      "date": "2026-12-15"
     },
     "pre": null,
-    "updated": "2026-12-14",
+    "updated": "2026-12-15",
     "stars": 42,
     "archived": false
   },
@@ -528,7 +528,7 @@
       "date": "2026-12-08"
     },
     "updated": "2026-12-08",
-    "stars": 1519,
+    "stars": 1522,
     "archived": false
   },
   {
@@ -573,7 +573,7 @@
     },
     "pre": null,
     "updated": "2026-12-15",
-    "stars": 956,
+    "stars": 962,
     "archived": false
   },
   {
@@ -647,7 +647,7 @@
       "date": "2026-12-13"
     },
     "updated": "2026-12-15",
-    "stars": 1155,
+    "stars": 1159,
     "archived": false
   },
   {
@@ -662,7 +662,7 @@
     },
     "pre": null,
     "updated": "2026-12-02",
-    "stars": 240,
+    "stars": 239,
     "archived": false
   },
   {
@@ -707,7 +707,7 @@
     },
     "pre": null,
     "updated": "2026-12-14",
-    "stars": 467,
+    "stars": 472,
     "archived": false
   },
   {
@@ -721,8 +721,8 @@
       "date": "2026-12-04"
     },
     "pre": null,
-    "updated": "2026-12-10",
-    "stars": 113,
+    "updated": "2026-12-15",
+    "stars": 112,
     "archived": false
   },
   {
@@ -767,7 +767,7 @@
     },
     "pre": null,
     "updated": "2026-12-06",
-    "stars": 1361,
+    "stars": 1367,
     "archived": false
   },
   {
@@ -782,7 +782,7 @@
     },
     "pre": null,
     "updated": "2026-12-12",
-    "stars": 1409,
+    "stars": 1419,
     "archived": false
   },
   {
@@ -791,13 +791,13 @@
     "description": "PS5 game storage and file manager for jailbroken consoles. See every game on every drive, move them safely between internal storage, M.2 and USB, back them up to your PC, clean up leftovers and remove languages you don't use.",
     "category": "Tool",
     "stable": {
-      "tag": "v1.1.0",
-      "url": "https://github.com/Dang3rZone/Haul/releases/tag/v1.1.0",
-      "date": "2026-12-14"
+      "tag": "v1.2.0",
+      "url": "https://github.com/Dang3rZone/Haul/releases/tag/v1.2.0",
+      "date": "2026-12-15"
     },
     "pre": null,
-    "updated": "2026-12-14",
-    "stars": 96,
+    "updated": "2026-12-15",
+    "stars": 101,
     "archived": false
   }
 ]
