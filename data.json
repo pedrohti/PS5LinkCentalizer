@@ -26,7 +26,7 @@
       "date": "2026-12-17"
     },
     "updated": "2026-12-17",
-    "stars": 756,
+    "stars": 757,
     "archived": false
   },
   {
@@ -71,7 +71,7 @@
       "date": "2026-11-08"
     },
     "updated": "2026-12-01",
-    "stars": 1755,
+    "stars": 1758,
     "archived": false
   },
   {
@@ -146,7 +146,7 @@
     },
     "pre": null,
     "updated": "2026-10-10",
-    "stars": 315,
+    "stars": 316,
     "archived": false
   },
   {
@@ -165,7 +165,7 @@
       "date": "2026-12-10"
     },
     "updated": "2026-12-10",
-    "stars": 2060,
+    "stars": 2061,
     "archived": false
   },
   {
@@ -195,7 +195,7 @@
       "date": "2026-12-04"
     },
     "updated": "2026-12-04",
-    "stars": 13129,
+    "stars": 13131,
     "archived": false
   },
   {
@@ -250,7 +250,7 @@
     },
     "pre": null,
     "updated": "2026-12-08",
-    "stars": 319,
+    "stars": 320,
     "archived": false
   },
   {
@@ -280,7 +280,7 @@
     },
     "pre": null,
     "updated": "2026-12-17",
-    "stars": 1797,
+    "stars": 1799,
     "archived": false
   },
   {
@@ -310,7 +310,7 @@
     },
     "pre": null,
     "updated": "2026-12-04",
-    "stars": 1747,
+    "stars": 1748,
     "archived": false
   },
   {
@@ -344,7 +344,7 @@
       "date": "2026-11-12"
     },
     "updated": "2026-12-10",
-    "stars": 571,
+    "stars": 573,
     "archived": false
   },
   {
@@ -359,7 +359,7 @@
     },
     "pre": null,
     "updated": "2026-10-24",
-    "stars": 171,
+    "stars": 172,
     "archived": false
   },
   {
@@ -374,7 +374,7 @@
     },
     "pre": null,
     "updated": "2026-12-08",
-    "stars": 528,
+    "stars": 529,
     "archived": false
   },
   {
@@ -528,7 +528,7 @@
       "date": "2026-12-08"
     },
     "updated": "2026-12-08",
-    "stars": 1529,
+    "stars": 1533,
     "archived": false
   },
   {
@@ -543,7 +543,7 @@
     },
     "pre": null,
     "updated": "2026-12-16",
-    "stars": 265,
+    "stars": 266,
     "archived": false
   },
   {
@@ -573,7 +573,7 @@
     },
     "pre": null,
     "updated": "2026-12-17",
-    "stars": 967,
+    "stars": 968,
     "archived": false
   },
   {
@@ -647,7 +647,7 @@
       "date": "2026-12-16"
     },
     "updated": "2026-12-17",
-    "stars": 1159,
+    "stars": 1161,
     "archived": false
   },
   {
@@ -767,7 +767,7 @@
     },
     "pre": null,
     "updated": "2026-12-06",
-    "stars": 1379,
+    "stars": 1382,
     "archived": false
   },
   {
@@ -782,7 +782,7 @@
     },
     "pre": null,
     "updated": "2026-12-17",
-    "stars": 1486,
+    "stars": 1496,
     "archived": false
   },
   {
@@ -791,13 +791,13 @@
     "description": "PS5 game storage and file manager for jailbroken consoles. See every game on every drive, move them safely between internal storage, M.2 and USB, back them up to your PC, clean up leftovers and remove languages you don't use.",
     "category": "Tool",
     "stable": {
-      "tag": "v2.0.0",
-      "url": "https://github.com/Dang3rZone/Haul/releases/tag/v2.0.0",
-      "date": "2026-12-16"
+      "tag": "v2.1.0",
+      "url": "https://github.com/Dang3rZone/Haul/releases/tag/v2.1.0",
+      "date": "2026-12-17"
     },
     "pre": null,
-    "updated": "2026-12-16",
-    "stars": 121,
+    "updated": "2026-12-17",
+    "stars": 122,
     "archived": false
   }
 ]
