@@ -56,7 +56,7 @@
     },
     "pre": null,
     "updated": "2026-10-12",
-    "stars": 742,
+    "stars": 743,
     "archived": false
   },
   {
@@ -389,7 +389,7 @@
     },
     "pre": null,
     "updated": "2026-12-06",
-    "stars": 637,
+    "stars": 638,
     "archived": false
   },
   {
@@ -572,7 +572,7 @@
       "date": "2026-12-15"
     },
     "pre": null,
-    "updated": "2026-12-17",
+    "updated": "2026-12-18",
     "stars": 971,
     "archived": false
   },
@@ -635,7 +635,7 @@
     "name": "playden-ps5",
     "url": "https://github.com/leolobato/playden-ps5",
     "description": "Play your Steam library's Windows games on a jailbroken PS5.",
-    "category": "Hmebrew",
+    "category": "Homebrew",
     "stable": {
       "tag": "v0.13.0",
       "url": "https://github.com/leolobato/playden-ps5/releases/tag/v0.13.0",
@@ -646,7 +646,7 @@
       "url": "https://github.com/leolobato/playden-ps5/releases/tag/v0.14.0-beta.4",
       "date": "2026-12-16"
     },
-    "updated": "2026-12-17",
+    "updated": "2026-12-18",
     "stars": 1161,
     "archived": false
   },
@@ -767,7 +767,7 @@
     },
     "pre": null,
     "updated": "2026-12-06",
-    "stars": 1383,
+    "stars": 1384,
     "archived": false
   },
   {
@@ -782,7 +782,7 @@
     },
     "pre": null,
     "updated": "2026-12-17",
-    "stars": 1510,
+    "stars": 1509,
     "archived": false
   },
   {
