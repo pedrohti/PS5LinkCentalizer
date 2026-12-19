@@ -40,7 +40,7 @@
       "date": "2026-12-18"
     },
     "pre": null,
-    "updated": "2026-12-18",
+    "updated": "2026-12-19",
     "stars": 181,
     "archived": false
   },
@@ -56,7 +56,7 @@
     },
     "pre": null,
     "updated": "2026-10-12",
-    "stars": 750,
+    "stars": 752,
     "archived": false
   },
   {
@@ -71,7 +71,7 @@
       "date": "2026-11-08"
     },
     "updated": "2026-12-01",
-    "stars": 1764,
+    "stars": 1766,
     "archived": false
   },
   {
@@ -86,7 +86,7 @@
     },
     "pre": null,
     "updated": "2026-10-20",
-    "stars": 1068,
+    "stars": 1069,
     "archived": false
   },
   {
@@ -116,7 +116,7 @@
     },
     "pre": null,
     "updated": "2026-10-05",
-    "stars": 109,
+    "stars": 111,
     "archived": false
   },
   {
@@ -131,7 +131,7 @@
     },
     "pre": null,
     "updated": "2026-12-05",
-    "stars": 1043,
+    "stars": 1046,
     "archived": false
   },
   {
@@ -165,7 +165,7 @@
       "date": "2026-12-10"
     },
     "updated": "2026-12-10",
-    "stars": 2072,
+    "stars": 2079,
     "archived": false
   },
   {
@@ -195,7 +195,7 @@
       "date": "2026-12-04"
     },
     "updated": "2026-12-04",
-    "stars": 13145,
+    "stars": 13150,
     "archived": false
   },
   {
@@ -210,7 +210,7 @@
       "date": "2026-11-22"
     },
     "updated": "2026-11-22",
-    "stars": 477,
+    "stars": 478,
     "archived": false
   },
   {
@@ -235,7 +235,7 @@
     },
     "pre": null,
     "updated": "2026-11-15",
-    "stars": 422,
+    "stars": 423,
     "archived": false
   },
   {
@@ -250,7 +250,7 @@
     },
     "pre": null,
     "updated": "2026-12-08",
-    "stars": 321,
+    "stars": 322,
     "archived": false
   },
   {
@@ -265,7 +265,7 @@
     },
     "pre": null,
     "updated": "2026-11-26",
-    "stars": 539,
+    "stars": 540,
     "archived": false
   },
   {
@@ -280,7 +280,7 @@
     },
     "pre": null,
     "updated": "2026-12-19",
-    "stars": 1813,
+    "stars": 1819,
     "archived": false
   },
   {
@@ -389,7 +389,7 @@
     },
     "pre": null,
     "updated": "2026-12-06",
-    "stars": 641,
+    "stars": 643,
     "archived": false
   },
   {
@@ -413,12 +413,12 @@
     "description": "",
     "category": "Payload",
     "stable": {
-      "tag": "v1.2",
-      "url": "https://github.com/MangoScango/ps5-account-tools/releases/tag/v1.2",
-      "date": "2026-09-19"
+      "tag": "v1.3",
+      "url": "https://github.com/MangoScango/ps5-account-tools/releases/tag/v1.3",
+      "date": "2026-12-19"
     },
     "pre": null,
-    "updated": "2026-09-19",
+    "updated": "2026-12-19",
     "stars": 166,
     "archived": false
   },
@@ -528,7 +528,7 @@
       "date": "2026-12-08"
     },
     "updated": "2026-12-08",
-    "stars": 1538,
+    "stars": 1539,
     "archived": false
   },
   {
@@ -573,7 +573,7 @@
     },
     "pre": null,
     "updated": "2026-12-19",
-    "stars": 978,
+    "stars": 980,
     "archived": false
   },
   {
@@ -647,7 +647,7 @@
       "date": "2026-12-18"
     },
     "updated": "2026-12-19",
-    "stars": 1163,
+    "stars": 1164,
     "archived": false
   },
   {
@@ -767,7 +767,7 @@
     },
     "pre": null,
     "updated": "2026-12-06",
-    "stars": 1388,
+    "stars": 1390,
     "archived": false
   },
   {
@@ -782,7 +782,7 @@
     },
     "pre": null,
     "updated": "2026-12-17",
-    "stars": 1533,
+    "stars": 1544,
     "archived": false
   },
   {
@@ -797,7 +797,7 @@
     },
     "pre": null,
     "updated": "2026-12-18",
-    "stars": 134,
+    "stars": 139,
     "archived": false
   }
 ]
