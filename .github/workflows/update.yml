@@ -26,6 +26,7 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       # Dead repos are moved from projects.json to offline.json by the script
       - name: Commit if changed
+        id: commit
         run: |
           git add data.json projects.json offline.json
           git diff --cached --quiet && exit 0
@@ -33,3 +34,13 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "chore: update versions"
           git push
+          echo "pushed=true" >> "$GITHUB_OUTPUT"
+      # Rebuilds pedrohti/ps5-payloads-source right away. GITHUB_TOKEN cannot start workflows in
+      # another repo, so this needs a fine-grained token with Actions: write on that repo.
+      - name: Rebuild payloads source
+        if: steps.commit.outputs.pushed == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.PAYLOADS_DISPATCH_TOKEN }}
+        run: |
+          if [ -z "$GH_TOKEN" ]; then echo "::notice::PAYLOADS_DISPATCH_TOKEN not set; payloads rebuild on their own schedule"; exit 0; fi
+          gh workflow run build.yml -R pedrohti/ps5-payloads-source
