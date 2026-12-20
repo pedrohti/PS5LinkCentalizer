@@ -26,7 +26,7 @@
       "date": "2026-12-17"
     },
     "updated": "2026-12-17",
-    "stars": 763,
+    "stars": 765,
     "archived": false
   },
   {
@@ -56,7 +56,7 @@
     },
     "pre": null,
     "updated": "2026-10-12",
-    "stars": 753,
+    "stars": 754,
     "archived": false
   },
   {
@@ -71,7 +71,7 @@
       "date": "2026-11-08"
     },
     "updated": "2026-12-20",
-    "stars": 1769,
+    "stars": 1771,
     "archived": false
   },
   {
@@ -86,7 +86,7 @@
     },
     "pre": null,
     "updated": "2026-10-20",
-    "stars": 1066,
+    "stars": 1067,
     "archived": false
   },
   {
@@ -101,7 +101,7 @@
     },
     "pre": null,
     "updated": "2026-10-03",
-    "stars": 224,
+    "stars": 225,
     "archived": false
   },
   {
@@ -114,8 +114,12 @@
       "url": "https://github.com/GronedWaffel/etahen-11.00-13.60/releases/tag/v2.5B-unified.1",
       "date": "2026-10-05"
     },
-    "pre": null,
-    "updated": "2026-10-05",
+    "pre": {
+      "tag": "v2.5B-14x-experimental.1",
+      "url": "https://github.com/GronedWaffel/etahen-11.00-13.60/releases/tag/v2.5B-14x-experimental.1",
+      "date": "2026-12-20"
+    },
+    "updated": "2026-12-20",
     "stars": 111,
     "archived": false
   },
@@ -131,7 +135,7 @@
     },
     "pre": null,
     "updated": "2026-12-05",
-    "stars": 1049,
+    "stars": 1052,
     "archived": false
   },
   {
@@ -146,7 +150,7 @@
     },
     "pre": null,
     "updated": "2026-10-10",
-    "stars": 316,
+    "stars": 317,
     "archived": false
   },
   {
@@ -165,7 +169,7 @@
       "date": "2026-12-10"
     },
     "updated": "2026-12-10",
-    "stars": 2088,
+    "stars": 2091,
     "archived": false
   },
   {
@@ -180,7 +184,7 @@
     },
     "pre": null,
     "updated": "2026-08-21",
-    "stars": 299,
+    "stars": 301,
     "archived": false
   },
   {
@@ -195,7 +199,7 @@
       "date": "2026-12-04"
     },
     "updated": "2026-12-04",
-    "stars": 13154,
+    "stars": 13158,
     "archived": false
   },
   {
@@ -210,7 +214,7 @@
       "date": "2026-11-22"
     },
     "updated": "2026-11-22",
-    "stars": 478,
+    "stars": 480,
     "archived": false
   },
   {
@@ -235,7 +239,7 @@
     },
     "pre": null,
     "updated": "2026-11-15",
-    "stars": 424,
+    "stars": 425,
     "archived": false
   },
   {
@@ -250,7 +254,7 @@
     },
     "pre": null,
     "updated": "2026-12-08",
-    "stars": 323,
+    "stars": 325,
     "archived": false
   },
   {
@@ -280,7 +284,7 @@
     },
     "pre": null,
     "updated": "2026-12-20",
-    "stars": 1822,
+    "stars": 1830,
     "archived": false
   },
   {
@@ -310,7 +314,7 @@
     },
     "pre": null,
     "updated": "2026-12-04",
-    "stars": 1746,
+    "stars": 1747,
     "archived": false
   },
   {
@@ -343,7 +347,7 @@
       "url": "https://github.com/premohq/PlayTendoh/releases/tag/es-de-1",
       "date": "2026-11-12"
     },
-    "updated": "2026-12-19",
+    "updated": "2026-12-20",
     "stars": 572,
     "archived": false
   },
@@ -359,7 +363,7 @@
     },
     "pre": null,
     "updated": "2026-12-20",
-    "stars": 175,
+    "stars": 176,
     "archived": false
   },
   {
@@ -374,7 +378,7 @@
     },
     "pre": null,
     "updated": "2026-12-08",
-    "stars": 537,
+    "stars": 538,
     "archived": false
   },
   {
@@ -383,13 +387,13 @@
     "description": "Native PS5 app store for the homebrew catalog at ProsperoStore.net (title PPSA99000) https://discord.gg/Drx8tsqq3B",
     "category": "Homebrew",
     "stable": {
-      "tag": "v1.000.122",
-      "url": "https://github.com/darkxex/ProsperoStore/releases/tag/v1.000.122",
-      "date": "2026-12-06"
+      "tag": "v1.000.123",
+      "url": "https://github.com/darkxex/ProsperoStore/releases/tag/v1.000.123",
+      "date": "2026-12-20"
     },
     "pre": null,
-    "updated": "2026-12-06",
-    "stars": 643,
+    "updated": "2026-12-20",
+    "stars": 644,
     "archived": false
   },
   {
@@ -434,7 +438,7 @@
     },
     "pre": null,
     "updated": "2026-12-16",
-    "stars": 45,
+    "stars": 44,
     "archived": false
   },
   {
@@ -464,7 +468,7 @@
     },
     "pre": null,
     "updated": "2026-11-30",
-    "stars": 267,
+    "stars": 268,
     "archived": false
   },
   {
@@ -494,7 +498,7 @@
     },
     "pre": null,
     "updated": "2026-12-15",
-    "stars": 42,
+    "stars": 41,
     "archived": false
   },
   {
@@ -509,7 +513,7 @@
     },
     "pre": null,
     "updated": "2026-11-26",
-    "stars": 37,
+    "stars": 38,
     "archived": false
   },
   {
@@ -528,7 +532,7 @@
       "date": "2026-12-08"
     },
     "updated": "2026-12-08",
-    "stars": 1541,
+    "stars": 1542,
     "archived": false
   },
   {
@@ -642,12 +646,12 @@
       "date": "2026-12-06"
     },
     "pre": {
-      "tag": "v0.14.0-beta.6",
-      "url": "https://github.com/leolobato/playden-ps5/releases/tag/v0.14.0-beta.6",
-      "date": "2026-12-19"
+      "tag": "v0.14.0-beta.7",
+      "url": "https://github.com/leolobato/playden-ps5/releases/tag/v0.14.0-beta.7",
+      "date": "2026-12-20"
     },
     "updated": "2026-12-20",
-    "stars": 1163,
+    "stars": 1164,
     "archived": false
   },
   {
@@ -662,7 +666,7 @@
     },
     "pre": null,
     "updated": "2026-12-02",
-    "stars": 243,
+    "stars": 244,
     "archived": false
   },
   {
@@ -701,8 +705,8 @@
     "description": "",
     "category": "Homebrew",
     "stable": {
-      "tag": "v1.72",
-      "url": "https://github.com/B4ckd0orl/Padrino-Store/releases/tag/v1.72",
+      "tag": "v1.73",
+      "url": "https://github.com/B4ckd0orl/Padrino-Store/releases/tag/v1.73",
       "date": "2026-12-20"
     },
     "pre": null,
@@ -767,7 +771,7 @@
     },
     "pre": null,
     "updated": "2026-12-06",
-    "stars": 1392,
+    "stars": 1395,
     "archived": false
   },
   {
@@ -782,7 +786,7 @@
     },
     "pre": null,
     "updated": "2026-12-17",
-    "stars": 1559,
+    "stars": 1577,
     "archived": false
   },
   {
@@ -797,7 +801,7 @@
     },
     "pre": null,
     "updated": "2026-12-20",
-    "stars": 142,
+    "stars": 143,
     "archived": false
   }
 ]
