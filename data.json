@@ -40,7 +40,7 @@
       "date": "2026-12-18"
     },
     "pre": null,
-    "updated": "2026-12-19",
+    "updated": "2026-12-20",
     "stars": 181,
     "archived": false
   },
@@ -165,7 +165,7 @@
       "date": "2026-12-10"
     },
     "updated": "2026-12-10",
-    "stars": 2083,
+    "stars": 2085,
     "archived": false
   },
   {
@@ -195,7 +195,7 @@
       "date": "2026-12-04"
     },
     "updated": "2026-12-04",
-    "stars": 13153,
+    "stars": 13152,
     "archived": false
   },
   {
@@ -353,12 +353,12 @@
     "description": "Use a wireless DualShock 4 in native PS5 games on jailbroken consoles.",
     "category": "Payload",
     "stable": {
-      "tag": "v0.2.0",
-      "url": "https://github.com/ItsBlurf/PoorDS4/releases/tag/v0.2.0",
-      "date": "2026-10-21"
+      "tag": "v0.3.0",
+      "url": "https://github.com/ItsBlurf/PoorDS4/releases/tag/v0.3.0",
+      "date": "2026-12-20"
     },
     "pre": null,
-    "updated": "2026-10-24",
+    "updated": "2026-12-20",
     "stars": 175,
     "archived": false
   },
@@ -642,9 +642,9 @@
       "date": "2026-12-06"
     },
     "pre": {
-      "tag": "v0.14.0-beta.5",
-      "url": "https://github.com/leolobato/playden-ps5/releases/tag/v0.14.0-beta.5",
-      "date": "2026-12-18"
+      "tag": "v0.14.0-beta.6",
+      "url": "https://github.com/leolobato/playden-ps5/releases/tag/v0.14.0-beta.6",
+      "date": "2026-12-19"
     },
     "updated": "2026-12-19",
     "stars": 1164,
@@ -701,12 +701,12 @@
     "description": "",
     "category": "Homebrew",
     "stable": {
-      "tag": "v1.67",
-      "url": "https://github.com/B4ckd0orl/Padrino-Store/releases/tag/v1.67",
-      "date": "2026-12-19"
+      "tag": "v1.68",
+      "url": "https://github.com/B4ckd0orl/Padrino-Store/releases/tag/v1.68",
+      "date": "2026-12-20"
     },
     "pre": null,
-    "updated": "2026-12-19",
+    "updated": "2026-12-20",
     "stars": 484,
     "archived": false
   },
@@ -782,7 +782,7 @@
     },
     "pre": null,
     "updated": "2026-12-17",
-    "stars": 1549,
+    "stars": 1551,
     "archived": false
   },
   {
