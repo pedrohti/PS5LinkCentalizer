@@ -38,7 +38,8 @@ jobs:
       # Rebuilds pedrohti/ps5-payloads-source right away. GITHUB_TOKEN cannot start workflows in
       # another repo, so this needs a fine-grained token with Actions: write on that repo.
       - name: Rebuild payloads source
-        if: steps.commit.outputs.pushed == 'true'
+        # Manual runs always rebuild, even when data.json did not change.
+        if: steps.commit.outputs.pushed == 'true' || github.event_name == 'workflow_dispatch'
         env:
           GH_TOKEN: ${{ secrets.PAYLOADS_DISPATCH_TOKEN }}
         run: |
