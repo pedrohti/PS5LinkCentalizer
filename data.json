@@ -71,7 +71,7 @@
       "date": "2026-11-08"
     },
     "updated": "2026-12-20",
-    "stars": 1771,
+    "stars": 1772,
     "archived": false
   },
   {
@@ -135,7 +135,7 @@
     },
     "pre": null,
     "updated": "2026-12-05",
-    "stars": 1052,
+    "stars": 1053,
     "archived": false
   },
   {
@@ -169,7 +169,7 @@
       "date": "2026-12-10"
     },
     "updated": "2026-12-10",
-    "stars": 2091,
+    "stars": 2092,
     "archived": false
   },
   {
@@ -184,7 +184,7 @@
     },
     "pre": null,
     "updated": "2026-08-21",
-    "stars": 301,
+    "stars": 302,
     "archived": false
   },
   {
@@ -199,7 +199,7 @@
       "date": "2026-12-04"
     },
     "updated": "2026-12-04",
-    "stars": 13158,
+    "stars": 13157,
     "archived": false
   },
   {
@@ -269,7 +269,7 @@
     },
     "pre": null,
     "updated": "2026-11-26",
-    "stars": 542,
+    "stars": 543,
     "archived": false
   },
   {
@@ -278,13 +278,13 @@
     "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
     "category": "PC Tool",
     "stable": {
-      "tag": "v13.1.49",
-      "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.1.49",
-      "date": "2026-12-20"
+      "tag": "v13.1.50",
+      "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.1.50",
+      "date": "2026-12-21"
     },
     "pre": null,
-    "updated": "2026-12-20",
-    "stars": 1830,
+    "updated": "2026-12-21",
+    "stars": 1833,
     "archived": false
   },
   {
@@ -329,7 +329,7 @@
     },
     "pre": null,
     "updated": "2026-12-02",
-    "stars": 98,
+    "stars": 99,
     "archived": false
   },
   {
@@ -347,7 +347,7 @@
       "url": "https://github.com/premohq/PlayTendoh/releases/tag/es-de-1",
       "date": "2026-11-12"
     },
-    "updated": "2026-12-20",
+    "updated": "2026-12-21",
     "stars": 572,
     "archived": false
   },
@@ -423,7 +423,7 @@
     },
     "pre": null,
     "updated": "2026-12-19",
-    "stars": 167,
+    "stars": 169,
     "archived": false
   },
   {
@@ -468,7 +468,7 @@
     },
     "pre": null,
     "updated": "2026-11-30",
-    "stars": 268,
+    "stars": 269,
     "archived": false
   },
   {
@@ -483,7 +483,7 @@
     },
     "pre": null,
     "updated": "2026-12-01",
-    "stars": 1511,
+    "stars": 1512,
     "archived": true
   },
   {
@@ -577,7 +577,7 @@
     },
     "pre": null,
     "updated": "2026-12-20",
-    "stars": 985,
+    "stars": 986,
     "archived": false
   },
   {
@@ -786,7 +786,7 @@
     },
     "pre": null,
     "updated": "2026-12-17",
-    "stars": 1577,
+    "stars": 1578,
     "archived": false
   },
   {
