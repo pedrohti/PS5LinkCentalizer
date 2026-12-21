@@ -21,12 +21,12 @@
     "category": "HEN",
     "stable": null,
     "pre": {
-      "tag": "v1.0.0-beta9",
-      "url": "https://github.com/aydencharles/onionHEN/releases/tag/v1.0.0-beta9",
-      "date": "2026-12-17"
+      "tag": "v1.0.0-beta10",
+      "url": "https://github.com/aydencharles/onionHEN/releases/tag/v1.0.0-beta10",
+      "date": "2026-12-21"
     },
-    "updated": "2026-12-17",
-    "stars": 765,
+    "updated": "2026-12-21",
+    "stars": 767,
     "archived": false
   },
   {
@@ -40,7 +40,7 @@
       "date": "2026-12-18"
     },
     "pre": null,
-    "updated": "2026-12-20",
+    "updated": "2026-12-21",
     "stars": 181,
     "archived": false
   },
@@ -56,7 +56,7 @@
     },
     "pre": null,
     "updated": "2026-10-12",
-    "stars": 754,
+    "stars": 755,
     "archived": false
   },
   {
@@ -71,7 +71,7 @@
       "date": "2026-11-08"
     },
     "updated": "2026-12-20",
-    "stars": 1773,
+    "stars": 1774,
     "archived": false
   },
   {
@@ -86,7 +86,7 @@
     },
     "pre": null,
     "updated": "2026-10-20",
-    "stars": 1068,
+    "stars": 1067,
     "archived": false
   },
   {
@@ -120,7 +120,7 @@
       "date": "2026-12-20"
     },
     "updated": "2026-12-21",
-    "stars": 111,
+    "stars": 112,
     "archived": false
   },
   {
@@ -169,7 +169,7 @@
       "date": "2026-12-10"
     },
     "updated": "2026-12-10",
-    "stars": 2096,
+    "stars": 2100,
     "archived": false
   },
   {
@@ -199,7 +199,7 @@
       "date": "2026-12-04"
     },
     "updated": "2026-12-04",
-    "stars": 13157,
+    "stars": 13156,
     "archived": false
   },
   {
@@ -239,7 +239,7 @@
     },
     "pre": null,
     "updated": "2026-11-15",
-    "stars": 425,
+    "stars": 426,
     "archived": false
   },
   {
@@ -269,7 +269,7 @@
     },
     "pre": null,
     "updated": "2026-11-26",
-    "stars": 543,
+    "stars": 546,
     "archived": false
   },
   {
@@ -278,13 +278,13 @@
     "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
     "category": "PC Tool",
     "stable": {
-      "tag": "v13.1.51",
-      "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.1.51",
+      "tag": "v13.1.52",
+      "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.1.52",
       "date": "2026-12-21"
     },
     "pre": null,
     "updated": "2026-12-21",
-    "stars": 1833,
+    "stars": 1840,
     "archived": false
   },
   {
@@ -314,7 +314,7 @@
     },
     "pre": null,
     "updated": "2026-12-04",
-    "stars": 1747,
+    "stars": 1750,
     "archived": false
   },
   {
@@ -329,7 +329,7 @@
     },
     "pre": null,
     "updated": "2026-12-02",
-    "stars": 99,
+    "stars": 100,
     "archived": false
   },
   {
@@ -378,7 +378,7 @@
     },
     "pre": null,
     "updated": "2026-12-08",
-    "stars": 538,
+    "stars": 540,
     "archived": false
   },
   {
@@ -497,7 +497,7 @@
       "date": "2026-12-15"
     },
     "pre": null,
-    "updated": "2026-12-15",
+    "updated": "2026-12-21",
     "stars": 41,
     "archived": false
   },
@@ -532,7 +532,7 @@
       "date": "2026-12-08"
     },
     "updated": "2026-12-08",
-    "stars": 1544,
+    "stars": 1545,
     "archived": false
   },
   {
@@ -577,7 +577,7 @@
     },
     "pre": null,
     "updated": "2026-12-21",
-    "stars": 986,
+    "stars": 990,
     "archived": false
   },
   {
@@ -710,8 +710,8 @@
       "date": "2026-12-20"
     },
     "pre": null,
-    "updated": "2026-12-20",
-    "stars": 486,
+    "updated": "2026-12-21",
+    "stars": 489,
     "archived": false
   },
   {
@@ -771,7 +771,7 @@
     },
     "pre": null,
     "updated": "2026-12-06",
-    "stars": 1396,
+    "stars": 1401,
     "archived": false
   },
   {
@@ -786,7 +786,7 @@
     },
     "pre": null,
     "updated": "2026-12-17",
-    "stars": 1581,
+    "stars": 1589,
     "archived": false
   },
   {
