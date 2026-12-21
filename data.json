@@ -35,9 +35,9 @@
     "description": "An unofficial Moonlight port (game streaming) for PS5",
     "category": "Homebrew",
     "stable": {
-      "tag": "1.000.350",
-      "url": "https://github.com/BlackBearRevived/ProsperoLight/releases/tag/1.000.350",
-      "date": "2026-12-18"
+      "tag": "1.000.380",
+      "url": "https://github.com/BlackBearRevived/ProsperoLight/releases/tag/1.000.380",
+      "date": "2026-12-21"
     },
     "pre": null,
     "updated": "2026-12-21",
@@ -56,7 +56,7 @@
     },
     "pre": null,
     "updated": "2026-10-12",
-    "stars": 755,
+    "stars": 757,
     "archived": false
   },
   {
@@ -71,7 +71,7 @@
       "date": "2026-11-08"
     },
     "updated": "2026-12-20",
-    "stars": 1774,
+    "stars": 1778,
     "archived": false
   },
   {
@@ -135,7 +135,7 @@
     },
     "pre": null,
     "updated": "2026-12-05",
-    "stars": 1054,
+    "stars": 1055,
     "archived": false
   },
   {
@@ -199,7 +199,7 @@
       "date": "2026-12-04"
     },
     "updated": "2026-12-04",
-    "stars": 13156,
+    "stars": 13160,
     "archived": false
   },
   {
@@ -224,7 +224,7 @@
     "category": "Dev",
     "pre": null,
     "updated": "2026-09-29",
-    "stars": 35,
+    "stars": 36,
     "archived": false
   },
   {
@@ -284,7 +284,7 @@
     },
     "pre": null,
     "updated": "2026-12-21",
-    "stars": 1840,
+    "stars": 1842,
     "archived": false
   },
   {
@@ -314,7 +314,7 @@
     },
     "pre": null,
     "updated": "2026-12-04",
-    "stars": 1750,
+    "stars": 1751,
     "archived": false
   },
   {
@@ -348,7 +348,7 @@
       "date": "2026-11-12"
     },
     "updated": "2026-12-21",
-    "stars": 572,
+    "stars": 573,
     "archived": false
   },
   {
@@ -378,7 +378,7 @@
     },
     "pre": null,
     "updated": "2026-12-08",
-    "stars": 540,
+    "stars": 543,
     "archived": false
   },
   {
@@ -483,7 +483,7 @@
     },
     "pre": null,
     "updated": "2026-12-01",
-    "stars": 1512,
+    "stars": 1513,
     "archived": true
   },
   {
@@ -532,7 +532,7 @@
       "date": "2026-12-08"
     },
     "updated": "2026-12-08",
-    "stars": 1545,
+    "stars": 1546,
     "archived": false
   },
   {
@@ -577,7 +577,7 @@
     },
     "pre": null,
     "updated": "2026-12-21",
-    "stars": 990,
+    "stars": 993,
     "archived": false
   },
   {
@@ -666,7 +666,7 @@
     },
     "pre": null,
     "updated": "2026-12-02",
-    "stars": 244,
+    "stars": 245,
     "archived": false
   },
   {
@@ -681,7 +681,7 @@
     },
     "pre": null,
     "updated": "2026-10-27",
-    "stars": 227,
+    "stars": 226,
     "archived": false
   },
   {
@@ -711,7 +711,7 @@
     },
     "pre": null,
     "updated": "2026-12-21",
-    "stars": 489,
+    "stars": 490,
     "archived": false
   },
   {
@@ -771,7 +771,7 @@
     },
     "pre": null,
     "updated": "2026-12-06",
-    "stars": 1401,
+    "stars": 1402,
     "archived": false
   },
   {
@@ -786,7 +786,7 @@
     },
     "pre": null,
     "updated": "2026-12-17",
-    "stars": 1589,
+    "stars": 1592,
     "archived": false
   },
   {
@@ -801,7 +801,7 @@
     },
     "pre": null,
     "updated": "2026-12-20",
-    "stars": 143,
+    "stars": 144,
     "archived": false
   }
 ]
