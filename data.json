@@ -26,7 +26,7 @@
       "date": "2026-12-21"
     },
     "updated": "2026-12-21",
-    "stars": 769,
+    "stars": 772,
     "archived": false
   },
   {
@@ -56,7 +56,7 @@
     },
     "pre": null,
     "updated": "2026-10-12",
-    "stars": 758,
+    "stars": 759,
     "archived": false
   },
   {
@@ -66,12 +66,12 @@
     "category": "Payload",
     "stable": null,
     "pre": {
-      "tag": "1.7beta12",
-      "url": "https://github.com/drakmor/ShadowMountPlus/releases/tag/1.7beta12",
-      "date": "2026-11-08"
+      "tag": "1.7beta13",
+      "url": "https://github.com/drakmor/ShadowMountPlus/releases/tag/1.7beta13",
+      "date": "2026-12-22"
     },
-    "updated": "2026-12-20",
-    "stars": 1779,
+    "updated": "2026-12-22",
+    "stars": 1803,
     "archived": false
   },
   {
@@ -86,7 +86,7 @@
     },
     "pre": null,
     "updated": "2026-10-20",
-    "stars": 1067,
+    "stars": 1068,
     "archived": false
   },
   {
@@ -101,7 +101,7 @@
     },
     "pre": null,
     "updated": "2026-10-03",
-    "stars": 225,
+    "stars": 226,
     "archived": false
   },
   {
@@ -135,7 +135,7 @@
     },
     "pre": null,
     "updated": "2026-12-05",
-    "stars": 1058,
+    "stars": 1071,
     "archived": false
   },
   {
@@ -150,7 +150,7 @@
     },
     "pre": null,
     "updated": "2026-10-10",
-    "stars": 317,
+    "stars": 318,
     "archived": false
   },
   {
@@ -169,7 +169,7 @@
       "date": "2026-12-10"
     },
     "updated": "2026-12-10",
-    "stars": 2104,
+    "stars": 2107,
     "archived": false
   },
   {
@@ -239,7 +239,7 @@
     },
     "pre": null,
     "updated": "2026-11-15",
-    "stars": 426,
+    "stars": 427,
     "archived": false
   },
   {
@@ -254,7 +254,7 @@
     },
     "pre": null,
     "updated": "2026-12-08",
-    "stars": 324,
+    "stars": 325,
     "archived": false
   },
   {
@@ -269,7 +269,7 @@
     },
     "pre": null,
     "updated": "2026-11-26",
-    "stars": 548,
+    "stars": 549,
     "archived": false
   },
   {
@@ -284,7 +284,7 @@
     },
     "pre": null,
     "updated": "2026-12-22",
-    "stars": 1848,
+    "stars": 1853,
     "archived": false
   },
   {
@@ -314,7 +314,7 @@
     },
     "pre": null,
     "updated": "2026-12-04",
-    "stars": 1751,
+    "stars": 1752,
     "archived": false
   },
   {
@@ -438,7 +438,7 @@
     },
     "pre": null,
     "updated": "2026-12-16",
-    "stars": 44,
+    "stars": 45,
     "archived": false
   },
   {
@@ -492,9 +492,9 @@
     "description": "Port of Swanstation for PS5",
     "category": "Emulator",
     "stable": {
-      "tag": "build31",
-      "url": "https://github.com/Press5elect/PSSwanStation/releases/tag/build31",
-      "date": "2026-12-15"
+      "tag": "build32",
+      "url": "https://github.com/Press5elect/PSSwanStation/releases/tag/build32",
+      "date": "2026-12-22"
     },
     "pre": null,
     "updated": "2026-12-22",
@@ -532,7 +532,7 @@
       "date": "2026-12-08"
     },
     "updated": "2026-12-08",
-    "stars": 1549,
+    "stars": 1550,
     "archived": false
   },
   {
@@ -547,7 +547,7 @@
     },
     "pre": null,
     "updated": "2026-12-20",
-    "stars": 270,
+    "stars": 274,
     "archived": false
   },
   {
@@ -562,7 +562,7 @@
     },
     "pre": null,
     "updated": "2026-11-03",
-    "stars": 351,
+    "stars": 353,
     "archived": false
   },
   {
@@ -577,7 +577,7 @@
     },
     "pre": null,
     "updated": "2026-12-22",
-    "stars": 994,
+    "stars": 996,
     "archived": false
   },
   {
@@ -711,7 +711,7 @@
     },
     "pre": null,
     "updated": "2026-12-21",
-    "stars": 491,
+    "stars": 492,
     "archived": false
   },
   {
@@ -725,8 +725,8 @@
       "date": "2026-12-04"
     },
     "pre": null,
-    "updated": "2026-12-15",
-    "stars": 112,
+    "updated": "2026-12-22",
+    "stars": 111,
     "archived": false
   },
   {
@@ -771,7 +771,7 @@
     },
     "pre": null,
     "updated": "2026-12-06",
-    "stars": 1405,
+    "stars": 1404,
     "archived": false
   },
   {
@@ -786,7 +786,7 @@
     },
     "pre": null,
     "updated": "2026-12-17",
-    "stars": 1607,
+    "stars": 1624,
     "archived": false
   },
   {
@@ -795,8 +795,8 @@
     "description": "PS5 game storage and file manager for jailbroken consoles. See every game on every drive, move them safely between internal storage, M.2 and USB, back them up to your PC, clean up leftovers and remove languages you don't use.",
     "category": "Tool",
     "stable": {
-      "tag": "v2.4.0",
-      "url": "https://github.com/Dang3rZone/Haul/releases/tag/v2.4.0",
+      "tag": "v2.4.2",
+      "url": "https://github.com/Dang3rZone/Haul/releases/tag/v2.4.2",
       "date": "2026-12-22"
     },
     "pre": null,
