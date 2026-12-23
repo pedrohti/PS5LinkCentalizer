@@ -26,7 +26,7 @@
       "date": "2026-12-21"
     },
     "updated": "2026-12-21",
-    "stars": 772,
+    "stars": 775,
     "archived": false
   },
   {
@@ -40,7 +40,7 @@
       "date": "2026-12-21"
     },
     "pre": null,
-    "updated": "2026-12-22",
+    "updated": "2026-12-23",
     "stars": 181,
     "archived": false
   },
@@ -71,7 +71,7 @@
       "date": "2026-12-22"
     },
     "updated": "2026-12-22",
-    "stars": 1811,
+    "stars": 1821,
     "archived": false
   },
   {
@@ -86,7 +86,7 @@
     },
     "pre": null,
     "updated": "2026-10-20",
-    "stars": 1068,
+    "stars": 1069,
     "archived": false
   },
   {
@@ -120,7 +120,7 @@
       "date": "2026-12-20"
     },
     "updated": "2026-12-21",
-    "stars": 112,
+    "stars": 113,
     "archived": false
   },
   {
@@ -135,7 +135,7 @@
     },
     "pre": null,
     "updated": "2026-12-05",
-    "stars": 1077,
+    "stars": 1082,
     "archived": false
   },
   {
@@ -150,7 +150,7 @@
     },
     "pre": null,
     "updated": "2026-10-10",
-    "stars": 318,
+    "stars": 320,
     "archived": false
   },
   {
@@ -169,7 +169,7 @@
       "date": "2026-12-10"
     },
     "updated": "2026-12-10",
-    "stars": 2111,
+    "stars": 2115,
     "archived": false
   },
   {
@@ -278,13 +278,13 @@
     "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
     "category": "PC Tool",
     "stable": {
-      "tag": "v13.1.55",
-      "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.1.55",
-      "date": "2026-12-22"
+      "tag": "v13.1.56",
+      "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.1.56",
+      "date": "2026-12-23"
     },
     "pre": null,
-    "updated": "2026-12-22",
-    "stars": 1854,
+    "updated": "2026-12-23",
+    "stars": 1858,
     "archived": false
   },
   {
@@ -314,7 +314,7 @@
     },
     "pre": null,
     "updated": "2026-12-04",
-    "stars": 1752,
+    "stars": 1751,
     "archived": false
   },
   {
@@ -329,7 +329,7 @@
     },
     "pre": null,
     "updated": "2026-12-02",
-    "stars": 100,
+    "stars": 101,
     "archived": false
   },
   {
@@ -423,7 +423,7 @@
     },
     "pre": null,
     "updated": "2026-12-19",
-    "stars": 169,
+    "stars": 170,
     "archived": false
   },
   {
@@ -462,13 +462,13 @@
     "description": "A native GameCube and Wii emulator for jailbroken PS5, powered by Dolphin. Cover-flow library, box art, memory cards, original music.",
     "category": "Emulator",
     "stable": {
-      "tag": "v5.0",
-      "url": "https://github.com/elripalda/Porpoise-Dolphin-Emulator-for-PS5/releases/tag/v5.0",
-      "date": "2026-11-30"
+      "tag": "v5.1",
+      "url": "https://github.com/elripalda/Porpoise-Dolphin-Emulator-for-PS5/releases/tag/v5.1",
+      "date": "2026-12-23"
     },
     "pre": null,
-    "updated": "2026-11-30",
-    "stars": 269,
+    "updated": "2026-12-23",
+    "stars": 268,
     "archived": false
   },
   {
@@ -483,7 +483,7 @@
     },
     "pre": null,
     "updated": "2026-12-01",
-    "stars": 1514,
+    "stars": 1515,
     "archived": true
   },
   {
@@ -497,7 +497,7 @@
       "date": "2026-12-22"
     },
     "pre": null,
-    "updated": "2026-12-22",
+    "updated": "2026-12-23",
     "stars": 41,
     "archived": false
   },
@@ -532,7 +532,7 @@
       "date": "2026-12-08"
     },
     "updated": "2026-12-08",
-    "stars": 1551,
+    "stars": 1552,
     "archived": false
   },
   {
@@ -547,7 +547,7 @@
     },
     "pre": null,
     "updated": "2026-12-20",
-    "stars": 277,
+    "stars": 279,
     "archived": false
   },
   {
@@ -576,8 +576,8 @@
       "date": "2026-12-15"
     },
     "pre": null,
-    "updated": "2026-12-22",
-    "stars": 997,
+    "updated": "2026-12-23",
+    "stars": 999,
     "archived": false
   },
   {
@@ -650,7 +650,7 @@
       "url": "https://github.com/leolobato/playden-ps5/releases/tag/v0.14.0-beta.8",
       "date": "2026-12-22"
     },
-    "updated": "2026-12-22",
+    "updated": "2026-12-23",
     "stars": 1166,
     "archived": false
   },
@@ -696,7 +696,7 @@
     },
     "pre": null,
     "updated": "2026-11-17",
-    "stars": 2,
+    "stars": 3,
     "archived": false
   },
   {
@@ -711,7 +711,7 @@
     },
     "pre": null,
     "updated": "2026-12-21",
-    "stars": 492,
+    "stars": 493,
     "archived": false
   },
   {
@@ -771,7 +771,7 @@
     },
     "pre": null,
     "updated": "2026-12-06",
-    "stars": 1405,
+    "stars": 1406,
     "archived": false
   },
   {
@@ -786,7 +786,7 @@
     },
     "pre": null,
     "updated": "2026-12-17",
-    "stars": 1634,
+    "stars": 1647,
     "archived": false
   },
   {
@@ -801,7 +801,7 @@
     },
     "pre": null,
     "updated": "2026-12-22",
-    "stars": 145,
+    "stars": 146,
     "archived": false
   }
 ]
