@@ -11,7 +11,7 @@
     },
     "pre": null,
     "updated": "2026-05-25",
-    "stars": 76,
+    "stars": 78,
     "archived": false
   },
   {
@@ -26,7 +26,7 @@
       "date": "2026-12-21"
     },
     "updated": "2026-12-21",
-    "stars": 775,
+    "stars": 776,
     "archived": false
   },
   {
@@ -56,7 +56,7 @@
     },
     "pre": null,
     "updated": "2026-10-12",
-    "stars": 761,
+    "stars": 762,
     "archived": false
   },
   {
@@ -71,7 +71,7 @@
       "date": "2026-12-22"
     },
     "updated": "2026-12-22",
-    "stars": 1821,
+    "stars": 1829,
     "archived": false
   },
   {
@@ -86,7 +86,7 @@
     },
     "pre": null,
     "updated": "2026-10-20",
-    "stars": 1069,
+    "stars": 1070,
     "archived": false
   },
   {
@@ -135,7 +135,7 @@
     },
     "pre": null,
     "updated": "2026-12-05",
-    "stars": 1082,
+    "stars": 1085,
     "archived": false
   },
   {
@@ -169,7 +169,7 @@
       "date": "2026-12-10"
     },
     "updated": "2026-12-10",
-    "stars": 2115,
+    "stars": 2117,
     "archived": false
   },
   {
@@ -199,7 +199,7 @@
       "date": "2026-12-04"
     },
     "updated": "2026-12-04",
-    "stars": 13162,
+    "stars": 13163,
     "archived": false
   },
   {
@@ -239,7 +239,7 @@
     },
     "pre": null,
     "updated": "2026-11-15",
-    "stars": 427,
+    "stars": 429,
     "archived": false
   },
   {
@@ -254,7 +254,7 @@
     },
     "pre": null,
     "updated": "2026-12-08",
-    "stars": 325,
+    "stars": 327,
     "archived": false
   },
   {
@@ -284,7 +284,7 @@
     },
     "pre": null,
     "updated": "2026-12-23",
-    "stars": 1858,
+    "stars": 1864,
     "archived": false
   },
   {
@@ -314,7 +314,7 @@
     },
     "pre": null,
     "updated": "2026-12-04",
-    "stars": 1751,
+    "stars": 1752,
     "archived": false
   },
   {
@@ -393,7 +393,7 @@
     },
     "pre": null,
     "updated": "2026-12-20",
-    "stars": 645,
+    "stars": 648,
     "archived": false
   },
   {
@@ -423,7 +423,7 @@
     },
     "pre": null,
     "updated": "2026-12-19",
-    "stars": 170,
+    "stars": 169,
     "archived": false
   },
   {
@@ -483,7 +483,7 @@
     },
     "pre": null,
     "updated": "2026-12-01",
-    "stars": 1515,
+    "stars": 1516,
     "archived": true
   },
   {
@@ -492,13 +492,13 @@
     "description": "Port of Swanstation for PS5",
     "category": "Emulator",
     "stable": {
-      "tag": "build32",
-      "url": "https://github.com/Press5elect/PSSwanStation/releases/tag/build32",
-      "date": "2026-12-22"
+      "tag": "build33",
+      "url": "https://github.com/Press5elect/PSSwanStation/releases/tag/build33",
+      "date": "2026-12-23"
     },
     "pre": null,
     "updated": "2026-12-23",
-    "stars": 41,
+    "stars": 42,
     "archived": false
   },
   {
@@ -532,7 +532,7 @@
       "date": "2026-12-08"
     },
     "updated": "2026-12-08",
-    "stars": 1552,
+    "stars": 1554,
     "archived": false
   },
   {
@@ -547,7 +547,7 @@
     },
     "pre": null,
     "updated": "2026-12-20",
-    "stars": 279,
+    "stars": 280,
     "archived": false
   },
   {
@@ -577,7 +577,7 @@
     },
     "pre": null,
     "updated": "2026-12-23",
-    "stars": 999,
+    "stars": 1001,
     "archived": false
   },
   {
@@ -651,7 +651,7 @@
       "date": "2026-12-22"
     },
     "updated": "2026-12-23",
-    "stars": 1166,
+    "stars": 1168,
     "archived": false
   },
   {
@@ -666,7 +666,7 @@
     },
     "pre": null,
     "updated": "2026-12-02",
-    "stars": 245,
+    "stars": 244,
     "archived": false
   },
   {
@@ -711,7 +711,7 @@
     },
     "pre": null,
     "updated": "2026-12-21",
-    "stars": 493,
+    "stars": 494,
     "archived": false
   },
   {
@@ -756,7 +756,7 @@
     },
     "pre": null,
     "updated": "2026-10-01",
-    "stars": 4,
+    "stars": 6,
     "archived": false
   },
   {
@@ -771,7 +771,7 @@
     },
     "pre": null,
     "updated": "2026-12-06",
-    "stars": 1406,
+    "stars": 1407,
     "archived": false
   },
   {
@@ -786,7 +786,7 @@
     },
     "pre": null,
     "updated": "2026-12-17",
-    "stars": 1647,
+    "stars": 1657,
     "archived": false
   },
   {
@@ -801,7 +801,7 @@
     },
     "pre": null,
     "updated": "2026-12-22",
-    "stars": 146,
+    "stars": 147,
     "archived": false
   }
 ]
