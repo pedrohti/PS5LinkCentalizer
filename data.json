@@ -26,7 +26,7 @@
       "date": "2026-12-21"
     },
     "updated": "2026-12-21",
-    "stars": 779,
+    "stars": 780,
     "archived": false
   },
   {
@@ -56,7 +56,7 @@
     },
     "pre": null,
     "updated": "2026-12-23",
-    "stars": 763,
+    "stars": 766,
     "archived": false
   },
   {
@@ -66,12 +66,12 @@
     "category": "Payload",
     "stable": null,
     "pre": {
-      "tag": "1.7beta14",
-      "url": "https://github.com/drakmor/ShadowMountPlus/releases/tag/1.7beta14",
+      "tag": "1.7beta14a",
+      "url": "https://github.com/drakmor/ShadowMountPlus/releases/tag/1.7beta14a",
       "date": "2026-12-23"
     },
     "updated": "2026-12-23",
-    "stars": 1840,
+    "stars": 1847,
     "archived": false
   },
   {
@@ -101,7 +101,7 @@
     },
     "pre": null,
     "updated": "2026-10-03",
-    "stars": 227,
+    "stars": 228,
     "archived": false
   },
   {
@@ -120,7 +120,7 @@
       "date": "2026-12-20"
     },
     "updated": "2026-12-21",
-    "stars": 113,
+    "stars": 114,
     "archived": false
   },
   {
@@ -135,7 +135,7 @@
     },
     "pre": null,
     "updated": "2026-12-05",
-    "stars": 1089,
+    "stars": 1093,
     "archived": false
   },
   {
@@ -184,7 +184,7 @@
     },
     "pre": null,
     "updated": "2026-08-21",
-    "stars": 302,
+    "stars": 301,
     "archived": false
   },
   {
@@ -239,7 +239,7 @@
     },
     "pre": null,
     "updated": "2026-11-15",
-    "stars": 430,
+    "stars": 431,
     "archived": false
   },
   {
@@ -284,7 +284,7 @@
     },
     "pre": null,
     "updated": "2026-12-23",
-    "stars": 1872,
+    "stars": 1876,
     "archived": false
   },
   {
@@ -313,8 +313,8 @@
       "date": "2026-11-29"
     },
     "pre": null,
-    "updated": "2026-12-04",
-    "stars": 1753,
+    "updated": "2026-12-23",
+    "stars": 1754,
     "archived": false
   },
   {
@@ -378,7 +378,7 @@
     },
     "pre": null,
     "updated": "2026-12-08",
-    "stars": 545,
+    "stars": 546,
     "archived": false
   },
   {
@@ -393,7 +393,7 @@
     },
     "pre": null,
     "updated": "2026-12-20",
-    "stars": 651,
+    "stars": 652,
     "archived": false
   },
   {
@@ -577,7 +577,7 @@
     },
     "pre": null,
     "updated": "2026-12-23",
-    "stars": 1002,
+    "stars": 1003,
     "archived": false
   },
   {
@@ -602,7 +602,7 @@
     },
     "pre": null,
     "updated": "2026-10-15",
-    "stars": 60,
+    "stars": 61,
     "archived": false
   },
   {
@@ -631,7 +631,7 @@
       "date": "2026-12-05"
     },
     "pre": null,
-    "updated": "2026-12-05",
+    "updated": "2026-12-23",
     "stars": 10,
     "archived": false
   },
@@ -771,7 +771,7 @@
     },
     "pre": null,
     "updated": "2026-12-06",
-    "stars": 1407,
+    "stars": 1408,
     "archived": false
   },
   {
@@ -786,7 +786,7 @@
     },
     "pre": null,
     "updated": "2026-12-23",
-    "stars": 1667,
+    "stars": 1673,
     "archived": false
   },
   {
