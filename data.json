@@ -11,7 +11,7 @@
     },
     "pre": null,
     "updated": "2026-05-25",
-    "stars": 78,
+    "stars": 80,
     "archived": false
   },
   {
@@ -50,13 +50,13 @@
     "description": "Playstation 4/5 DNS proxy server",
     "category": "Network",
     "stable": {
-      "tag": "0.4",
-      "url": "https://github.com/drakmor/nanoDNS/releases/tag/0.4",
-      "date": "2026-08-04"
+      "tag": "0.4a",
+      "url": "https://github.com/drakmor/nanoDNS/releases/tag/0.4a",
+      "date": "2026-12-24"
     },
     "pre": null,
-    "updated": "2026-12-23",
-    "stars": 770,
+    "updated": "2026-12-24",
+    "stars": 772,
     "archived": false
   },
   {
@@ -71,7 +71,7 @@
       "date": "2026-12-23"
     },
     "updated": "2026-12-23",
-    "stars": 1856,
+    "stars": 1863,
     "archived": false
   },
   {
@@ -86,7 +86,7 @@
     },
     "pre": null,
     "updated": "2026-10-20",
-    "stars": 1072,
+    "stars": 1073,
     "archived": false
   },
   {
@@ -135,7 +135,7 @@
     },
     "pre": null,
     "updated": "2026-12-05",
-    "stars": 1098,
+    "stars": 1101,
     "archived": false
   },
   {
@@ -169,7 +169,7 @@
       "date": "2026-12-10"
     },
     "updated": "2026-12-10",
-    "stars": 2124,
+    "stars": 2128,
     "archived": false
   },
   {
@@ -199,7 +199,7 @@
       "date": "2026-12-04"
     },
     "updated": "2026-12-04",
-    "stars": 13165,
+    "stars": 13166,
     "archived": false
   },
   {
@@ -214,7 +214,7 @@
       "date": "2026-11-22"
     },
     "updated": "2026-11-22",
-    "stars": 481,
+    "stars": 482,
     "archived": false
   },
   {
@@ -239,7 +239,7 @@
     },
     "pre": null,
     "updated": "2026-11-15",
-    "stars": 434,
+    "stars": 435,
     "archived": false
   },
   {
@@ -263,13 +263,13 @@
     "description": "Direct package downloading from your PS5",
     "category": "Homebrew",
     "stable": {
-      "tag": "native-v2.0.5",
-      "url": "https://github.com/pegasus-ps5/pegasus-dl/releases/tag/native-v2.0.5",
-      "date": "2026-10-26"
+      "tag": "native-v2.0.8",
+      "url": "https://github.com/pegasus-ps5/pegasus-dl/releases/tag/native-v2.0.8",
+      "date": "2026-12-24"
     },
     "pre": null,
-    "updated": "2026-11-26",
-    "stars": 548,
+    "updated": "2026-12-24",
+    "stars": 550,
     "archived": false
   },
   {
@@ -278,13 +278,13 @@
     "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
     "category": "PC Tool",
     "stable": {
-      "tag": "v14.0.1",
-      "url": "https://github.com/phantomptr/ps5upload/releases/tag/v14.0.1",
+      "tag": "v14.0.2",
+      "url": "https://github.com/phantomptr/ps5upload/releases/tag/v14.0.2",
       "date": "2026-12-24"
     },
     "pre": null,
     "updated": "2026-12-24",
-    "stars": 1898,
+    "stars": 1903,
     "archived": false
   },
   {
@@ -314,7 +314,7 @@
     },
     "pre": null,
     "updated": "2026-12-23",
-    "stars": 1758,
+    "stars": 1760,
     "archived": false
   },
   {
@@ -329,7 +329,7 @@
     },
     "pre": null,
     "updated": "2026-12-02",
-    "stars": 101,
+    "stars": 102,
     "archived": false
   },
   {
@@ -348,7 +348,7 @@
       "date": "2026-11-12"
     },
     "updated": "2026-12-22",
-    "stars": 577,
+    "stars": 578,
     "archived": false
   },
   {
@@ -393,7 +393,7 @@
     },
     "pre": null,
     "updated": "2026-12-24",
-    "stars": 654,
+    "stars": 657,
     "archived": false
   },
   {
@@ -468,7 +468,7 @@
     },
     "pre": null,
     "updated": "2026-12-23",
-    "stars": 270,
+    "stars": 271,
     "archived": false
   },
   {
@@ -562,7 +562,7 @@
     },
     "pre": null,
     "updated": "2026-11-03",
-    "stars": 353,
+    "stars": 354,
     "archived": false
   },
   {
@@ -577,7 +577,7 @@
     },
     "pre": null,
     "updated": "2026-12-24",
-    "stars": 1011,
+    "stars": 1012,
     "archived": false
   },
   {
@@ -651,7 +651,7 @@
       "date": "2026-12-22"
     },
     "updated": "2026-12-24",
-    "stars": 1174,
+    "stars": 1176,
     "archived": false
   },
   {
@@ -666,7 +666,7 @@
     },
     "pre": null,
     "updated": "2026-12-02",
-    "stars": 244,
+    "stars": 245,
     "archived": false
   },
   {
@@ -711,7 +711,7 @@
     },
     "pre": null,
     "updated": "2026-12-21",
-    "stars": 496,
+    "stars": 498,
     "archived": false
   },
   {
@@ -771,7 +771,7 @@
     },
     "pre": null,
     "updated": "2026-12-06",
-    "stars": 1411,
+    "stars": 1413,
     "archived": false
   },
   {
@@ -785,8 +785,8 @@
       "date": "2026-12-16"
     },
     "pre": null,
-    "updated": "2026-12-23",
-    "stars": 1689,
+    "updated": "2026-12-24",
+    "stars": 1701,
     "archived": false
   },
   {
