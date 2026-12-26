@@ -56,7 +56,7 @@
     },
     "pre": null,
     "updated": "2026-12-24",
-    "stars": 845,
+    "stars": 851,
     "archived": false
   },
   {
@@ -71,7 +71,7 @@
       "date": "2026-12-23"
     },
     "updated": "2026-12-23",
-    "stars": 1941,
+    "stars": 1951,
     "archived": false
   },
   {
@@ -86,7 +86,7 @@
     },
     "pre": null,
     "updated": "2026-10-20",
-    "stars": 1080,
+    "stars": 1081,
     "archived": false
   },
   {
@@ -101,7 +101,7 @@
     },
     "pre": null,
     "updated": "2026-10-03",
-    "stars": 237,
+    "stars": 238,
     "archived": false
   },
   {
@@ -135,7 +135,7 @@
     },
     "pre": null,
     "updated": "2026-12-05",
-    "stars": 1124,
+    "stars": 1128,
     "archived": false
   },
   {
@@ -150,7 +150,7 @@
     },
     "pre": null,
     "updated": "2026-10-10",
-    "stars": 324,
+    "stars": 325,
     "archived": false
   },
   {
@@ -169,7 +169,7 @@
       "date": "2026-12-10"
     },
     "updated": "2026-12-10",
-    "stars": 2160,
+    "stars": 2161,
     "archived": false
   },
   {
@@ -199,7 +199,7 @@
       "date": "2026-12-04"
     },
     "updated": "2026-12-04",
-    "stars": 13173,
+    "stars": 13177,
     "archived": false
   },
   {
@@ -239,7 +239,7 @@
     },
     "pre": null,
     "updated": "2026-11-15",
-    "stars": 442,
+    "stars": 444,
     "archived": false
   },
   {
@@ -269,7 +269,7 @@
     },
     "pre": null,
     "updated": "2026-12-26",
-    "stars": 583,
+    "stars": 589,
     "archived": false
   },
   {
@@ -284,7 +284,7 @@
     },
     "pre": null,
     "updated": "2026-12-26",
-    "stars": 2018,
+    "stars": 2029,
     "archived": false
   },
   {
@@ -314,7 +314,7 @@
     },
     "pre": null,
     "updated": "2026-12-25",
-    "stars": 1782,
+    "stars": 1786,
     "archived": false
   },
   {
@@ -348,7 +348,7 @@
       "date": "2026-11-12"
     },
     "updated": "2026-12-22",
-    "stars": 584,
+    "stars": 588,
     "archived": false
   },
   {
@@ -362,12 +362,12 @@
       "date": "2026-12-20"
     },
     "pre": {
-      "tag": "v0.3.1-beta.4",
-      "url": "https://github.com/ItsBlurf/PoorDS4/releases/tag/v0.3.1-beta.4",
+      "tag": "v0.3.1-beta.6",
+      "url": "https://github.com/ItsBlurf/PoorDS4/releases/tag/v0.3.1-beta.6",
       "date": "2026-12-26"
     },
     "updated": "2026-12-26",
-    "stars": 178,
+    "stars": 181,
     "archived": false
   },
   {
@@ -382,7 +382,7 @@
     },
     "pre": null,
     "updated": "2026-12-08",
-    "stars": 561,
+    "stars": 563,
     "archived": false
   },
   {
@@ -396,8 +396,8 @@
       "date": "2026-12-24"
     },
     "pre": null,
-    "updated": "2026-12-25",
-    "stars": 685,
+    "updated": "2026-12-26",
+    "stars": 697,
     "archived": false
   },
   {
@@ -427,7 +427,7 @@
     },
     "pre": null,
     "updated": "2026-12-19",
-    "stars": 173,
+    "stars": 174,
     "archived": false
   },
   {
@@ -487,7 +487,7 @@
     },
     "pre": null,
     "updated": "2026-12-01",
-    "stars": 1529,
+    "stars": 1530,
     "archived": true
   },
   {
@@ -581,7 +581,7 @@
     },
     "pre": null,
     "updated": "2026-12-26",
-    "stars": 1080,
+    "stars": 1092,
     "archived": false
   },
   {
@@ -621,7 +621,7 @@
     },
     "pre": null,
     "updated": "2026-10-08",
-    "stars": 3,
+    "stars": 4,
     "archived": false
   },
   {
@@ -655,7 +655,7 @@
       "date": "2026-12-25"
     },
     "updated": "2026-12-26",
-    "stars": 1199,
+    "stars": 1201,
     "archived": false
   },
   {
@@ -670,7 +670,7 @@
     },
     "pre": null,
     "updated": "2026-12-02",
-    "stars": 249,
+    "stars": 250,
     "archived": false
   },
   {
@@ -685,7 +685,7 @@
     },
     "pre": null,
     "updated": "2026-10-27",
-    "stars": 226,
+    "stars": 227,
     "archived": false
   },
   {
@@ -715,7 +715,7 @@
     },
     "pre": null,
     "updated": "2026-12-21",
-    "stars": 514,
+    "stars": 517,
     "archived": false
   },
   {
@@ -759,8 +759,8 @@
       "date": "2026-08-29"
     },
     "pre": null,
-    "updated": "2026-10-01",
-    "stars": 6,
+    "updated": "2026-12-26",
+    "stars": 7,
     "archived": false
   },
   {
@@ -784,13 +784,13 @@
     "description": "",
     "category": "Payload",
     "stable": {
-      "tag": "v1.05",
-      "url": "https://github.com/EchoStretch/kstuff-ng/releases/tag/v1.05",
-      "date": "2026-12-16"
+      "tag": "v1.06",
+      "url": "https://github.com/EchoStretch/kstuff-ng/releases/tag/v1.06",
+      "date": "2026-12-26"
     },
     "pre": null,
-    "updated": "2026-12-24",
-    "stars": 1813,
+    "updated": "2026-12-26",
+    "stars": 1822,
     "archived": false
   },
   {
@@ -799,12 +799,12 @@
     "description": "PS5 game storage and file manager for jailbroken consoles. See every game on every drive, move them safely between internal storage, M.2 and USB, back them up to your PC, clean up leftovers and remove languages you don't use. brewology forum: dang3rzone",
     "category": "Tool",
     "stable": {
-      "tag": "v2.4.2",
-      "url": "https://github.com/Dang3rZone/Haul/releases/tag/v2.4.2",
-      "date": "2026-12-22"
+      "tag": "v2.4.3",
+      "url": "https://github.com/Dang3rZone/Haul/releases/tag/v2.4.3",
+      "date": "2026-12-26"
     },
     "pre": null,
-    "updated": "2026-12-22",
+    "updated": "2026-12-26",
     "stars": 150,
     "archived": false
   }
