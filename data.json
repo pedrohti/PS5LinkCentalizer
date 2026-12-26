@@ -11,7 +11,7 @@
     },
     "pre": null,
     "updated": "2026-05-25",
-    "stars": 80,
+    "stars": 81,
     "archived": false
   },
   {
@@ -40,8 +40,8 @@
       "date": "2026-12-25"
     },
     "pre": null,
-    "updated": "2026-12-25",
-    "stars": 185,
+    "updated": "2026-12-26",
+    "stars": 187,
     "archived": false
   },
   {
@@ -56,7 +56,7 @@
     },
     "pre": null,
     "updated": "2026-12-24",
-    "stars": 819,
+    "stars": 831,
     "archived": false
   },
   {
@@ -71,7 +71,7 @@
       "date": "2026-12-23"
     },
     "updated": "2026-12-23",
-    "stars": 1911,
+    "stars": 1922,
     "archived": false
   },
   {
@@ -86,7 +86,7 @@
     },
     "pre": null,
     "updated": "2026-10-20",
-    "stars": 1076,
+    "stars": 1079,
     "archived": false
   },
   {
@@ -101,7 +101,7 @@
     },
     "pre": null,
     "updated": "2026-10-03",
-    "stars": 233,
+    "stars": 235,
     "archived": false
   },
   {
@@ -135,7 +135,7 @@
     },
     "pre": null,
     "updated": "2026-12-05",
-    "stars": 1115,
+    "stars": 1119,
     "archived": false
   },
   {
@@ -169,7 +169,7 @@
       "date": "2026-12-10"
     },
     "updated": "2026-12-10",
-    "stars": 2150,
+    "stars": 2152,
     "archived": false
   },
   {
@@ -184,7 +184,7 @@
     },
     "pre": null,
     "updated": "2026-08-21",
-    "stars": 301,
+    "stars": 302,
     "archived": false
   },
   {
@@ -199,7 +199,7 @@
       "date": "2026-12-04"
     },
     "updated": "2026-12-04",
-    "stars": 13171,
+    "stars": 13173,
     "archived": false
   },
   {
@@ -239,7 +239,7 @@
     },
     "pre": null,
     "updated": "2026-11-15",
-    "stars": 441,
+    "stars": 442,
     "archived": false
   },
   {
@@ -263,13 +263,13 @@
     "description": "Direct package downloading from your PS5",
     "category": "Homebrew",
     "stable": {
-      "tag": "native-v2.0.8",
-      "url": "https://github.com/pegasus-ps5/pegasus-dl/releases/tag/native-v2.0.8",
-      "date": "2026-12-24"
+      "tag": "native-v2.0.9",
+      "url": "https://github.com/pegasus-ps5/pegasus-dl/releases/tag/native-v2.0.9",
+      "date": "2026-12-26"
     },
     "pre": null,
-    "updated": "2026-12-25",
-    "stars": 573,
+    "updated": "2026-12-26",
+    "stars": 575,
     "archived": false
   },
   {
@@ -278,13 +278,13 @@
     "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
     "category": "PC Tool",
     "stable": {
-      "tag": "v14.0.5",
-      "url": "https://github.com/phantomptr/ps5upload/releases/tag/v14.0.5",
-      "date": "2026-12-25"
+      "tag": "v14.0.7",
+      "url": "https://github.com/phantomptr/ps5upload/releases/tag/v14.0.7",
+      "date": "2026-12-26"
     },
     "pre": null,
     "updated": "2026-12-26",
-    "stars": 1963,
+    "stars": 1986,
     "archived": false
   },
   {
@@ -314,7 +314,7 @@
     },
     "pre": null,
     "updated": "2026-12-25",
-    "stars": 1768,
+    "stars": 1772,
     "archived": false
   },
   {
@@ -362,8 +362,8 @@
       "date": "2026-12-20"
     },
     "pre": {
-      "tag": "v0.3.1-beta.1",
-      "url": "https://github.com/ItsBlurf/PoorDS4/releases/tag/v0.3.1-beta.1",
+      "tag": "v0.3.1-beta.2",
+      "url": "https://github.com/ItsBlurf/PoorDS4/releases/tag/v0.3.1-beta.2",
       "date": "2026-12-26"
     },
     "updated": "2026-12-26",
@@ -382,7 +382,7 @@
     },
     "pre": null,
     "updated": "2026-12-08",
-    "stars": 554,
+    "stars": 557,
     "archived": false
   },
   {
@@ -397,7 +397,7 @@
     },
     "pre": null,
     "updated": "2026-12-25",
-    "stars": 668,
+    "stars": 672,
     "archived": false
   },
   {
@@ -427,7 +427,7 @@
     },
     "pre": null,
     "updated": "2026-12-19",
-    "stars": 174,
+    "stars": 173,
     "archived": false
   },
   {
@@ -487,7 +487,7 @@
     },
     "pre": null,
     "updated": "2026-12-01",
-    "stars": 1527,
+    "stars": 1528,
     "archived": true
   },
   {
@@ -502,7 +502,7 @@
     },
     "pre": null,
     "updated": "2026-12-23",
-    "stars": 42,
+    "stars": 43,
     "archived": false
   },
   {
@@ -536,7 +536,7 @@
       "date": "2026-12-08"
     },
     "updated": "2026-12-08",
-    "stars": 1555,
+    "stars": 1556,
     "archived": false
   },
   {
@@ -551,7 +551,7 @@
     },
     "pre": null,
     "updated": "2026-12-20",
-    "stars": 289,
+    "stars": 292,
     "archived": false
   },
   {
@@ -566,7 +566,7 @@
     },
     "pre": null,
     "updated": "2026-11-03",
-    "stars": 359,
+    "stars": 361,
     "archived": false
   },
   {
@@ -580,8 +580,8 @@
       "date": "2026-12-25"
     },
     "pre": null,
-    "updated": "2026-12-25",
-    "stars": 1057,
+    "updated": "2026-12-26",
+    "stars": 1064,
     "archived": false
   },
   {
@@ -654,8 +654,8 @@
       "url": "https://github.com/leolobato/playden-ps5/releases/tag/v0.14.0-beta.9",
       "date": "2026-12-25"
     },
-    "updated": "2026-12-25",
-    "stars": 1190,
+    "updated": "2026-12-26",
+    "stars": 1193,
     "archived": false
   },
   {
@@ -715,7 +715,7 @@
     },
     "pre": null,
     "updated": "2026-12-21",
-    "stars": 505,
+    "stars": 506,
     "archived": false
   },
   {
@@ -745,7 +745,7 @@
       "date": "2026-11-18"
     },
     "updated": "2026-11-18",
-    "stars": 61,
+    "stars": 62,
     "archived": false
   },
   {
@@ -775,7 +775,7 @@
     },
     "pre": null,
     "updated": "2026-12-06",
-    "stars": 1426,
+    "stars": 1430,
     "archived": false
   },
   {
@@ -790,7 +790,7 @@
     },
     "pre": null,
     "updated": "2026-12-24",
-    "stars": 1785,
+    "stars": 1795,
     "archived": false
   },
   {
@@ -805,7 +805,7 @@
     },
     "pre": null,
     "updated": "2026-12-22",
-    "stars": 149,
+    "stars": 150,
     "archived": false
   }
 ]
