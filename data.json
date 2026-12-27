@@ -26,7 +26,7 @@
       "date": "2026-12-21"
     },
     "updated": "2026-12-21",
-    "stars": 790,
+    "stars": 792,
     "archived": false
   },
   {
@@ -41,7 +41,7 @@
     },
     "pre": null,
     "updated": "2026-12-26",
-    "stars": 188,
+    "stars": 189,
     "archived": false
   },
   {
@@ -56,7 +56,7 @@
     },
     "pre": null,
     "updated": "2026-12-24",
-    "stars": 860,
+    "stars": 870,
     "archived": false
   },
   {
@@ -71,7 +71,7 @@
       "date": "2026-12-23"
     },
     "updated": "2026-12-23",
-    "stars": 1962,
+    "stars": 1970,
     "archived": false
   },
   {
@@ -101,7 +101,7 @@
     },
     "pre": null,
     "updated": "2026-10-03",
-    "stars": 239,
+    "stars": 241,
     "archived": false
   },
   {
@@ -135,7 +135,7 @@
     },
     "pre": null,
     "updated": "2026-12-05",
-    "stars": 1131,
+    "stars": 1136,
     "archived": false
   },
   {
@@ -150,7 +150,7 @@
     },
     "pre": null,
     "updated": "2026-10-10",
-    "stars": 324,
+    "stars": 325,
     "archived": false
   },
   {
@@ -169,7 +169,7 @@
       "date": "2026-12-10"
     },
     "updated": "2026-12-10",
-    "stars": 2163,
+    "stars": 2167,
     "archived": false
   },
   {
@@ -199,7 +199,7 @@
       "date": "2026-12-04"
     },
     "updated": "2026-12-04",
-    "stars": 13178,
+    "stars": 13182,
     "archived": false
   },
   {
@@ -214,7 +214,7 @@
       "date": "2026-11-22"
     },
     "updated": "2026-11-22",
-    "stars": 488,
+    "stars": 490,
     "archived": false
   },
   {
@@ -239,7 +239,7 @@
     },
     "pre": null,
     "updated": "2026-12-27",
-    "stars": 446,
+    "stars": 457,
     "archived": false
   },
   {
@@ -254,7 +254,7 @@
     },
     "pre": null,
     "updated": "2026-12-08",
-    "stars": 330,
+    "stars": 331,
     "archived": false
   },
   {
@@ -269,7 +269,7 @@
     },
     "pre": null,
     "updated": "2026-12-26",
-    "stars": 591,
+    "stars": 592,
     "archived": false
   },
   {
@@ -283,8 +283,8 @@
       "date": "2026-12-26"
     },
     "pre": null,
-    "updated": "2026-12-26",
-    "stars": 2050,
+    "updated": "2026-12-27",
+    "stars": 2070,
     "archived": false
   },
   {
@@ -314,7 +314,7 @@
     },
     "pre": null,
     "updated": "2026-12-25",
-    "stars": 1787,
+    "stars": 1790,
     "archived": false
   },
   {
@@ -348,7 +348,7 @@
       "date": "2026-11-12"
     },
     "updated": "2026-12-22",
-    "stars": 588,
+    "stars": 587,
     "archived": false
   },
   {
@@ -367,7 +367,7 @@
       "date": "2026-12-26"
     },
     "updated": "2026-12-26",
-    "stars": 182,
+    "stars": 183,
     "archived": false
   },
   {
@@ -382,7 +382,7 @@
     },
     "pre": null,
     "updated": "2026-12-08",
-    "stars": 563,
+    "stars": 564,
     "archived": false
   },
   {
@@ -397,7 +397,7 @@
     },
     "pre": null,
     "updated": "2026-12-26",
-    "stars": 709,
+    "stars": 725,
     "archived": false
   },
   {
@@ -487,7 +487,7 @@
     },
     "pre": null,
     "updated": "2026-12-01",
-    "stars": 1530,
+    "stars": 1531,
     "archived": true
   },
   {
@@ -536,7 +536,7 @@
       "date": "2026-12-08"
     },
     "updated": "2026-12-08",
-    "stars": 1557,
+    "stars": 1558,
     "archived": false
   },
   {
@@ -551,7 +551,7 @@
     },
     "pre": null,
     "updated": "2026-12-20",
-    "stars": 292,
+    "stars": 294,
     "archived": false
   },
   {
@@ -560,13 +560,13 @@
     "description": "A web-based Cheats & Patches for PS5!",
     "category": "Cheats",
     "stable": {
-      "tag": "v0.18.1",
-      "url": "https://github.com/notmaj0r/CheatRunner/releases/tag/v0.18.1",
-      "date": "2026-11-03"
+      "tag": "v0.18.2",
+      "url": "https://github.com/notmaj0r/CheatRunner/releases/tag/v0.18.2",
+      "date": "2026-12-27"
     },
     "pre": null,
-    "updated": "2026-11-03",
-    "stars": 363,
+    "updated": "2026-12-27",
+    "stars": 367,
     "archived": false
   },
   {
@@ -581,7 +581,7 @@
     },
     "pre": null,
     "updated": "2026-12-27",
-    "stars": 1106,
+    "stars": 1112,
     "archived": false
   },
   {
@@ -650,8 +650,8 @@
       "date": "2026-12-26"
     },
     "pre": null,
-    "updated": "2026-12-26",
-    "stars": 1203,
+    "updated": "2026-12-27",
+    "stars": 1211,
     "archived": false
   },
   {
@@ -705,8 +705,8 @@
     "description": "",
     "category": "Homebrew",
     "stable": {
-      "tag": "v1.79",
-      "url": "https://github.com/B4ckd0orl/Padrino-Store/releases/tag/v1.79",
+      "tag": "v1.83",
+      "url": "https://github.com/B4ckd0orl/Padrino-Store/releases/tag/v1.83",
       "date": "2026-12-27"
     },
     "pre": null,
@@ -726,7 +726,7 @@
     },
     "pre": null,
     "updated": "2026-12-24",
-    "stars": 114,
+    "stars": 115,
     "archived": false
   },
   {
@@ -771,7 +771,7 @@
     },
     "pre": null,
     "updated": "2026-12-06",
-    "stars": 1437,
+    "stars": 1438,
     "archived": false
   },
   {
@@ -786,7 +786,7 @@
     },
     "pre": null,
     "updated": "2026-12-27",
-    "stars": 1895,
+    "stars": 1953,
     "archived": false
   },
   {
@@ -802,6 +802,21 @@
     "pre": null,
     "updated": "2026-12-26",
     "stars": 150,
+    "archived": false
+  },
+  {
+    "name": "ProsperoEden",
+    "url": "https://github.com/Swordpdf/ProsperoEden",
+    "description": "Experimental Eden port for PS5",
+    "category": "Emulator",
+    "stable": null,
+    "pre": {
+      "tag": "v1.005.000",
+      "url": "https://github.com/Swordpdf/ProsperoEden/releases/tag/v1.005.000",
+      "date": "2026-10-18"
+    },
+    "updated": "2026-10-18",
+    "stars": 2,
     "archived": false
   }
 ]
