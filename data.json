@@ -40,7 +40,7 @@
       "date": "2026-12-25"
     },
     "pre": null,
-    "updated": "2026-12-26",
+    "updated": "2026-12-27",
     "stars": 190,
     "archived": false
   },
@@ -56,7 +56,7 @@
     },
     "pre": null,
     "updated": "2026-12-24",
-    "stars": 882,
+    "stars": 885,
     "archived": false
   },
   {
@@ -71,7 +71,7 @@
       "date": "2026-12-23"
     },
     "updated": "2026-12-23",
-    "stars": 1981,
+    "stars": 1989,
     "archived": false
   },
   {
@@ -86,7 +86,7 @@
     },
     "pre": null,
     "updated": "2026-10-20",
-    "stars": 1081,
+    "stars": 1080,
     "archived": false
   },
   {
@@ -135,7 +135,7 @@
     },
     "pre": null,
     "updated": "2026-12-05",
-    "stars": 1141,
+    "stars": 1144,
     "archived": false
   },
   {
@@ -169,7 +169,7 @@
       "date": "2026-12-10"
     },
     "updated": "2026-12-10",
-    "stars": 2169,
+    "stars": 2172,
     "archived": false
   },
   {
@@ -199,7 +199,7 @@
       "date": "2026-12-04"
     },
     "updated": "2026-12-04",
-    "stars": 13181,
+    "stars": 13182,
     "archived": false
   },
   {
@@ -239,7 +239,7 @@
     },
     "pre": null,
     "updated": "2026-12-27",
-    "stars": 460,
+    "stars": 467,
     "archived": false
   },
   {
@@ -269,7 +269,7 @@
     },
     "pre": null,
     "updated": "2026-12-27",
-    "stars": 594,
+    "stars": 596,
     "archived": false
   },
   {
@@ -278,13 +278,13 @@
     "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
     "category": "PC Tool",
     "stable": {
-      "tag": "v14.0.11",
-      "url": "https://github.com/phantomptr/ps5upload/releases/tag/v14.0.11",
+      "tag": "v14.0.12",
+      "url": "https://github.com/phantomptr/ps5upload/releases/tag/v14.0.12",
       "date": "2026-12-27"
     },
     "pre": null,
     "updated": "2026-12-27",
-    "stars": 2085,
+    "stars": 2097,
     "archived": false
   },
   {
@@ -348,7 +348,7 @@
       "date": "2026-11-12"
     },
     "updated": "2026-12-22",
-    "stars": 588,
+    "stars": 589,
     "archived": false
   },
   {
@@ -362,11 +362,11 @@
       "date": "2026-12-20"
     },
     "pre": {
-      "tag": "v0.3.1-beta.6",
-      "url": "https://github.com/ItsBlurf/PoorDS4/releases/tag/v0.3.1-beta.6",
-      "date": "2026-12-26"
+      "tag": "v0.3.1-beta.7",
+      "url": "https://github.com/ItsBlurf/PoorDS4/releases/tag/v0.3.1-beta.7",
+      "date": "2026-12-27"
     },
-    "updated": "2026-12-26",
+    "updated": "2026-12-27",
     "stars": 184,
     "archived": false
   },
@@ -382,7 +382,7 @@
     },
     "pre": null,
     "updated": "2026-12-08",
-    "stars": 566,
+    "stars": 567,
     "archived": false
   },
   {
@@ -397,7 +397,7 @@
     },
     "pre": null,
     "updated": "2026-12-26",
-    "stars": 733,
+    "stars": 741,
     "archived": false
   },
   {
@@ -427,7 +427,7 @@
     },
     "pre": null,
     "updated": "2026-12-19",
-    "stars": 174,
+    "stars": 175,
     "archived": false
   },
   {
@@ -457,7 +457,7 @@
     },
     "pre": null,
     "updated": "2026-10-11",
-    "stars": 75,
+    "stars": 76,
     "archived": false
   },
   {
@@ -466,12 +466,12 @@
     "description": "A native GameCube and Wii emulator for jailbroken PS5, powered by Dolphin. Cover-flow library, box art, memory cards, original music.",
     "category": "Emulator",
     "stable": {
-      "tag": "v5.1",
-      "url": "https://github.com/elripalda/Porpoise/releases/tag/v5.1",
-      "date": "2026-12-23"
+      "tag": "v5.5",
+      "url": "https://github.com/elripalda/Porpoise/releases/tag/v5.5",
+      "date": "2026-12-27"
     },
     "pre": null,
-    "updated": "2026-12-25",
+    "updated": "2026-12-27",
     "stars": 273,
     "archived": false
   },
@@ -551,7 +551,7 @@
     },
     "pre": null,
     "updated": "2026-12-20",
-    "stars": 295,
+    "stars": 296,
     "archived": false
   },
   {
@@ -566,7 +566,7 @@
     },
     "pre": null,
     "updated": "2026-12-27",
-    "stars": 370,
+    "stars": 372,
     "archived": false
   },
   {
@@ -581,7 +581,7 @@
     },
     "pre": null,
     "updated": "2026-12-27",
-    "stars": 1121,
+    "stars": 1126,
     "archived": false
   },
   {
@@ -606,7 +606,7 @@
     },
     "pre": null,
     "updated": "2026-12-27",
-    "stars": 61,
+    "stars": 62,
     "archived": false
   },
   {
@@ -651,7 +651,7 @@
     },
     "pre": null,
     "updated": "2026-12-27",
-    "stars": 1214,
+    "stars": 1216,
     "archived": false
   },
   {
@@ -705,13 +705,13 @@
     "description": "",
     "category": "Homebrew",
     "stable": {
-      "tag": "v1.83",
-      "url": "https://github.com/B4ckd0orl/Padrino-Store/releases/tag/v1.83",
+      "tag": "v1.84",
+      "url": "https://github.com/B4ckd0orl/Padrino-Store/releases/tag/v1.84",
       "date": "2026-12-27"
     },
     "pre": null,
     "updated": "2026-12-27",
-    "stars": 520,
+    "stars": 522,
     "archived": false
   },
   {
@@ -771,7 +771,7 @@
     },
     "pre": null,
     "updated": "2026-12-06",
-    "stars": 1441,
+    "stars": 1446,
     "archived": false
   },
   {
@@ -786,7 +786,7 @@
     },
     "pre": null,
     "updated": "2026-12-27",
-    "stars": 2005,
+    "stars": 2028,
     "archived": false
   },
   {
