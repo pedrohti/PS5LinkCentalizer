@@ -26,7 +26,7 @@
       "date": "2026-12-21"
     },
     "updated": "2026-12-21",
-    "stars": 789,
+    "stars": 790,
     "archived": false
   },
   {
@@ -56,7 +56,7 @@
     },
     "pre": null,
     "updated": "2026-12-24",
-    "stars": 851,
+    "stars": 860,
     "archived": false
   },
   {
@@ -71,7 +71,7 @@
       "date": "2026-12-23"
     },
     "updated": "2026-12-23",
-    "stars": 1951,
+    "stars": 1962,
     "archived": false
   },
   {
@@ -101,7 +101,7 @@
     },
     "pre": null,
     "updated": "2026-10-03",
-    "stars": 238,
+    "stars": 239,
     "archived": false
   },
   {
@@ -135,7 +135,7 @@
     },
     "pre": null,
     "updated": "2026-12-05",
-    "stars": 1128,
+    "stars": 1131,
     "archived": false
   },
   {
@@ -150,7 +150,7 @@
     },
     "pre": null,
     "updated": "2026-10-10",
-    "stars": 325,
+    "stars": 324,
     "archived": false
   },
   {
@@ -169,7 +169,7 @@
       "date": "2026-12-10"
     },
     "updated": "2026-12-10",
-    "stars": 2161,
+    "stars": 2163,
     "archived": false
   },
   {
@@ -199,7 +199,7 @@
       "date": "2026-12-04"
     },
     "updated": "2026-12-04",
-    "stars": 13177,
+    "stars": 13178,
     "archived": false
   },
   {
@@ -233,13 +233,13 @@
     "description": "All-In-One manager for your PS5!",
     "category": "Homebrew",
     "stable": {
-      "tag": "v1.2.1",
-      "url": "https://github.com/notmaj0r/ProsperoMgr/releases/tag/v1.2.1",
-      "date": "2026-11-15"
+      "tag": "v1.2.2",
+      "url": "https://github.com/notmaj0r/ProsperoMgr/releases/tag/v1.2.2",
+      "date": "2026-12-27"
     },
     "pre": null,
-    "updated": "2026-11-15",
-    "stars": 444,
+    "updated": "2026-12-27",
+    "stars": 446,
     "archived": false
   },
   {
@@ -269,7 +269,7 @@
     },
     "pre": null,
     "updated": "2026-12-26",
-    "stars": 589,
+    "stars": 591,
     "archived": false
   },
   {
@@ -284,7 +284,7 @@
     },
     "pre": null,
     "updated": "2026-12-26",
-    "stars": 2029,
+    "stars": 2050,
     "archived": false
   },
   {
@@ -314,7 +314,7 @@
     },
     "pre": null,
     "updated": "2026-12-25",
-    "stars": 1786,
+    "stars": 1787,
     "archived": false
   },
   {
@@ -367,7 +367,7 @@
       "date": "2026-12-26"
     },
     "updated": "2026-12-26",
-    "stars": 181,
+    "stars": 182,
     "archived": false
   },
   {
@@ -397,7 +397,7 @@
     },
     "pre": null,
     "updated": "2026-12-26",
-    "stars": 697,
+    "stars": 709,
     "archived": false
   },
   {
@@ -536,7 +536,7 @@
       "date": "2026-12-08"
     },
     "updated": "2026-12-08",
-    "stars": 1558,
+    "stars": 1557,
     "archived": false
   },
   {
@@ -575,13 +575,13 @@
     "description": "Homebrew Game & App Package installer for PS5",
     "category": "Homebrew",
     "stable": {
-      "tag": "2.1.9",
-      "url": "https://github.com/D3ATHLY/blackbox/releases/tag/2.1.9",
+      "tag": "2.2.0",
+      "url": "https://github.com/D3ATHLY/blackbox/releases/tag/2.2.0",
       "date": "2026-12-26"
     },
     "pre": null,
-    "updated": "2026-12-26",
-    "stars": 1092,
+    "updated": "2026-12-27",
+    "stars": 1106,
     "archived": false
   },
   {
@@ -645,17 +645,13 @@
     "description": "Play your Steam library's Windows games on a jailbroken PS5.",
     "category": "Homebrew",
     "stable": {
-      "tag": "v0.13.0",
-      "url": "https://github.com/leolobato/playden-ps5/releases/tag/v0.13.0",
-      "date": "2026-12-06"
+      "tag": "v0.14.0",
+      "url": "https://github.com/leolobato/playden-ps5/releases/tag/v0.14.0",
+      "date": "2026-12-26"
     },
-    "pre": {
-      "tag": "v0.14.0-beta.9",
-      "url": "https://github.com/leolobato/playden-ps5/releases/tag/v0.14.0-beta.9",
-      "date": "2026-12-25"
-    },
+    "pre": null,
     "updated": "2026-12-26",
-    "stars": 1201,
+    "stars": 1203,
     "archived": false
   },
   {
@@ -709,13 +705,13 @@
     "description": "",
     "category": "Homebrew",
     "stable": {
-      "tag": "v1.73",
-      "url": "https://github.com/B4ckd0orl/Padrino-Store/releases/tag/v1.73",
-      "date": "2026-12-20"
+      "tag": "v1.79",
+      "url": "https://github.com/B4ckd0orl/Padrino-Store/releases/tag/v1.79",
+      "date": "2026-12-27"
     },
     "pre": null,
-    "updated": "2026-12-21",
-    "stars": 517,
+    "updated": "2026-12-27",
+    "stars": 520,
     "archived": false
   },
   {
@@ -775,7 +771,7 @@
     },
     "pre": null,
     "updated": "2026-12-06",
-    "stars": 1435,
+    "stars": 1437,
     "archived": false
   },
   {
@@ -789,8 +785,8 @@
       "date": "2026-12-26"
     },
     "pre": null,
-    "updated": "2026-12-26",
-    "stars": 1822,
+    "updated": "2026-12-27",
+    "stars": 1895,
     "archived": false
   },
   {
