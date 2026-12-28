@@ -26,7 +26,7 @@
       "date": "2026-12-21"
     },
     "updated": "2026-12-21",
-    "stars": 791,
+    "stars": 792,
     "archived": false
   },
   {
@@ -56,7 +56,7 @@
     },
     "pre": null,
     "updated": "2026-12-24",
-    "stars": 896,
+    "stars": 909,
     "archived": false
   },
   {
@@ -71,7 +71,7 @@
       "date": "2026-12-23"
     },
     "updated": "2026-12-23",
-    "stars": 2005,
+    "stars": 2017,
     "archived": false
   },
   {
@@ -101,7 +101,7 @@
     },
     "pre": null,
     "updated": "2026-12-27",
-    "stars": 250,
+    "stars": 252,
     "archived": false
   },
   {
@@ -135,7 +135,7 @@
     },
     "pre": null,
     "updated": "2026-12-05",
-    "stars": 1145,
+    "stars": 1147,
     "archived": false
   },
   {
@@ -169,7 +169,7 @@
       "date": "2026-12-10"
     },
     "updated": "2026-12-10",
-    "stars": 2179,
+    "stars": 2184,
     "archived": false
   },
   {
@@ -199,7 +199,7 @@
       "date": "2026-12-04"
     },
     "updated": "2026-12-04",
-    "stars": 13180,
+    "stars": 13181,
     "archived": false
   },
   {
@@ -214,7 +214,7 @@
       "date": "2026-11-22"
     },
     "updated": "2026-11-22",
-    "stars": 490,
+    "stars": 491,
     "archived": false
   },
   {
@@ -239,7 +239,7 @@
     },
     "pre": null,
     "updated": "2026-12-27",
-    "stars": 468,
+    "stars": 472,
     "archived": false
   },
   {
@@ -269,7 +269,7 @@
     },
     "pre": null,
     "updated": "2026-12-27",
-    "stars": 607,
+    "stars": 612,
     "archived": false
   },
   {
@@ -284,7 +284,7 @@
     },
     "pre": null,
     "updated": "2026-12-28",
-    "stars": 2121,
+    "stars": 2140,
     "archived": false
   },
   {
@@ -314,7 +314,7 @@
     },
     "pre": null,
     "updated": "2026-12-25",
-    "stars": 1794,
+    "stars": 1793,
     "archived": false
   },
   {
@@ -347,8 +347,8 @@
       "url": "https://github.com/premohq/PlayTendoh/releases/tag/es-de-1",
       "date": "2026-11-12"
     },
-    "updated": "2026-12-22",
-    "stars": 590,
+    "updated": "2026-12-28",
+    "stars": 591,
     "archived": false
   },
   {
@@ -397,7 +397,7 @@
     },
     "pre": null,
     "updated": "2026-12-26",
-    "stars": 752,
+    "stars": 759,
     "archived": false
   },
   {
@@ -412,7 +412,7 @@
     },
     "pre": null,
     "updated": "2026-08-05",
-    "stars": 29,
+    "stars": 30,
     "archived": false
   },
   {
@@ -441,8 +441,8 @@
       "date": "2026-12-25"
     },
     "pre": null,
-    "updated": "2026-12-25",
-    "stars": 45,
+    "updated": "2026-12-28",
+    "stars": 46,
     "archived": false
   },
   {
@@ -457,7 +457,7 @@
     },
     "pre": null,
     "updated": "2026-10-11",
-    "stars": 77,
+    "stars": 76,
     "archived": false
   },
   {
@@ -472,7 +472,7 @@
     },
     "pre": null,
     "updated": "2026-12-27",
-    "stars": 274,
+    "stars": 275,
     "archived": false
   },
   {
@@ -496,12 +496,12 @@
     "description": "Port of Swanstation for PS5",
     "category": "Emulator",
     "stable": {
-      "tag": "build33",
-      "url": "https://github.com/Press5elect/PSSwanStation/releases/tag/build33",
-      "date": "2026-12-23"
+      "tag": "build34",
+      "url": "https://github.com/Press5elect/PSSwanStation/releases/tag/build34",
+      "date": "2026-12-28"
     },
     "pre": null,
-    "updated": "2026-12-23",
+    "updated": "2026-12-28",
     "stars": 44,
     "archived": false
   },
@@ -536,7 +536,7 @@
       "date": "2026-12-08"
     },
     "updated": "2026-12-08",
-    "stars": 1560,
+    "stars": 1563,
     "archived": false
   },
   {
@@ -551,7 +551,7 @@
     },
     "pre": null,
     "updated": "2026-12-20",
-    "stars": 297,
+    "stars": 298,
     "archived": false
   },
   {
@@ -566,7 +566,7 @@
     },
     "pre": null,
     "updated": "2026-12-27",
-    "stars": 380,
+    "stars": 382,
     "archived": false
   },
   {
@@ -581,7 +581,7 @@
     },
     "pre": null,
     "updated": "2026-12-28",
-    "stars": 1137,
+    "stars": 1145,
     "archived": false
   },
   {
@@ -651,7 +651,7 @@
     },
     "pre": null,
     "updated": "2026-12-28",
-    "stars": 1225,
+    "stars": 1230,
     "archived": false
   },
   {
@@ -711,7 +711,7 @@
     },
     "pre": null,
     "updated": "2026-12-27",
-    "stars": 527,
+    "stars": 534,
     "archived": false
   },
   {
@@ -726,7 +726,7 @@
     },
     "pre": null,
     "updated": "2026-12-24",
-    "stars": 115,
+    "stars": 116,
     "archived": false
   },
   {
@@ -771,7 +771,7 @@
     },
     "pre": null,
     "updated": "2026-12-06",
-    "stars": 1449,
+    "stars": 1452,
     "archived": false
   },
   {
@@ -785,8 +785,8 @@
       "date": "2026-12-26"
     },
     "pre": null,
-    "updated": "2026-12-27",
-    "stars": 2082,
+    "updated": "2026-12-28",
+    "stars": 2136,
     "archived": false
   },
   {
