@@ -26,7 +26,7 @@
     },
     "pre": null,
     "updated": "2026-12-29",
-    "stars": 806,
+    "stars": 808,
     "archived": false
   },
   {
@@ -56,7 +56,7 @@
     },
     "pre": null,
     "updated": "2026-12-24",
-    "stars": 945,
+    "stars": 946,
     "archived": false
   },
   {
@@ -71,7 +71,7 @@
       "date": "2026-12-23"
     },
     "updated": "2026-12-23",
-    "stars": 2049,
+    "stars": 2054,
     "archived": false
   },
   {
@@ -86,7 +86,7 @@
     },
     "pre": null,
     "updated": "2026-10-20",
-    "stars": 1085,
+    "stars": 1084,
     "archived": false
   },
   {
@@ -101,7 +101,7 @@
     },
     "pre": null,
     "updated": "2026-12-30",
-    "stars": 258,
+    "stars": 262,
     "archived": false
   },
   {
@@ -135,7 +135,7 @@
     },
     "pre": null,
     "updated": "2026-12-28",
-    "stars": 1182,
+    "stars": 1184,
     "archived": false
   },
   {
@@ -150,7 +150,7 @@
     },
     "pre": null,
     "updated": "2026-12-28",
-    "stars": 331,
+    "stars": 333,
     "archived": false
   },
   {
@@ -165,7 +165,7 @@
     },
     "pre": null,
     "updated": "2026-12-29",
-    "stars": 2214,
+    "stars": 2215,
     "archived": false
   },
   {
@@ -195,7 +195,7 @@
       "date": "2026-12-04"
     },
     "updated": "2026-12-04",
-    "stars": 13196,
+    "stars": 13200,
     "archived": false
   },
   {
@@ -210,7 +210,7 @@
       "date": "2026-11-22"
     },
     "updated": "2026-11-22",
-    "stars": 492,
+    "stars": 493,
     "archived": false
   },
   {
@@ -234,8 +234,8 @@
       "date": "2026-12-27"
     },
     "pre": null,
-    "updated": "2026-12-27",
-    "stars": 480,
+    "updated": "2026-12-30",
+    "stars": 484,
     "archived": false
   },
   {
@@ -244,12 +244,12 @@
     "description": "A Windows app for managing your PS5 dump and image collection, reading PS5 packages, and building or converting images.",
     "category": "PC Tool",
     "stable": {
-      "tag": "v1.3.1",
-      "url": "https://github.com/pearlxcore/PS5PKGTool/releases/tag/v1.3.1",
-      "date": "2026-12-08"
+      "tag": "v1.3.2",
+      "url": "https://github.com/pearlxcore/PS5PKGTool/releases/tag/v1.3.2",
+      "date": "2026-12-30"
     },
     "pre": null,
-    "updated": "2026-12-08",
+    "updated": "2026-12-30",
     "stars": 336,
     "archived": false
   },
@@ -269,7 +269,7 @@
       "date": "2026-12-29"
     },
     "updated": "2026-12-29",
-    "stars": 628,
+    "stars": 630,
     "archived": false
   },
   {
@@ -278,13 +278,13 @@
     "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
     "category": "PC Tool",
     "stable": {
-      "tag": "v14.0.19",
-      "url": "https://github.com/phantomptr/ps5upload/releases/tag/v14.0.19",
+      "tag": "v14.0.20",
+      "url": "https://github.com/phantomptr/ps5upload/releases/tag/v14.0.20",
       "date": "2026-12-30"
     },
     "pre": null,
     "updated": "2026-12-30",
-    "stars": 2229,
+    "stars": 2245,
     "archived": false
   },
   {
@@ -314,7 +314,7 @@
     },
     "pre": null,
     "updated": "2026-12-25",
-    "stars": 1806,
+    "stars": 1808,
     "archived": false
   },
   {
@@ -367,7 +367,7 @@
       "date": "2026-12-27"
     },
     "updated": "2026-12-27",
-    "stars": 189,
+    "stars": 191,
     "archived": false
   },
   {
@@ -397,7 +397,7 @@
     },
     "pre": null,
     "updated": "2026-12-26",
-    "stars": 783,
+    "stars": 785,
     "archived": false
   },
   {
@@ -421,12 +421,12 @@
     "description": "",
     "category": "Payload",
     "stable": {
-      "tag": "v1.3",
-      "url": "https://github.com/MangoScango/ps5-account-tools/releases/tag/v1.3",
-      "date": "2026-12-19"
+      "tag": "v1.4",
+      "url": "https://github.com/MangoScango/ps5-account-tools/releases/tag/v1.4",
+      "date": "2026-12-30"
     },
     "pre": null,
-    "updated": "2026-12-19",
+    "updated": "2026-12-30",
     "stars": 182,
     "archived": false
   },
@@ -472,7 +472,7 @@
     },
     "pre": null,
     "updated": "2026-12-27",
-    "stars": 281,
+    "stars": 282,
     "archived": false
   },
   {
@@ -536,7 +536,7 @@
       "date": "2026-12-08"
     },
     "updated": "2026-12-29",
-    "stars": 1569,
+    "stars": 1570,
     "archived": false
   },
   {
@@ -566,7 +566,7 @@
     },
     "pre": null,
     "updated": "2026-12-29",
-    "stars": 390,
+    "stars": 392,
     "archived": false
   },
   {
@@ -581,7 +581,7 @@
     },
     "pre": null,
     "updated": "2026-12-30",
-    "stars": 1177,
+    "stars": 1184,
     "archived": false
   },
   {
@@ -655,7 +655,7 @@
       "date": "2026-12-29"
     },
     "updated": "2026-12-30",
-    "stars": 1258,
+    "stars": 1262,
     "archived": false
   },
   {
@@ -670,7 +670,7 @@
     },
     "pre": null,
     "updated": "2026-12-02",
-    "stars": 251,
+    "stars": 252,
     "archived": false
   },
   {
@@ -715,7 +715,7 @@
     },
     "pre": null,
     "updated": "2026-12-28",
-    "stars": 551,
+    "stars": 553,
     "archived": false
   },
   {
@@ -729,8 +729,8 @@
       "date": "2026-12-04"
     },
     "pre": null,
-    "updated": "2026-12-24",
-    "stars": 117,
+    "updated": "2026-12-30",
+    "stars": 118,
     "archived": false
   },
   {
@@ -775,7 +775,7 @@
     },
     "pre": null,
     "updated": "2026-12-06",
-    "stars": 1459,
+    "stars": 1457,
     "archived": false
   },
   {
@@ -790,7 +790,7 @@
     },
     "pre": null,
     "updated": "2026-12-30",
-    "stars": 2213,
+    "stars": 2219,
     "archived": false
   },
   {
@@ -805,7 +805,7 @@
     },
     "pre": null,
     "updated": "2026-12-26",
-    "stars": 150,
+    "stars": 151,
     "archived": false
   },
   {
@@ -820,7 +820,7 @@
       "date": "2026-10-18"
     },
     "updated": "2026-10-18",
-    "stars": 7,
+    "stars": 8,
     "archived": false
   }
 ]
