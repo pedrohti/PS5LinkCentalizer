@@ -26,7 +26,7 @@
     },
     "pre": null,
     "updated": "2026-12-29",
-    "stars": 797,
+    "stars": 800,
     "archived": false
   },
   {
@@ -56,7 +56,7 @@
     },
     "pre": null,
     "updated": "2026-12-24",
-    "stars": 927,
+    "stars": 931,
     "archived": false
   },
   {
@@ -71,7 +71,7 @@
       "date": "2026-12-23"
     },
     "updated": "2026-12-23",
-    "stars": 2038,
+    "stars": 2039,
     "archived": false
   },
   {
@@ -100,8 +100,8 @@
       "date": "2026-10-03"
     },
     "pre": null,
-    "updated": "2026-12-27",
-    "stars": 253,
+    "updated": "2026-12-29",
+    "stars": 257,
     "archived": false
   },
   {
@@ -135,7 +135,7 @@
     },
     "pre": null,
     "updated": "2026-12-28",
-    "stars": 1167,
+    "stars": 1168,
     "archived": false
   },
   {
@@ -150,7 +150,7 @@
     },
     "pre": null,
     "updated": "2026-12-28",
-    "stars": 329,
+    "stars": 330,
     "archived": false
   },
   {
@@ -165,7 +165,7 @@
     },
     "pre": null,
     "updated": "2026-12-29",
-    "stars": 2203,
+    "stars": 2204,
     "archived": false
   },
   {
@@ -195,7 +195,7 @@
       "date": "2026-12-04"
     },
     "updated": "2026-12-04",
-    "stars": 13188,
+    "stars": 13189,
     "archived": false
   },
   {
@@ -250,7 +250,7 @@
     },
     "pre": null,
     "updated": "2026-12-08",
-    "stars": 333,
+    "stars": 335,
     "archived": false
   },
   {
@@ -263,9 +263,13 @@
       "url": "https://github.com/pegasus-ps5/pegasus-dl/releases/tag/native-v2.0.11",
       "date": "2026-12-27"
     },
-    "pre": null,
-    "updated": "2026-12-27",
-    "stars": 619,
+    "pre": {
+      "tag": "native-v2.0.12-beta1",
+      "url": "https://github.com/pegasus-ps5/pegasus-dl/releases/tag/native-v2.0.12-beta1",
+      "date": "2026-12-29"
+    },
+    "updated": "2026-12-29",
+    "stars": 623,
     "archived": false
   },
   {
@@ -274,13 +278,13 @@
     "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
     "category": "PC Tool",
     "stable": {
-      "tag": "v14.0.15",
-      "url": "https://github.com/phantomptr/ps5upload/releases/tag/v14.0.15",
+      "tag": "v14.0.17",
+      "url": "https://github.com/phantomptr/ps5upload/releases/tag/v14.0.17",
       "date": "2026-12-29"
     },
     "pre": null,
     "updated": "2026-12-29",
-    "stars": 2190,
+    "stars": 2198,
     "archived": false
   },
   {
@@ -393,7 +397,7 @@
     },
     "pre": null,
     "updated": "2026-12-26",
-    "stars": 774,
+    "stars": 773,
     "archived": false
   },
   {
@@ -453,7 +457,7 @@
     },
     "pre": null,
     "updated": "2026-10-11",
-    "stars": 77,
+    "stars": 79,
     "archived": false
   },
   {
@@ -483,7 +487,7 @@
     },
     "pre": null,
     "updated": "2026-12-01",
-    "stars": 1534,
+    "stars": 1535,
     "archived": true
   },
   {
@@ -531,7 +535,7 @@
       "url": "https://github.com/itsPLK/ps5-y2jb-autoloader/releases/tag/v1.2.0-b8ac3b3",
       "date": "2026-12-08"
     },
-    "updated": "2026-12-08",
+    "updated": "2026-12-29",
     "stars": 1567,
     "archived": false
   },
@@ -562,13 +566,13 @@
     },
     "pre": null,
     "updated": "2026-12-29",
-    "stars": 385,
+    "stars": 386,
     "archived": false
   },
   {
     "name": "blackbox",
     "url": "https://github.com/D3ATHLY/blackbox",
-    "description": "Homebrew Game & App Package installer for PS5",
+    "description": "BlackBox is homebrew hame & app package installer for PS5",
     "category": "Homebrew",
     "stable": {
       "tag": "2.2.0",
@@ -577,7 +581,7 @@
     },
     "pre": null,
     "updated": "2026-12-29",
-    "stars": 1168,
+    "stars": 1171,
     "archived": false
   },
   {
@@ -602,7 +606,7 @@
     },
     "pre": null,
     "updated": "2026-12-27",
-    "stars": 63,
+    "stars": 64,
     "archived": false
   },
   {
@@ -651,7 +655,7 @@
       "date": "2026-12-29"
     },
     "updated": "2026-12-29",
-    "stars": 1247,
+    "stars": 1248,
     "archived": false
   },
   {
@@ -711,7 +715,7 @@
     },
     "pre": null,
     "updated": "2026-12-28",
-    "stars": 546,
+    "stars": 548,
     "archived": false
   },
   {
@@ -771,7 +775,7 @@
     },
     "pre": null,
     "updated": "2026-12-06",
-    "stars": 1456,
+    "stars": 1455,
     "archived": false
   },
   {
@@ -786,7 +790,7 @@
     },
     "pre": null,
     "updated": "2026-12-29",
-    "stars": 2176,
+    "stars": 2189,
     "archived": false
   },
   {
