@@ -26,7 +26,7 @@
     },
     "pre": null,
     "updated": "2026-12-29",
-    "stars": 800,
+    "stars": 802,
     "archived": false
   },
   {
@@ -35,13 +35,13 @@
     "description": "An unofficial Moonlight port (game streaming) for PS5",
     "category": "Homebrew",
     "stable": {
-      "tag": "1.000.420",
-      "url": "https://github.com/BlackBearRevived/ProsperoLight/releases/tag/1.000.420",
-      "date": "2026-12-25"
+      "tag": "1.000.440",
+      "url": "https://github.com/BlackBearRevived/ProsperoLight/releases/tag/1.000.440",
+      "date": "2026-12-30"
     },
     "pre": null,
-    "updated": "2026-12-29",
-    "stars": 192,
+    "updated": "2026-12-30",
+    "stars": 194,
     "archived": false
   },
   {
@@ -56,7 +56,7 @@
     },
     "pre": null,
     "updated": "2026-12-24",
-    "stars": 931,
+    "stars": 936,
     "archived": false
   },
   {
@@ -71,7 +71,7 @@
       "date": "2026-12-23"
     },
     "updated": "2026-12-23",
-    "stars": 2039,
+    "stars": 2041,
     "archived": false
   },
   {
@@ -100,8 +100,8 @@
       "date": "2026-10-03"
     },
     "pre": null,
-    "updated": "2026-12-29",
-    "stars": 257,
+    "updated": "2026-12-30",
+    "stars": 258,
     "archived": false
   },
   {
@@ -135,7 +135,7 @@
     },
     "pre": null,
     "updated": "2026-12-28",
-    "stars": 1168,
+    "stars": 1173,
     "archived": false
   },
   {
@@ -165,7 +165,7 @@
     },
     "pre": null,
     "updated": "2026-12-29",
-    "stars": 2204,
+    "stars": 2207,
     "archived": false
   },
   {
@@ -195,7 +195,7 @@
       "date": "2026-12-04"
     },
     "updated": "2026-12-04",
-    "stars": 13189,
+    "stars": 13192,
     "archived": false
   },
   {
@@ -235,7 +235,7 @@
     },
     "pre": null,
     "updated": "2026-12-27",
-    "stars": 478,
+    "stars": 480,
     "archived": false
   },
   {
@@ -269,7 +269,7 @@
       "date": "2026-12-29"
     },
     "updated": "2026-12-29",
-    "stars": 623,
+    "stars": 624,
     "archived": false
   },
   {
@@ -278,13 +278,13 @@
     "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
     "category": "PC Tool",
     "stable": {
-      "tag": "v14.0.17",
-      "url": "https://github.com/phantomptr/ps5upload/releases/tag/v14.0.17",
-      "date": "2026-12-29"
+      "tag": "v14.0.18",
+      "url": "https://github.com/phantomptr/ps5upload/releases/tag/v14.0.18",
+      "date": "2026-12-30"
     },
     "pre": null,
-    "updated": "2026-12-29",
-    "stars": 2198,
+    "updated": "2026-12-30",
+    "stars": 2211,
     "archived": false
   },
   {
@@ -314,7 +314,7 @@
     },
     "pre": null,
     "updated": "2026-12-25",
-    "stars": 1800,
+    "stars": 1804,
     "archived": false
   },
   {
@@ -367,7 +367,7 @@
       "date": "2026-12-27"
     },
     "updated": "2026-12-27",
-    "stars": 187,
+    "stars": 189,
     "archived": false
   },
   {
@@ -397,7 +397,7 @@
     },
     "pre": null,
     "updated": "2026-12-26",
-    "stars": 773,
+    "stars": 778,
     "archived": false
   },
   {
@@ -427,7 +427,7 @@
     },
     "pre": null,
     "updated": "2026-12-19",
-    "stars": 180,
+    "stars": 182,
     "archived": false
   },
   {
@@ -487,7 +487,7 @@
     },
     "pre": null,
     "updated": "2026-12-01",
-    "stars": 1535,
+    "stars": 1536,
     "archived": true
   },
   {
@@ -566,7 +566,7 @@
     },
     "pre": null,
     "updated": "2026-12-29",
-    "stars": 386,
+    "stars": 388,
     "archived": false
   },
   {
@@ -580,8 +580,8 @@
       "date": "2026-12-26"
     },
     "pre": null,
-    "updated": "2026-12-29",
-    "stars": 1171,
+    "updated": "2026-12-30",
+    "stars": 1172,
     "archived": false
   },
   {
@@ -654,8 +654,8 @@
       "url": "https://github.com/leolobato/playden-ps5/releases/tag/v0.15.0-beta.1",
       "date": "2026-12-29"
     },
-    "updated": "2026-12-29",
-    "stars": 1248,
+    "updated": "2026-12-30",
+    "stars": 1252,
     "archived": false
   },
   {
@@ -715,7 +715,7 @@
     },
     "pre": null,
     "updated": "2026-12-28",
-    "stars": 548,
+    "stars": 551,
     "archived": false
   },
   {
@@ -775,7 +775,7 @@
     },
     "pre": null,
     "updated": "2026-12-06",
-    "stars": 1455,
+    "stars": 1458,
     "archived": false
   },
   {
@@ -789,8 +789,8 @@
       "date": "2026-12-26"
     },
     "pre": null,
-    "updated": "2026-12-29",
-    "stars": 2189,
+    "updated": "2026-12-30",
+    "stars": 2197,
     "archived": false
   },
   {
