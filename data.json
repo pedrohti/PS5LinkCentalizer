@@ -26,7 +26,7 @@
     },
     "pre": null,
     "updated": "2026-12-29",
-    "stars": 808,
+    "stars": 811,
     "archived": false
   },
   {
@@ -40,7 +40,7 @@
       "date": "2026-12-30"
     },
     "pre": null,
-    "updated": "2026-12-30",
+    "updated": "2026-12-31",
     "stars": 195,
     "archived": false
   },
@@ -56,7 +56,7 @@
     },
     "pre": null,
     "updated": "2026-12-24",
-    "stars": 946,
+    "stars": 950,
     "archived": false
   },
   {
@@ -70,8 +70,8 @@
       "url": "https://github.com/drakmor/ShadowMountPlus/releases/tag/1.7beta14a",
       "date": "2026-12-23"
     },
-    "updated": "2026-12-23",
-    "stars": 2054,
+    "updated": "2026-12-30",
+    "stars": 2067,
     "archived": false
   },
   {
@@ -86,7 +86,7 @@
     },
     "pre": null,
     "updated": "2026-10-20",
-    "stars": 1084,
+    "stars": 1083,
     "archived": false
   },
   {
@@ -101,7 +101,7 @@
     },
     "pre": null,
     "updated": "2026-12-30",
-    "stars": 262,
+    "stars": 265,
     "archived": false
   },
   {
@@ -135,7 +135,7 @@
     },
     "pre": null,
     "updated": "2026-12-28",
-    "stars": 1184,
+    "stars": 1186,
     "archived": false
   },
   {
@@ -165,7 +165,7 @@
     },
     "pre": null,
     "updated": "2026-12-29",
-    "stars": 2215,
+    "stars": 2216,
     "archived": false
   },
   {
@@ -195,7 +195,7 @@
       "date": "2026-12-04"
     },
     "updated": "2026-12-04",
-    "stars": 13200,
+    "stars": 13199,
     "archived": false
   },
   {
@@ -210,7 +210,7 @@
       "date": "2026-11-22"
     },
     "updated": "2026-11-22",
-    "stars": 493,
+    "stars": 494,
     "archived": false
   },
   {
@@ -235,7 +235,7 @@
     },
     "pre": null,
     "updated": "2026-12-30",
-    "stars": 484,
+    "stars": 486,
     "archived": false
   },
   {
@@ -250,7 +250,7 @@
     },
     "pre": null,
     "updated": "2026-12-30",
-    "stars": 336,
+    "stars": 337,
     "archived": false
   },
   {
@@ -264,12 +264,12 @@
       "date": "2026-12-27"
     },
     "pre": {
-      "tag": "native-v2.0.12-beta1",
-      "url": "https://github.com/pegasus-ps5/pegasus-dl/releases/tag/native-v2.0.12-beta1",
-      "date": "2026-12-29"
+      "tag": "native-v2.0.12-beta2",
+      "url": "https://github.com/pegasus-ps5/pegasus-dl/releases/tag/native-v2.0.12-beta2",
+      "date": "2026-12-30"
     },
-    "updated": "2026-12-29",
-    "stars": 630,
+    "updated": "2026-12-30",
+    "stars": 634,
     "archived": false
   },
   {
@@ -283,8 +283,8 @@
       "date": "2026-12-30"
     },
     "pre": null,
-    "updated": "2026-12-30",
-    "stars": 2245,
+    "updated": "2026-12-31",
+    "stars": 2253,
     "archived": false
   },
   {
@@ -314,7 +314,7 @@
     },
     "pre": null,
     "updated": "2026-12-25",
-    "stars": 1808,
+    "stars": 1809,
     "archived": false
   },
   {
@@ -348,7 +348,7 @@
       "date": "2026-11-12"
     },
     "updated": "2026-12-28",
-    "stars": 595,
+    "stars": 594,
     "archived": false
   },
   {
@@ -397,7 +397,7 @@
     },
     "pre": null,
     "updated": "2026-12-26",
-    "stars": 785,
+    "stars": 787,
     "archived": false
   },
   {
@@ -536,7 +536,7 @@
       "date": "2026-12-08"
     },
     "updated": "2026-12-29",
-    "stars": 1570,
+    "stars": 1571,
     "archived": false
   },
   {
@@ -566,7 +566,7 @@
     },
     "pre": null,
     "updated": "2026-12-29",
-    "stars": 392,
+    "stars": 394,
     "archived": false
   },
   {
@@ -575,13 +575,13 @@
     "description": "BlackBox is homebrew hame & app package installer for PS5",
     "category": "Homebrew",
     "stable": {
-      "tag": "2.2.0",
-      "url": "https://github.com/D3ATHLY/blackbox/releases/tag/2.2.0",
-      "date": "2026-12-26"
+      "tag": "2.3.0",
+      "url": "https://github.com/D3ATHLY/blackbox/releases/tag/2.3.0",
+      "date": "2026-12-30"
     },
     "pre": null,
     "updated": "2026-12-30",
-    "stars": 1184,
+    "stars": 1191,
     "archived": false
   },
   {
@@ -655,7 +655,7 @@
       "date": "2026-12-29"
     },
     "updated": "2026-12-30",
-    "stars": 1262,
+    "stars": 1263,
     "archived": false
   },
   {
@@ -670,7 +670,7 @@
     },
     "pre": null,
     "updated": "2026-12-02",
-    "stars": 252,
+    "stars": 253,
     "archived": false
   },
   {
@@ -715,7 +715,7 @@
     },
     "pre": null,
     "updated": "2026-12-28",
-    "stars": 553,
+    "stars": 555,
     "archived": false
   },
   {
@@ -724,9 +724,9 @@
     "description": " Disk Space Analyzer for PS5",
     "category": "Tool",
     "stable": {
-      "tag": "v1.6.2",
-      "url": "https://github.com/igorwojda/ps5-disk-space-analyzer/releases/tag/v1.6.2",
-      "date": "2026-12-04"
+      "tag": "v1.7.0",
+      "url": "https://github.com/igorwojda/ps5-disk-space-analyzer/releases/tag/v1.7.0",
+      "date": "2026-12-30"
     },
     "pre": null,
     "updated": "2026-12-30",
@@ -790,7 +790,7 @@
     },
     "pre": null,
     "updated": "2026-12-30",
-    "stars": 2219,
+    "stars": 2235,
     "archived": false
   },
   {
