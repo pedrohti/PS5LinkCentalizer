@@ -11,7 +11,7 @@
     },
     "pre": null,
     "updated": "2026-05-25",
-    "stars": 83,
+    "stars": 82,
     "archived": false
   },
   {
@@ -26,7 +26,7 @@
     },
     "pre": null,
     "updated": "2026-12-29",
-    "stars": 819,
+    "stars": 820,
     "archived": false
   },
   {
@@ -35,13 +35,13 @@
     "description": "An unofficial Moonlight port (game streaming) for PS5",
     "category": "Homebrew",
     "stable": {
-      "tag": "1.000.440",
-      "url": "https://github.com/BlackBearRevived/ProsperoLight/releases/tag/1.000.440",
-      "date": "2026-12-30"
+      "tag": "1.000.460",
+      "url": "https://github.com/BlackBearRevived/ProsperoLight/releases/tag/1.000.460",
+      "date": "2026-12-31"
     },
     "pre": null,
     "updated": "2026-12-31",
-    "stars": 195,
+    "stars": 194,
     "archived": false
   },
   {
@@ -56,7 +56,7 @@
     },
     "pre": null,
     "updated": "2026-12-24",
-    "stars": 957,
+    "stars": 959,
     "archived": false
   },
   {
@@ -71,7 +71,7 @@
       "date": "2026-12-23"
     },
     "updated": "2026-12-30",
-    "stars": 2081,
+    "stars": 2088,
     "archived": false
   },
   {
@@ -86,7 +86,7 @@
     },
     "pre": null,
     "updated": "2026-10-20",
-    "stars": 1084,
+    "stars": 1083,
     "archived": false
   },
   {
@@ -135,7 +135,7 @@
     },
     "pre": null,
     "updated": "2026-12-28",
-    "stars": 1195,
+    "stars": 1199,
     "archived": false
   },
   {
@@ -165,7 +165,7 @@
     },
     "pre": null,
     "updated": "2026-12-29",
-    "stars": 2224,
+    "stars": 2225,
     "archived": false
   },
   {
@@ -195,7 +195,7 @@
       "date": "2026-12-04"
     },
     "updated": "2026-12-04",
-    "stars": 13203,
+    "stars": 13207,
     "archived": false
   },
   {
@@ -235,7 +235,7 @@
     },
     "pre": null,
     "updated": "2026-12-30",
-    "stars": 500,
+    "stars": 504,
     "archived": false
   },
   {
@@ -259,17 +259,13 @@
     "description": "Direct package downloading from your PS5",
     "category": "Homebrew",
     "stable": {
-      "tag": "native-v2.0.11",
-      "url": "https://github.com/pegasus-ps5/pegasus-dl/releases/tag/native-v2.0.11",
-      "date": "2026-12-27"
+      "tag": "native-v2.0.12",
+      "url": "https://github.com/pegasus-ps5/pegasus-dl/releases/tag/native-v2.0.12",
+      "date": "2026-12-31"
     },
-    "pre": {
-      "tag": "native-v2.0.12-beta2",
-      "url": "https://github.com/pegasus-ps5/pegasus-dl/releases/tag/native-v2.0.12-beta2",
-      "date": "2026-12-30"
-    },
-    "updated": "2026-12-30",
-    "stars": 638,
+    "pre": null,
+    "updated": "2026-12-31",
+    "stars": 639,
     "archived": false
   },
   {
@@ -278,13 +274,13 @@
     "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
     "category": "PC Tool",
     "stable": {
-      "tag": "v14.0.21",
-      "url": "https://github.com/phantomptr/ps5upload/releases/tag/v14.0.21",
+      "tag": "v14.0.22",
+      "url": "https://github.com/phantomptr/ps5upload/releases/tag/v14.0.22",
       "date": "2026-12-31"
     },
     "pre": null,
     "updated": "2026-12-31",
-    "stars": 2273,
+    "stars": 2278,
     "archived": false
   },
   {
@@ -314,7 +310,7 @@
     },
     "pre": null,
     "updated": "2026-12-25",
-    "stars": 1811,
+    "stars": 1813,
     "archived": false
   },
   {
@@ -348,7 +344,7 @@
       "date": "2026-11-12"
     },
     "updated": "2026-12-28",
-    "stars": 595,
+    "stars": 596,
     "archived": false
   },
   {
@@ -367,7 +363,7 @@
       "date": "2026-12-27"
     },
     "updated": "2026-12-27",
-    "stars": 191,
+    "stars": 190,
     "archived": false
   },
   {
@@ -382,7 +378,7 @@
     },
     "pre": null,
     "updated": "2026-12-08",
-    "stars": 576,
+    "stars": 577,
     "archived": false
   },
   {
@@ -397,7 +393,7 @@
     },
     "pre": null,
     "updated": "2026-12-26",
-    "stars": 794,
+    "stars": 797,
     "archived": false
   },
   {
@@ -472,7 +468,7 @@
     },
     "pre": null,
     "updated": "2026-12-27",
-    "stars": 282,
+    "stars": 283,
     "archived": false
   },
   {
@@ -502,7 +498,7 @@
     },
     "pre": null,
     "updated": "2026-12-28",
-    "stars": 47,
+    "stars": 48,
     "archived": false
   },
   {
@@ -536,7 +532,7 @@
       "date": "2026-12-08"
     },
     "updated": "2026-12-29",
-    "stars": 1575,
+    "stars": 1574,
     "archived": false
   },
   {
@@ -551,7 +547,7 @@
     },
     "pre": null,
     "updated": "2026-12-20",
-    "stars": 301,
+    "stars": 303,
     "archived": false
   },
   {
@@ -566,13 +562,13 @@
     },
     "pre": null,
     "updated": "2026-12-29",
-    "stars": 401,
+    "stars": 403,
     "archived": false
   },
   {
     "name": "blackbox",
     "url": "https://github.com/D3ATHLY/blackbox",
-    "description": "BlackBox is homebrew hame & app package installer for PS5",
+    "description": "BlackBox is homebrew game & app package installer for PS5",
     "category": "Homebrew",
     "stable": {
       "tag": "2.3.0",
@@ -581,7 +577,7 @@
     },
     "pre": null,
     "updated": "2026-12-31",
-    "stars": 1209,
+    "stars": 1212,
     "archived": false
   },
   {
@@ -709,8 +705,8 @@
     "description": "",
     "category": "Homebrew",
     "stable": {
-      "tag": "v1.90",
-      "url": "https://github.com/B4ckd0orl/Padrino-Store/releases/tag/v1.90",
+      "tag": "v1.91",
+      "url": "https://github.com/B4ckd0orl/Padrino-Store/releases/tag/v1.91",
       "date": "2026-12-31"
     },
     "pre": null,
@@ -775,7 +771,7 @@
     },
     "pre": null,
     "updated": "2026-12-06",
-    "stars": 1460,
+    "stars": 1462,
     "archived": false
   },
   {
@@ -790,7 +786,7 @@
     },
     "pre": null,
     "updated": "2026-12-30",
-    "stars": 2261,
+    "stars": 2269,
     "archived": false
   },
   {
@@ -805,7 +801,7 @@
     },
     "pre": null,
     "updated": "2026-12-31",
-    "stars": 153,
+    "stars": 152,
     "archived": false
   },
   {
