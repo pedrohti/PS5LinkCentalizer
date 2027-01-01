@@ -46,5 +46,13 @@
     "category": "PC Tool",
     "lastVersion": "v1",
     "offlineSince": "2026-12-12"
+  },
+  {
+    "repo": "soniciso1/poopicker",
+    "name": "poopicker",
+    "description": "Pick a pooP2JB build and your console type",
+    "category": "Exploit",
+    "lastVersion": "host-2026.08.29",
+    "offlineSince": "2027-01-01"
   }
 ]

@@ -26,7 +26,7 @@
     },
     "pre": null,
     "updated": "2026-12-29",
-    "stars": 820,
+    "stars": 821,
     "archived": false
   },
   {
@@ -40,7 +40,7 @@
       "date": "2026-12-31"
     },
     "pre": null,
-    "updated": "2026-12-31",
+    "updated": "2027-01-01",
     "stars": 194,
     "archived": false
   },
@@ -56,7 +56,7 @@
     },
     "pre": null,
     "updated": "2026-12-24",
-    "stars": 959,
+    "stars": 961,
     "archived": false
   },
   {
@@ -71,7 +71,7 @@
       "date": "2026-12-23"
     },
     "updated": "2026-12-30",
-    "stars": 2088,
+    "stars": 2091,
     "archived": false
   },
   {
@@ -101,7 +101,7 @@
     },
     "pre": null,
     "updated": "2026-12-30",
-    "stars": 266,
+    "stars": 268,
     "archived": false
   },
   {
@@ -135,7 +135,7 @@
     },
     "pre": null,
     "updated": "2026-12-28",
-    "stars": 1199,
+    "stars": 1204,
     "archived": false
   },
   {
@@ -150,7 +150,7 @@
     },
     "pre": null,
     "updated": "2026-12-28",
-    "stars": 336,
+    "stars": 337,
     "archived": false
   },
   {
@@ -165,7 +165,7 @@
     },
     "pre": null,
     "updated": "2026-12-29",
-    "stars": 2225,
+    "stars": 2228,
     "archived": false
   },
   {
@@ -195,7 +195,7 @@
       "date": "2026-12-04"
     },
     "updated": "2026-12-04",
-    "stars": 13207,
+    "stars": 13206,
     "archived": false
   },
   {
@@ -235,7 +235,7 @@
     },
     "pre": null,
     "updated": "2026-12-30",
-    "stars": 504,
+    "stars": 505,
     "archived": false
   },
   {
@@ -265,7 +265,7 @@
     },
     "pre": null,
     "updated": "2026-12-31",
-    "stars": 639,
+    "stars": 642,
     "archived": false
   },
   {
@@ -274,13 +274,13 @@
     "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
     "category": "PC Tool",
     "stable": {
-      "tag": "v14.0.22",
-      "url": "https://github.com/phantomptr/ps5upload/releases/tag/v14.0.22",
-      "date": "2026-12-31"
+      "tag": "v14.0.23",
+      "url": "https://github.com/phantomptr/ps5upload/releases/tag/v14.0.23",
+      "date": "2027-01-01"
     },
     "pre": null,
-    "updated": "2026-12-31",
-    "stars": 2278,
+    "updated": "2027-01-01",
+    "stars": 2286,
     "archived": false
   },
   {
@@ -310,7 +310,7 @@
     },
     "pre": null,
     "updated": "2026-12-25",
-    "stars": 1813,
+    "stars": 1814,
     "archived": false
   },
   {
@@ -378,7 +378,7 @@
     },
     "pre": null,
     "updated": "2026-12-08",
-    "stars": 577,
+    "stars": 578,
     "archived": false
   },
   {
@@ -393,7 +393,7 @@
     },
     "pre": null,
     "updated": "2026-12-26",
-    "stars": 797,
+    "stars": 800,
     "archived": false
   },
   {
@@ -576,8 +576,8 @@
       "date": "2026-12-30"
     },
     "pre": null,
-    "updated": "2026-12-31",
-    "stars": 1212,
+    "updated": "2027-01-01",
+    "stars": 1215,
     "archived": false
   },
   {
@@ -650,8 +650,8 @@
       "url": "https://github.com/leolobato/playden-ps5/releases/tag/v0.15.0-beta.2",
       "date": "2026-12-31"
     },
-    "updated": "2026-12-31",
-    "stars": 1268,
+    "updated": "2027-01-01",
+    "stars": 1269,
     "archived": false
   },
   {
@@ -711,7 +711,7 @@
     },
     "pre": null,
     "updated": "2026-12-31",
-    "stars": 560,
+    "stars": 562,
     "archived": false
   },
   {
@@ -726,7 +726,7 @@
     },
     "pre": null,
     "updated": "2026-12-30",
-    "stars": 119,
+    "stars": 120,
     "archived": false
   },
   {
@@ -745,21 +745,6 @@
     "archived": false
   },
   {
-    "name": "poopicker",
-    "url": "https://github.com/soniciso1/poopicker",
-    "description": "Pick a pooP2JB build and your console type",
-    "category": "Exploit",
-    "stable": {
-      "tag": "host-2026.08.29",
-      "url": "https://github.com/soniciso1/poopicker/releases/tag/host-2026.08.29",
-      "date": "2026-08-29"
-    },
-    "pre": null,
-    "updated": "2026-12-27",
-    "stars": 9,
-    "archived": false
-  },
-  {
     "name": "VI-Patch",
     "url": "https://github.com/ZiZc3/VI-Patch",
     "description": "VI patches for PS5",
@@ -771,7 +756,7 @@
     },
     "pre": null,
     "updated": "2026-12-06",
-    "stars": 1462,
+    "stars": 1464,
     "archived": false
   },
   {
@@ -786,7 +771,7 @@
     },
     "pre": null,
     "updated": "2026-12-30",
-    "stars": 2269,
+    "stars": 2274,
     "archived": false
   },
   {
@@ -816,7 +801,7 @@
       "date": "2026-10-18"
     },
     "updated": "2026-10-18",
-    "stars": 8,
+    "stars": 9,
     "archived": false
   }
 ]
