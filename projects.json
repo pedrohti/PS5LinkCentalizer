@@ -51,5 +51,6 @@
   { "repo": "ZiZc3/VI-Patch",                              "category": "Exploit" },
   { "repo": "EchoStretch/kstuff-ng",                       "category": "Payload" },
   { "repo": "Dang3rZone/Haul",                             "category": "Tool" },
+  { "repo": "chongchonghaoman/psstats",                    "category": "Tool", "name": "PSStats Connect", "description": "Check playtime, game covers and locked trophies on your phone from a jailbroken PS5. Sync requires a PSStats account and internet access, no PSN login." },
   { "repo": "blackbearreloaded/ProsperoEden",              "category": "Emulator" }
 ]
