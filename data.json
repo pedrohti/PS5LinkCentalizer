@@ -26,7 +26,7 @@
     },
     "pre": null,
     "updated": "2026-12-29",
-    "stars": 821,
+    "stars": 827,
     "archived": false
   },
   {
@@ -56,7 +56,7 @@
     },
     "pre": null,
     "updated": "2026-12-24",
-    "stars": 961,
+    "stars": 975,
     "archived": false
   },
   {
@@ -71,7 +71,7 @@
       "date": "2026-12-23"
     },
     "updated": "2026-12-30",
-    "stars": 2091,
+    "stars": 2105,
     "archived": false
   },
   {
@@ -86,7 +86,7 @@
     },
     "pre": null,
     "updated": "2026-10-20",
-    "stars": 1083,
+    "stars": 1084,
     "archived": false
   },
   {
@@ -101,7 +101,7 @@
     },
     "pre": null,
     "updated": "2026-12-30",
-    "stars": 268,
+    "stars": 271,
     "archived": false
   },
   {
@@ -120,7 +120,7 @@
       "date": "2026-12-20"
     },
     "updated": "2026-12-21",
-    "stars": 116,
+    "stars": 117,
     "archived": false
   },
   {
@@ -135,7 +135,7 @@
     },
     "pre": null,
     "updated": "2026-12-28",
-    "stars": 1204,
+    "stars": 1215,
     "archived": false
   },
   {
@@ -165,7 +165,7 @@
     },
     "pre": null,
     "updated": "2026-12-29",
-    "stars": 2228,
+    "stars": 2237,
     "archived": false
   },
   {
@@ -195,7 +195,7 @@
       "date": "2026-12-04"
     },
     "updated": "2026-12-04",
-    "stars": 13206,
+    "stars": 13207,
     "archived": false
   },
   {
@@ -210,7 +210,7 @@
       "date": "2026-11-22"
     },
     "updated": "2026-11-22",
-    "stars": 495,
+    "stars": 498,
     "archived": false
   },
   {
@@ -235,7 +235,7 @@
     },
     "pre": null,
     "updated": "2026-12-30",
-    "stars": 505,
+    "stars": 507,
     "archived": false
   },
   {
@@ -265,7 +265,7 @@
     },
     "pre": null,
     "updated": "2026-12-31",
-    "stars": 642,
+    "stars": 651,
     "archived": false
   },
   {
@@ -274,13 +274,13 @@
     "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
     "category": "PC Tool",
     "stable": {
-      "tag": "v14.0.23",
-      "url": "https://github.com/phantomptr/ps5upload/releases/tag/v14.0.23",
+      "tag": "v14.0.25",
+      "url": "https://github.com/phantomptr/ps5upload/releases/tag/v14.0.25",
       "date": "2027-01-01"
     },
     "pre": null,
     "updated": "2027-01-01",
-    "stars": 2286,
+    "stars": 2300,
     "archived": false
   },
   {
@@ -310,7 +310,7 @@
     },
     "pre": null,
     "updated": "2026-12-25",
-    "stars": 1814,
+    "stars": 1817,
     "archived": false
   },
   {
@@ -325,7 +325,7 @@
     },
     "pre": null,
     "updated": "2026-12-02",
-    "stars": 105,
+    "stars": 107,
     "archived": false
   },
   {
@@ -344,7 +344,7 @@
       "date": "2026-11-12"
     },
     "updated": "2026-12-28",
-    "stars": 596,
+    "stars": 597,
     "archived": false
   },
   {
@@ -378,7 +378,7 @@
     },
     "pre": null,
     "updated": "2026-12-08",
-    "stars": 578,
+    "stars": 579,
     "archived": false
   },
   {
@@ -393,7 +393,7 @@
     },
     "pre": null,
     "updated": "2026-12-26",
-    "stars": 800,
+    "stars": 808,
     "archived": false
   },
   {
@@ -423,7 +423,7 @@
     },
     "pre": null,
     "updated": "2026-12-30",
-    "stars": 186,
+    "stars": 188,
     "archived": false
   },
   {
@@ -438,7 +438,7 @@
     },
     "pre": null,
     "updated": "2026-12-29",
-    "stars": 46,
+    "stars": 47,
     "archived": false
   },
   {
@@ -468,7 +468,7 @@
     },
     "pre": null,
     "updated": "2026-12-27",
-    "stars": 283,
+    "stars": 284,
     "archived": false
   },
   {
@@ -498,7 +498,7 @@
     },
     "pre": null,
     "updated": "2026-12-28",
-    "stars": 48,
+    "stars": 49,
     "archived": false
   },
   {
@@ -532,7 +532,7 @@
       "date": "2026-12-08"
     },
     "updated": "2026-12-29",
-    "stars": 1574,
+    "stars": 1575,
     "archived": false
   },
   {
@@ -547,7 +547,7 @@
     },
     "pre": null,
     "updated": "2026-12-20",
-    "stars": 303,
+    "stars": 306,
     "archived": false
   },
   {
@@ -562,7 +562,7 @@
     },
     "pre": null,
     "updated": "2026-12-29",
-    "stars": 403,
+    "stars": 406,
     "archived": false
   },
   {
@@ -571,13 +571,13 @@
     "description": "BlackBox is homebrew game & app package installer for PS5",
     "category": "Homebrew",
     "stable": {
-      "tag": "2.3.0",
-      "url": "https://github.com/D3ATHLY/blackbox/releases/tag/2.3.0",
-      "date": "2026-12-30"
+      "tag": "2.3.1",
+      "url": "https://github.com/D3ATHLY/blackbox/releases/tag/2.3.1",
+      "date": "2027-01-01"
     },
     "pre": null,
     "updated": "2027-01-01",
-    "stars": 1215,
+    "stars": 1226,
     "archived": false
   },
   {
@@ -651,7 +651,7 @@
       "date": "2026-12-31"
     },
     "updated": "2027-01-01",
-    "stars": 1269,
+    "stars": 1275,
     "archived": false
   },
   {
@@ -681,7 +681,7 @@
     },
     "pre": null,
     "updated": "2026-10-27",
-    "stars": 227,
+    "stars": 228,
     "archived": false
   },
   {
@@ -711,7 +711,7 @@
     },
     "pre": null,
     "updated": "2026-12-31",
-    "stars": 562,
+    "stars": 568,
     "archived": false
   },
   {
@@ -725,8 +725,8 @@
       "date": "2026-12-30"
     },
     "pre": null,
-    "updated": "2026-12-30",
-    "stars": 120,
+    "updated": "2027-01-01",
+    "stars": 119,
     "archived": false
   },
   {
@@ -771,7 +771,7 @@
     },
     "pre": null,
     "updated": "2026-12-30",
-    "stars": 2274,
+    "stars": 2302,
     "archived": false
   },
   {
@@ -801,7 +801,7 @@
       "date": "2026-10-18"
     },
     "updated": "2026-10-18",
-    "stars": 9,
+    "stars": 11,
     "archived": false
   }
 ]
