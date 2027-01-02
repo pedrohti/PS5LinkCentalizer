@@ -56,7 +56,7 @@
     },
     "pre": null,
     "updated": "2026-12-24",
-    "stars": 975,
+    "stars": 977,
     "archived": false
   },
   {
@@ -71,7 +71,7 @@
       "date": "2026-12-23"
     },
     "updated": "2026-12-30",
-    "stars": 2105,
+    "stars": 2112,
     "archived": false
   },
   {
@@ -86,7 +86,7 @@
     },
     "pre": null,
     "updated": "2026-10-20",
-    "stars": 1084,
+    "stars": 1083,
     "archived": false
   },
   {
@@ -101,7 +101,7 @@
     },
     "pre": null,
     "updated": "2026-12-30",
-    "stars": 271,
+    "stars": 274,
     "archived": false
   },
   {
@@ -135,7 +135,7 @@
     },
     "pre": null,
     "updated": "2026-12-28",
-    "stars": 1215,
+    "stars": 1221,
     "archived": false
   },
   {
@@ -165,7 +165,7 @@
     },
     "pre": null,
     "updated": "2026-12-29",
-    "stars": 2237,
+    "stars": 2241,
     "archived": false
   },
   {
@@ -180,7 +180,7 @@
     },
     "pre": null,
     "updated": "2026-08-21",
-    "stars": 302,
+    "stars": 301,
     "archived": false
   },
   {
@@ -195,7 +195,7 @@
       "date": "2026-12-04"
     },
     "updated": "2026-12-04",
-    "stars": 13207,
+    "stars": 13208,
     "archived": false
   },
   {
@@ -210,7 +210,7 @@
       "date": "2026-11-22"
     },
     "updated": "2026-11-22",
-    "stars": 498,
+    "stars": 500,
     "archived": false
   },
   {
@@ -235,7 +235,7 @@
     },
     "pre": null,
     "updated": "2026-12-30",
-    "stars": 507,
+    "stars": 508,
     "archived": false
   },
   {
@@ -265,7 +265,7 @@
     },
     "pre": null,
     "updated": "2026-12-31",
-    "stars": 651,
+    "stars": 654,
     "archived": false
   },
   {
@@ -274,13 +274,13 @@
     "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
     "category": "PC Tool",
     "stable": {
-      "tag": "v14.0.25",
-      "url": "https://github.com/phantomptr/ps5upload/releases/tag/v14.0.25",
+      "tag": "v14.0.26",
+      "url": "https://github.com/phantomptr/ps5upload/releases/tag/v14.0.26",
       "date": "2027-01-01"
     },
     "pre": null,
     "updated": "2027-01-01",
-    "stars": 2300,
+    "stars": 2304,
     "archived": false
   },
   {
@@ -344,7 +344,7 @@
       "date": "2026-11-12"
     },
     "updated": "2026-12-28",
-    "stars": 597,
+    "stars": 598,
     "archived": false
   },
   {
@@ -393,7 +393,7 @@
     },
     "pre": null,
     "updated": "2026-12-26",
-    "stars": 808,
+    "stars": 811,
     "archived": false
   },
   {
@@ -423,7 +423,7 @@
     },
     "pre": null,
     "updated": "2026-12-30",
-    "stars": 188,
+    "stars": 190,
     "archived": false
   },
   {
@@ -437,7 +437,7 @@
       "date": "2026-12-29"
     },
     "pre": null,
-    "updated": "2026-12-29",
+    "updated": "2027-01-02",
     "stars": 47,
     "archived": false
   },
@@ -498,7 +498,7 @@
     },
     "pre": null,
     "updated": "2026-12-28",
-    "stars": 49,
+    "stars": 50,
     "archived": false
   },
   {
@@ -532,7 +532,7 @@
       "date": "2026-12-08"
     },
     "updated": "2026-12-29",
-    "stars": 1575,
+    "stars": 1576,
     "archived": false
   },
   {
@@ -577,7 +577,7 @@
     },
     "pre": null,
     "updated": "2027-01-01",
-    "stars": 1226,
+    "stars": 1229,
     "archived": false
   },
   {
@@ -646,12 +646,12 @@
       "date": "2026-12-26"
     },
     "pre": {
-      "tag": "v0.15.0-beta.2",
-      "url": "https://github.com/leolobato/playden-ps5/releases/tag/v0.15.0-beta.2",
-      "date": "2026-12-31"
+      "tag": "v0.15.0-beta.3",
+      "url": "https://github.com/leolobato/playden-ps5/releases/tag/v0.15.0-beta.3",
+      "date": "2027-01-01"
     },
     "updated": "2027-01-01",
-    "stars": 1275,
+    "stars": 1277,
     "archived": false
   },
   {
@@ -711,7 +711,7 @@
     },
     "pre": null,
     "updated": "2026-12-31",
-    "stars": 568,
+    "stars": 571,
     "archived": false
   },
   {
@@ -726,7 +726,7 @@
     },
     "pre": null,
     "updated": "2027-01-01",
-    "stars": 119,
+    "stars": 120,
     "archived": false
   },
   {
@@ -770,8 +770,8 @@
       "date": "2026-12-26"
     },
     "pre": null,
-    "updated": "2026-12-30",
-    "stars": 2302,
+    "updated": "2027-01-01",
+    "stars": 2306,
     "archived": false
   },
   {
@@ -786,7 +786,7 @@
     },
     "pre": null,
     "updated": "2026-12-31",
-    "stars": 152,
+    "stars": 153,
     "archived": false
   },
   {
