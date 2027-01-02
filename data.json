@@ -26,7 +26,7 @@
     },
     "pre": null,
     "updated": "2026-12-29",
-    "stars": 827,
+    "stars": 830,
     "archived": false
   },
   {
@@ -56,7 +56,7 @@
     },
     "pre": null,
     "updated": "2026-12-24",
-    "stars": 977,
+    "stars": 983,
     "archived": false
   },
   {
@@ -71,7 +71,7 @@
       "date": "2026-12-23"
     },
     "updated": "2026-12-30",
-    "stars": 2112,
+    "stars": 2117,
     "archived": false
   },
   {
@@ -135,7 +135,7 @@
     },
     "pre": null,
     "updated": "2026-12-28",
-    "stars": 1221,
+    "stars": 1225,
     "archived": false
   },
   {
@@ -165,7 +165,7 @@
     },
     "pre": null,
     "updated": "2026-12-29",
-    "stars": 2241,
+    "stars": 2245,
     "archived": false
   },
   {
@@ -210,7 +210,7 @@
       "date": "2026-11-22"
     },
     "updated": "2026-11-22",
-    "stars": 500,
+    "stars": 499,
     "archived": false
   },
   {
@@ -235,7 +235,7 @@
     },
     "pre": null,
     "updated": "2026-12-30",
-    "stars": 508,
+    "stars": 509,
     "archived": false
   },
   {
@@ -250,7 +250,7 @@
     },
     "pre": null,
     "updated": "2026-12-30",
-    "stars": 337,
+    "stars": 338,
     "archived": false
   },
   {
@@ -259,13 +259,13 @@
     "description": "Direct package downloading from your PS5",
     "category": "Homebrew",
     "stable": {
-      "tag": "native-v2.0.12",
-      "url": "https://github.com/pegasus-ps5/pegasus-dl/releases/tag/native-v2.0.12",
-      "date": "2026-12-31"
+      "tag": "native-v2.0.13",
+      "url": "https://github.com/pegasus-ps5/pegasus-dl/releases/tag/native-v2.0.13",
+      "date": "2027-01-02"
     },
     "pre": null,
-    "updated": "2026-12-31",
-    "stars": 654,
+    "updated": "2027-01-02",
+    "stars": 659,
     "archived": false
   },
   {
@@ -279,8 +279,8 @@
       "date": "2027-01-01"
     },
     "pre": null,
-    "updated": "2027-01-01",
-    "stars": 2304,
+    "updated": "2027-01-02",
+    "stars": 2308,
     "archived": false
   },
   {
@@ -310,7 +310,7 @@
     },
     "pre": null,
     "updated": "2026-12-25",
-    "stars": 1817,
+    "stars": 1819,
     "archived": false
   },
   {
@@ -343,8 +343,8 @@
       "url": "https://github.com/premohq/PlayTendoh/releases/tag/es-de-1",
       "date": "2026-11-12"
     },
-    "updated": "2026-12-28",
-    "stars": 598,
+    "updated": "2027-01-02",
+    "stars": 597,
     "archived": false
   },
   {
@@ -363,7 +363,7 @@
       "date": "2026-12-27"
     },
     "updated": "2026-12-27",
-    "stars": 190,
+    "stars": 191,
     "archived": false
   },
   {
@@ -393,7 +393,7 @@
     },
     "pre": null,
     "updated": "2026-12-26",
-    "stars": 811,
+    "stars": 813,
     "archived": false
   },
   {
@@ -423,7 +423,7 @@
     },
     "pre": null,
     "updated": "2026-12-30",
-    "stars": 190,
+    "stars": 191,
     "archived": false
   },
   {
@@ -453,7 +453,7 @@
     },
     "pre": null,
     "updated": "2026-10-11",
-    "stars": 79,
+    "stars": 80,
     "archived": false
   },
   {
@@ -468,7 +468,7 @@
     },
     "pre": null,
     "updated": "2026-12-27",
-    "stars": 284,
+    "stars": 285,
     "archived": false
   },
   {
@@ -483,7 +483,7 @@
     },
     "pre": null,
     "updated": "2026-12-01",
-    "stars": 1538,
+    "stars": 1540,
     "archived": true
   },
   {
@@ -532,7 +532,7 @@
       "date": "2026-12-08"
     },
     "updated": "2026-12-29",
-    "stars": 1576,
+    "stars": 1577,
     "archived": false
   },
   {
@@ -547,7 +547,7 @@
     },
     "pre": null,
     "updated": "2026-12-20",
-    "stars": 306,
+    "stars": 308,
     "archived": false
   },
   {
@@ -577,7 +577,7 @@
     },
     "pre": null,
     "updated": "2027-01-01",
-    "stars": 1229,
+    "stars": 1233,
     "archived": false
   },
   {
@@ -650,8 +650,8 @@
       "url": "https://github.com/leolobato/playden-ps5/releases/tag/v0.15.0-beta.3",
       "date": "2027-01-01"
     },
-    "updated": "2027-01-01",
-    "stars": 1277,
+    "updated": "2027-01-02",
+    "stars": 1279,
     "archived": false
   },
   {
@@ -711,7 +711,7 @@
     },
     "pre": null,
     "updated": "2026-12-31",
-    "stars": 571,
+    "stars": 573,
     "archived": false
   },
   {
@@ -756,7 +756,7 @@
     },
     "pre": null,
     "updated": "2026-12-06",
-    "stars": 1464,
+    "stars": 1465,
     "archived": false
   },
   {
@@ -771,7 +771,7 @@
     },
     "pre": null,
     "updated": "2027-01-01",
-    "stars": 2306,
+    "stars": 2314,
     "archived": false
   },
   {
@@ -801,7 +801,7 @@
       "date": "2026-10-18"
     },
     "updated": "2026-10-18",
-    "stars": 11,
+    "stars": 13,
     "archived": false
   }
 ]
